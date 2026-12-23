@@ -29,6 +29,7 @@ The Pact fights with magic instead of machines: violet dark elves, magenta shado
 
 ![Pact units](images/pact.jpg)
 ![Pact base](images/pact_base.jpg)
+![Pact magic: void bolts, soul fire, frost shards, ember bolts, shadow claws and rifts](images/pact_magic.jpg)
 
 ## The base
 

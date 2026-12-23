@@ -18,7 +18,7 @@ for f in CL: cp(T,f'{OUT}/tank/{f}',F+f)
 # action lists
 put(B,F+'figure_realm_bladetrooper.ams',rd(E0+'/guard/figure_human_guard.ams'))
 a=rd(E0+'/mounted/figure_human_mounted_crossbowman.ams').decode().replace('figure_human_mounted_crossbowman','figure_realm_missiletank')
-a=re.sub(r'\s*<variant weight="20">[^<]*idlespecial2\.ska</variant>','',a).replace('distance="8"','distance="3.6"').replace('distance="2.3"','distance="3.6"').replace('yOffset="3.33"','yOffset="2.75"')
+a=re.sub(r'\s*<variant weight="20">[^<]*idlespecial2\.ska</variant>','',a).replace('<variant weight="60">','<variant weight="80">').replace('distance="8"','distance="3.6"').replace('distance="2.3"','distance="3.6"').replace('yOffset="3.33"','yOffset="2.75"')
 assert {x.split('/')[-1] for x in re.findall(r'>\./([^<]*\.ska)',a)}==set(CL),(set(CL)); put(T,F+'figure_realm_missiletank.ams',a.encode())
 # sounds
 s=rd(E0+'/guard/figure_human_soldier.xml').decode()
