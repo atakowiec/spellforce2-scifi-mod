@@ -569,3 +569,10 @@ The player found the crystal elves "just a bunch of crystals" and the dwarves to
 - **Language files DECODED** (`base/data/english.cff`, same container as GameData): tables 9036 buildings, 9037 upgrades, 9047 player units, 9046 campaign characters, 9035 campaign buildings: `u32 count`, then `u32 id, description, name`; a string = `u32 length` + UTF-16LE, any length. 9003 = interface texts (`u8`, key, text; `QACastle` etc. = quick select buttons). `polish.cff` stores cp1250 byte values as characters.
 - 26 units, 28 buildings, 22 upgrades renamed, with matching descriptions. Names and texts are in `units/names13.py`: `names13.py <original english.cff> <original polish.cff> <output folder>`, always from the originals in `_mod_profiles/_vanilla/base/data`.
 - Installed for English and Polish (same names, Polish descriptions). Other languages, voice lines, campaign characters (9046) and the shared buttons "Headquarter" and "Altar of Life" (`QAHQ`, `QAHeroHall`, used by all factions) are unchanged. Copies: `_modding_work/new_names/{before,final}`.
+
+## 37. Building and upgrade icons of all three factions (installed 2026-12-23, NOT SEEN IN GAME YET)
+
+- 75 icons `base/gfx/ui/icon/buildings/{realm,pakt,clan}/icon_building_*.tga` rendered from the installed models (50x50, header and alpha of the originals from sf2_base09.pak). They cover every icon used by table 9008 except the campaign sawmill. This replaces the first Pact building icons of section 35.
+- Colour code like the originals: teal = raw material building, gold = upgrade, blue / green / orange / purple = race. Upgrades that only add parts show the main building dark and the new part bright.
+- Two clan icon names have no `_up`: `headquarter_orc_upgrade`, `headquarter_babarian_upgrade`. Realm: `worrior_guild`, `dwarfen_forge`, `order_stronghold__up` (sic).
+- Script `units/icon13.py realm|clan|pact` (needs the installed models under `SF2_BLD`). Run it again after a building changes. Copies: `_modding_work/building_icons/{before,final}`.
