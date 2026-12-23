@@ -3,6 +3,8 @@ addon1/map/PVP/pvp1vs1vs1vs1.map	2372914	7f289d38b8255c9fa2c19aeb7a665753	no: ga
 addon1/map/PVP/pvp2vs2eis.map	2168862	840bb7418aa33cf5941e927dfeae731e	no: game map
 base/data/GameData.cff	241586	64202d8a86a200276c6e837a3e84b48b	yes
 base/data/GdBaseValues.xml	1567	d3d29c1016a54ee5a88f808fb8d6af80	no: 98% original game data
+base/data/english.cff	303353	dfb8064c74ced65619ce59c24af1a4c2	no: original game texts
+base/data/polish.cff	319925	851016ddfad6d1b9b6024d4c5dd442c7	no: original game texts
 base/data/workertools.xml	2855	8329280fe04501681125c725bc1979a2	no: effect, sound or data XML
 base/gfx/buildings/clan/building_clan_alchemist_addon.drs	49819	2a1fa108f93c21180e7af79141eed4c3	no: 67% original game data
 base/gfx/buildings/clan/building_clan_alchemist_col.dds	699192	cdee2415f22d400d1ce0d4598b391be9	yes
