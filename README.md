@@ -54,7 +54,7 @@ Every Realm building has a new model, and so do the Pact (dark alien metal) and 
 | `docs/MODDING_NOTES.md` | Decoded formats (`.pak`, `.cff`, `.drs`, `.ska`) and game internals |
 | `docs/installed_files.tsv` | Every file of the full mod with its checksum |
 
-**Not a ready-made download yet.** The unit database, maps, effect files and some models and animations still contain original game data, so they are left out. The scripts in `tools/` work on your own copy of the game to make them.
+**Not a ready-made download yet.** The maps, effect files and some models and animations still contain a lot of original game data, so they are left out. The modded unit database (`mod/base/data/GameData.cff`) is included. The scripts in `tools/` work on your own copy of the game to make them.
 
 This is a work in progress. The pictures are renders, and some parts are still being tested in game.
 

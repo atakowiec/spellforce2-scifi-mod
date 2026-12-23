@@ -1,7 +1,7 @@
 path	bytes	md5	in_repo
 addon1/map/PVP/pvp1vs1vs1vs1.map	2372914	7f289d38b8255c9fa2c19aeb7a665753	no: game map
 addon1/map/PVP/pvp2vs2eis.map	2168862	840bb7418aa33cf5941e927dfeae731e	no: game map
-base/data/GameData.cff	241396	da87b2ce2ab54576a00fbf4eff9d5bbc	no: game database
+base/data/GameData.cff	241396	da87b2ce2ab54576a00fbf4eff9d5bbc	yes
 base/data/GdBaseValues.xml	1567	d3d29c1016a54ee5a88f808fb8d6af80	no: 98% original game data
 base/data/workertools.xml	2855	88b6ea1589d751617e703bb445713e7d	no: 95% original game data
 base/gfx/buildings/clan/building_clan_alchemist_addon.drs	49819	2a1fa108f93c21180e7af79141eed4c3	no: 67% original game data

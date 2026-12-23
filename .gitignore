@@ -3,6 +3,7 @@
 *.dll
 *.pak
 *.cff
+!mod/base/data/GameData.cff
 *.map
 *.ams
 *.bak
