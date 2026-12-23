@@ -28,7 +28,9 @@ class Anim:
 def world(sk,an,t):
     W=np.zeros((sk.n,4,4))
     for i in range(sk.n):
-        L=np.eye(4); p=an.ev(sk.hash[i],0,t); q=an.ev(sk.hash[i],1,t); L[:3,:3]=q2m(q); L[3,:3]=p[:3]
+        L=sk.local[i].copy(); h=sk.hash[i]
+        if (h,1) in an.tr: L[:3,:3]=q2m(an.ev(h,1,t))          # clips may leave bones out (mounted units): they keep the bind pose
+        if (h,0) in an.tr: L[3,:3]=an.ev(h,0,t)[:3]
         W[i]=L@(W[sk.par[i]] if sk.par[i]>=0 else np.eye(4))
     return W
 def skinned(V,wt,bi,sk,W):

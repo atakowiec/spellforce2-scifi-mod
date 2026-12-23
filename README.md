@@ -23,9 +23,16 @@ A fan-made makeover for *SpellForce 2 Gold Edition*. Models, textures and sounds
 ![Elves](images/elves.jpg)
 ![Dwarves](images/dwarves.jpg)
 
+## The Pact: a void cult
+
+The Pact fights with magic instead of machines: violet dark elves, magenta shadows, and gargoyles of fire, frost and stone. Its worker is a floating thrall drone.
+
+![Pact units](images/pact.jpg)
+![Pact base](images/pact_base.jpg)
+
 ## The base
 
-Every Realm building has a new model, and so do the Pact (dark alien metal) and the Clans (scrap industry).
+Every Realm building has a new model, and so do the Pact (void cult) and the Clans (scrap industry).
 
 ![Realm base](images/base.jpg)
 
@@ -40,7 +47,7 @@ Every Realm building has a new model, and so do the Pact (dark alien metal) and 
 ![Paladin and gunship](images/paladin_gunship.jpg)
 ![Living Star](images/titan.jpg)
 ![Drone](images/drone.jpg)
-![Pact](images/pact.jpg)
+![Pact army buildings](images/pact_buildings.jpg)
 ![Clans](images/clans.jpg)
 
 </details>
@@ -61,5 +68,5 @@ This is a work in progress. The pictures are renders, and some parts are still b
 ## Credits
 
 - Early buildings use [KayKit](https://www.kaylousberg.com) models by Kay Lousberg (CC0).
-- Pact and Clans buildings are based on models by rubberduck from OpenGameArt (CC0).
+- Clans buildings and the first Pact buildings are based on models by rubberduck from OpenGameArt (CC0).
 - *SpellForce 2* belongs to its owners. This is an unofficial fan project. You need the original game.

@@ -1,9 +1,9 @@
 path	bytes	md5	in_repo
 addon1/map/PVP/pvp1vs1vs1vs1.map	2372914	7f289d38b8255c9fa2c19aeb7a665753	no: game map
 addon1/map/PVP/pvp2vs2eis.map	2168862	840bb7418aa33cf5941e927dfeae731e	no: game map
-base/data/GameData.cff	241396	da87b2ce2ab54576a00fbf4eff9d5bbc	yes
+base/data/GameData.cff	241586	64202d8a86a200276c6e837a3e84b48b	yes
 base/data/GdBaseValues.xml	1567	d3d29c1016a54ee5a88f808fb8d6af80	no: 98% original game data
-base/data/workertools.xml	2855	88b6ea1589d751617e703bb445713e7d	no: 95% original game data
+base/data/workertools.xml	2855	8329280fe04501681125c725bc1979a2	no: effect, sound or data XML
 base/gfx/buildings/clan/building_clan_alchemist_addon.drs	49819	2a1fa108f93c21180e7af79141eed4c3	no: 67% original game data
 base/gfx/buildings/clan/building_clan_alchemist_col.dds	699192	cdee2415f22d400d1ce0d4598b391be9	yes
 base/gfx/buildings/clan/building_clan_alchemist_decal.drs	860	10c3d5025f9b1626ff3ddd707c56965c	no: 63% original game data
@@ -126,117 +126,231 @@ base/gfx/buildings/clan/building_clan_troll_lair_decal.drs	860	1c1c191e93f4f528a
 base/gfx/buildings/clan/building_clan_troll_lair_frame.drs	89026	1c0f3a5ff86b7a3d3f93cf5826fe477c	yes
 base/gfx/buildings/clan/building_clan_troll_lair_main.drs	60438	2f1f70a184bfa024b7281078c72e7884	no: 16% original game data
 base/gfx/buildings/clan/building_clan_troll_lair_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
-base/gfx/buildings/pact/building_pact_alchemist_addon.drs	8483	c7ec8b4ff7d756b3fa3034fed858c6fc	no: 54% original game data
+base/gfx/buildings/pact/building_pact_alchemist_addon.drs	94581	ef08a3cb3593d302f008ce5bf4c19b62	no: 27% original game data
+base/gfx/buildings/pact/building_pact_alchemist_addon_animation.ska	3688	3ad0f3e994d405bf138cfbb1365f26e6	yes
 base/gfx/buildings/pact/building_pact_alchemist_col.dds	699192	b3a86c0a7e3e1de9696a3a29d7669cc8	yes
-base/gfx/buildings/pact/building_pact_alchemist_decal.drs	864	1272cdb096dbdc57a7b474614902b814	no: 59% original game data
-base/gfx/buildings/pact/building_pact_alchemist_frame.drs	78010	9e6ea6ffb562a98932e796f28641ded9	yes
-base/gfx/buildings/pact/building_pact_alchemist_main.drs	35488	d2f21b51406c224ab29aaa6380efd2e8	no: 17% original game data
+base/gfx/buildings/pact/building_pact_alchemist_decal.drs	864	d4a05f3fd9873176fd6cb8fddd78f3d3	no: 56% original game data
+base/gfx/buildings/pact/building_pact_alchemist_frame.drs	86878	cb868b7ee9334c808a88879d56400263	yes
+base/gfx/buildings/pact/building_pact_alchemist_main.drs	228704	6cef59de491a78d711cf030252c1feab	yes
 base/gfx/buildings/pact/building_pact_alchemist_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
-base/gfx/buildings/pact/building_pact_beetle_breeder_addon.drs	92302	47866c659594e44b2ad01a5c1c240781	no: 62% original game data
+base/gfx/buildings/pact/building_pact_beetle_breeder_addon.drs	54106	3bfd5f0258dafa57d1aab0fbbe492588	no: 26% original game data
+base/gfx/buildings/pact/building_pact_beetle_breeder_addon_animation.ska	4312	02ce873df2f8a9ff9c733167dd973a98	no: 11% original game data
 base/gfx/buildings/pact/building_pact_beetle_breeder_col.dds	699192	e8ac43638a20ea383828dd4644cfad5b	yes
-base/gfx/buildings/pact/building_pact_beetle_breeder_decal.drs	860	129c971b2a04efa3fa18a88a6484b4ce	no: 60% original game data
-base/gfx/buildings/pact/building_pact_beetle_breeder_frame.drs	65770	619dc0a12db183529a2e7bac0e465735	yes
-base/gfx/buildings/pact/building_pact_beetle_breeder_main.drs	68952	1b9640b4186d2b75dba840e84a463c77	no: 26% original game data
+base/gfx/buildings/pact/building_pact_beetle_breeder_decal.drs	860	5845fe708ad63e6c8c07587ff4313129	no: 58% original game data
+base/gfx/buildings/pact/building_pact_beetle_breeder_frame.drs	87080	fa2bba5340c940b76a60feb3ee9ea812	yes
+base/gfx/buildings/pact/building_pact_beetle_breeder_main.drs	351090	eaa52a79eea18897c57d1843af878231	yes
 base/gfx/buildings/pact/building_pact_beetle_breeder_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
-base/gfx/buildings/pact/building_pact_beetle_breeder_upgrade.drs	72532	2da8f40e77f08a24164715c75514fd37	yes
+base/gfx/buildings/pact/building_pact_beetle_breeder_upgrade.drs	172280	a6c66a1dd61d1cc5e53e630e09eaa5fc	yes
 base/gfx/buildings/pact/building_pact_beetle_up_col.dds	699192	560cf4d99a710179f337bb68b0a5e0c7	yes
 base/gfx/buildings/pact/building_pact_beetle_up_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
 base/gfx/buildings/pact/building_pact_bloodfire_col.dds	699192	548e28e2a2330af5698a933a49021c2f	yes
-base/gfx/buildings/pact/building_pact_bloodfire_decal.drs	860	55c838efd4e1706e14ceae179cc63b55	no: 60% original game data
-base/gfx/buildings/pact/building_pact_bloodfire_frame.drs	95146	d4be34f5c720ec98799cf58236fed149	yes
-base/gfx/buildings/pact/building_pact_bloodfire_main.drs	45800	6817be47f573ffd3f4e7218e595a65c3	no: 25% original game data
+base/gfx/buildings/pact/building_pact_bloodfire_decal.drs	870	de757cc064c10cd64202c23910877c38	no: 56% original game data
+base/gfx/buildings/pact/building_pact_bloodfire_frame.drs	88094	57d2c3b5a620062e6531734d7f0c11af	yes
+base/gfx/buildings/pact/building_pact_bloodfire_main.drs	259636	8297112820b8bab7199a0322236b2ea9	yes
 base/gfx/buildings/pact/building_pact_bloodfire_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
 base/gfx/buildings/pact/building_pact_bloodfire_up_col.dds	699192	d32c111b4606649f9c9eb2d1588719e2	yes
 base/gfx/buildings/pact/building_pact_bloodfire_up_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
-base/gfx/buildings/pact/building_pact_bloodfire_upgrade_main.drs	98518	c640fa8b1f3178673cc1d712f8a20ccc	yes
+base/gfx/buildings/pact/building_pact_bloodfire_upgrade_addon_1.drs	19343	911553d065acb3181884f534f58da679	no: 35% original game data
+base/gfx/buildings/pact/building_pact_bloodfire_upgrade_addon_2.drs	24606	71aebea4ebed81b0e18f04cfe9e4d474	yes
+base/gfx/buildings/pact/building_pact_bloodfire_upgrade_addon_animation_1.ska	2536	81029291b80778725d95bf734aa9567a	yes
+base/gfx/buildings/pact/building_pact_bloodfire_upgrade_main.drs	56432	74184dbacf2d092ee7497b6e0aa7922c	yes
 base/gfx/buildings/pact/building_pact_dark_fortress_col.dds	699192	af51d5166c8e9fa170aea3d85f51c659	yes
-base/gfx/buildings/pact/building_pact_dark_fortress_decal.drs	860	e7a538d6f4f64c3620a322ba711b4383	no: 56% original game data
-base/gfx/buildings/pact/building_pact_dark_fortress_frame.drs	90250	743324806989b0cead5033315e5e9a5e	yes
-base/gfx/buildings/pact/building_pact_dark_fortress_main.drs	30552	81ed37051b4a3762bffa0639925f9ca8	no: 29% original game data
+base/gfx/buildings/pact/building_pact_dark_fortress_decal.drs	860	8d2d8a0b18494c1580ad574f4f518637	no: 58% original game data
+base/gfx/buildings/pact/building_pact_dark_fortress_frame.drs	87910	c7c2b10bbc9b7bb5987dc6972e4bddcb	yes
+base/gfx/buildings/pact/building_pact_dark_fortress_main.drs	357184	cd950565f0fff538d8c692454f341f81	yes
 base/gfx/buildings/pact/building_pact_dark_fortress_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
 base/gfx/buildings/pact/building_pact_hall_of_heroes_col.dds	699192	7c973cf937efab91663656ba36d36b1d	yes
-base/gfx/buildings/pact/building_pact_hall_of_heroes_frame.drs	86578	f7587e1ed0b23dd0c88e95b7f0534a6c	yes
-base/gfx/buildings/pact/building_pact_hall_of_heroes_main.drs	36386	ee3706cefd99ad539793a10ff37446d6	no: 29% original game data
-base/gfx/buildings/pact/building_pact_hall_of_heroes_main_decal.drs	860	b0aab2f176ccf2e204700a64851c297d	no: 60% original game data
+base/gfx/buildings/pact/building_pact_hall_of_heroes_frame.drs	87336	620ddf87c1d369c22ba806ac28b728a9	yes
+base/gfx/buildings/pact/building_pact_hall_of_heroes_main.drs	434174	c53d63df2db7ff8b881f0807726e2621	yes
+base/gfx/buildings/pact/building_pact_hall_of_heroes_main_decal.drs	860	b46ffa4c298cd98597d7805e6d35bdb9	no: 58% original game data
 base/gfx/buildings/pact/building_pact_hall_of_heroes_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
 base/gfx/buildings/pact/building_pact_headquarter_col.dds	699192	cce0d78cfb5f466e3aca75f418dbf2d4	yes
-base/gfx/buildings/pact/building_pact_headquarter_decal.drs	868	78ceb1c6ba32b954512e882b5fa4fdcc	no: 59% original game data
-base/gfx/buildings/pact/building_pact_headquarter_decal_darkelves.drs	868	e60cfdc3f04d9d7ff5b69823ad541178	no: 63% original game data
-base/gfx/buildings/pact/building_pact_headquarter_frame.drs	97594	5ba40fa570cf414b5dbff274d5d28b76	yes
-base/gfx/buildings/pact/building_pact_headquarter_main.drs	151376	d65a1522612f9b407439a3261047a150	yes
+base/gfx/buildings/pact/building_pact_headquarter_decal.drs	868	07cc84e76e1bb1d3204cab4fc5aff52f	no: 56% original game data
+base/gfx/buildings/pact/building_pact_headquarter_decal_darkelves.drs	868	2e27960696628e05db2a931d04be760f	no: 56% original game data
+base/gfx/buildings/pact/building_pact_headquarter_frame.drs	90274	72b3c439df1babff11942aeed5811c48	yes
+base/gfx/buildings/pact/building_pact_headquarter_main.drs	620240	4b5e0b12e114d0d6c26a0fc324f3fb68	yes
 base/gfx/buildings/pact/building_pact_headquarter_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
-base/gfx/buildings/pact/building_pact_headquarter_upgrade_darkelves.drs	29352	8f8219a907a1796bc26e00896a99dc2b	yes
-base/gfx/buildings/pact/building_pact_headquarter_upgrade_gargoyles.drs	90112	dbf57b4dc5ff8b734367f023e2a80955	yes
-base/gfx/buildings/pact/building_pact_headquarter_upgrade_shadows.drs	21354	47bd72e9dd27fe62fb4ebffdeac92275	no: 54% original game data
+base/gfx/buildings/pact/building_pact_headquarter_upgrade_darkelves.drs	94062	e8a7e55375b33a061fa5aee522dfa3d4	yes
+base/gfx/buildings/pact/building_pact_headquarter_upgrade_gargoyles.drs	567046	850e6b11ea2983e32a8368212447fbc8	yes
+base/gfx/buildings/pact/building_pact_headquarter_upgrade_shadows.drs	141708	c19e22a4ed3bf09918cbc3bd3882482a	no: 26% original game data
+base/gfx/buildings/pact/building_pact_headquarter_upgrade_shadows_animation.ska	3688	719575d793ce2fcf0dfc97171cad4a59	yes
 base/gfx/buildings/pact/building_pact_hq_up_darkelves_col.dds	174904	77ef999ec979f39b46a0ca32baf0968f	yes
 base/gfx/buildings/pact/building_pact_hq_up_darkelves_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
 base/gfx/buildings/pact/building_pact_hq_up_gargoyles_col.dds	174904	c32b17f2ec8e92deae32b11f0d1ca625	yes
 base/gfx/buildings/pact/building_pact_hq_up_gargoyles_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
 base/gfx/buildings/pact/building_pact_onyx_temple_col.dds	699192	e483d655a73ad589a0aac163e7e51fc6	yes
-base/gfx/buildings/pact/building_pact_onyx_temple_decal.drs	860	d2024b3959408998a2bf5459bb5226f1	no: 63% original game data
-base/gfx/buildings/pact/building_pact_onyx_temple_frame.drs	65770	ccbdcc8417bf60d2572d90d774f62db6	yes
-base/gfx/buildings/pact/building_pact_onyx_temple_main.drs	36824	cd46bcd9450ebb09990cf5cc5602a65b	no: 22% original game data
+base/gfx/buildings/pact/building_pact_onyx_temple_decal.drs	860	64d0e60b09ca7abd13f211d5bbe76dce	no: 58% original game data
+base/gfx/buildings/pact/building_pact_onyx_temple_frame.drs	86178	f90d2cac8a9ad5a25b807595a8139afe	yes
+base/gfx/buildings/pact/building_pact_onyx_temple_main.drs	331512	28ec0a26da22341e3bee4bc1142a6db9	yes
 base/gfx/buildings/pact/building_pact_onyx_temple_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
-base/gfx/buildings/pact/building_pact_onyx_temple_upgrade.drs	56788	c04042d760a3b8781087e98b344e1ce0	yes
+base/gfx/buildings/pact/building_pact_onyx_temple_upgrade.drs	170922	d187b74438bc1a6a1843cc4dd84d5fd3	yes
 base/gfx/buildings/pact/building_pact_onyx_up_col.dds	699192	4998bf07fab619c7715e02c625528ff0	yes
 base/gfx/buildings/pact/building_pact_onyx_up_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
 base/gfx/buildings/pact/building_pact_scaffold_col.dds	5592552	7a0b3fa3af875a8990203a581d1d61e0	yes
 base/gfx/buildings/pact/building_pact_scaffold_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
 base/gfx/buildings/pact/building_pact_scifi_decal_col.dds	1398256	3f741eb2f176262605a0c8d1126f57d6	yes
 base/gfx/buildings/pact/building_pact_scifi_decal_spec.dds	87536	9d1bd8124ebe92b363d3782a4116ddcf	yes
+base/gfx/buildings/pact/building_pact_shadow_crystal_animation_1.ska	8184	155e3c16099935f78e0e32658c6f89a4	yes
 base/gfx/buildings/pact/building_pact_shadow_crystal_col.dds	699192	37ea35e274351c6d77acaf2186db4767	yes
-base/gfx/buildings/pact/building_pact_shadow_crystal_decal.drs	860	5dc156f4ffa92e9f59012fde3f368e28	no: 48% original game data
-base/gfx/buildings/pact/building_pact_shadow_crystal_frame.drs	65770	5195182078d59b1555c622686db91029	yes
-base/gfx/buildings/pact/building_pact_shadow_crystal_main.drs	110362	4e45ace6585fbf9cf315bd7a7a86ba1d	no: 19% original game data
+base/gfx/buildings/pact/building_pact_shadow_crystal_decal.drs	874	ad695629f0a3a70c8297dce7f2d0c0d8	no: 56% original game data
+base/gfx/buildings/pact/building_pact_shadow_crystal_frame.drs	85192	67cd0532359d8ca16f5ef963a5ca5bb4	yes
+base/gfx/buildings/pact/building_pact_shadow_crystal_main.drs	121978	2362f2a712724126cd34d19aa2c380ed	no: 28% original game data
 base/gfx/buildings/pact/building_pact_shadow_crystal_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
 base/gfx/buildings/pact/building_pact_smeltery_col.dds	699192	f6913361d6994b1404b8b0813b38c2ab	yes
-base/gfx/buildings/pact/building_pact_smeltery_decal.drs	860	3124ff4864e345046646d3a2fb62fd7e	no: 63% original game data
-base/gfx/buildings/pact/building_pact_smeltery_frame.drs	86578	79e877402871aeaa5ad2cdc53df5e28a	yes
-base/gfx/buildings/pact/building_pact_smeltery_main.drs	81962	251eb9a7ddc8ef9909b1c85a5d6b4d5b	yes
-base/gfx/buildings/pact/building_pact_smeltery_main_addon.drs	6302	fad3a017b56bed34bf543f51445fa1b8	no: 61% original game data
+base/gfx/buildings/pact/building_pact_smeltery_decal.drs	860	ff92d54285faf7f873a33c06c8f11ec5	no: 58% original game data
+base/gfx/buildings/pact/building_pact_smeltery_frame.drs	87324	db36fd32da59194abe8df73db92a6c44	yes
+base/gfx/buildings/pact/building_pact_smeltery_main.drs	171946	61b709d9bafd873dc5cf64b38cf53197	yes
+base/gfx/buildings/pact/building_pact_smeltery_main_addon.drs	38066	606d02175a5aa9cdc6c5d43a8c886f02	no: 27% original game data
+base/gfx/buildings/pact/building_pact_smeltery_main_addon_animation.ska	3368	6af6d05e10651a1018be9d7d471f2975	no: 18% original game data
 base/gfx/buildings/pact/building_pact_smeltery_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
-base/gfx/buildings/pact/building_pact_spire_of_negation_addon.drs	41450	3eec0b149ec7b23ba2f7ce0f4b4cfec7	no: 64% original game data
+base/gfx/buildings/pact/building_pact_spire_of_negation_addon.drs	94248	a22b875dbb1e377bdad6b9ea73715dc2	no: 30% original game data
+base/gfx/buildings/pact/building_pact_spire_of_negation_addon_animation_1.ska	7248	ebf3fe97f474ee37de20ecc3ff9cf183	yes
 base/gfx/buildings/pact/building_pact_spire_of_negation_col.dds	699192	2cae1a902393cfab6d512cc2cdf249cc	yes
-base/gfx/buildings/pact/building_pact_spire_of_negation_decal.drs	860	3aa5fcc9fec7757ae15e4b3e78101f39	no: 56% original game data
-base/gfx/buildings/pact/building_pact_spire_of_negation_frame.drs	76786	8213eeafe5105f70968294ead991bad7	yes
-base/gfx/buildings/pact/building_pact_spire_of_negation_main.drs	77976	b8d43674ee8890b76031ef997272d1e4	no: 12% original game data
+base/gfx/buildings/pact/building_pact_spire_of_negation_decal.drs	874	b51c4d434250be7f3673dfeecf938ad5	no: 56% original game data
+base/gfx/buildings/pact/building_pact_spire_of_negation_frame.drs	86414	1f4a3550fa2d7c7b49850db1bdb7fcfc	yes
+base/gfx/buildings/pact/building_pact_spire_of_negation_main.drs	255736	b9aeaf36ab937def3d473d86b467a9b1	yes
 base/gfx/buildings/pact/building_pact_spire_of_negation_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
-base/gfx/buildings/pact/building_pact_spire_of_negation_upgrade_addon.drs	60292	8f20caf5540701e63a5033c46d452f89	no: 63% original game data
-base/gfx/buildings/pact/building_pact_spire_of_negation_upgrade_main.drs	100078	528e11407bf8aa372c9d19125b65d8c2	yes
+base/gfx/buildings/pact/building_pact_spire_of_negation_upgrade_addon.drs	96550	f06d036c288063ca0786b6d4cada647a	no: 34% original game data
+base/gfx/buildings/pact/building_pact_spire_of_negation_upgrade_addon_animation.ska	7560	bb582868bd3842512cbdad66be1ae1ad	yes
+base/gfx/buildings/pact/building_pact_spire_of_negation_upgrade_main.drs	115760	c335024f8a903ff98b1c93353fe262fd	yes
 base/gfx/buildings/pact/building_pact_spire_up_col.dds	699192	0477e65966149bc91361a675045e5b60	yes
 base/gfx/buildings/pact/building_pact_spire_up_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
-base/gfx/buildings/pact/building_pact_stonemason_addon.drs	108939	7c4a691925fa065192d63afaef89dd60	no: 86% original game data
+base/gfx/buildings/pact/building_pact_stonemason_addon.drs	112825	f78d52d665cca26f52330cb6dfac9f37	no: 49% original game data
+base/gfx/buildings/pact/building_pact_stonemason_animation_1.ska	6080	8dcd05a375a1aa7a99828306ccebce33	no: 26% original game data
 base/gfx/buildings/pact/building_pact_stonemason_col.dds	699192	0548195c1921016577aa80d200339f6c	yes
-base/gfx/buildings/pact/building_pact_stonemason_decal.drs	860	dfe597a6aa429a850cf8f0230b04cb0f	no: 48% original game data
-base/gfx/buildings/pact/building_pact_stonemason_frame.drs	75562	b8ee6ef8f9346c793092aa563001bd87	yes
-base/gfx/buildings/pact/building_pact_stonemason_main.drs	103646	a5c214d398c979dc7aef75f94dbf29d8	yes
+base/gfx/buildings/pact/building_pact_stonemason_decal.drs	860	63aee65a90fd28b1694e72a6626ceff4	no: 58% original game data
+base/gfx/buildings/pact/building_pact_stonemason_frame.drs	87648	099fde1f0d1e730633da2617c6f845fe	yes
+base/gfx/buildings/pact/building_pact_stonemason_main.drs	205590	717506edf9274afd7d76230bd41f118c	yes
 base/gfx/buildings/pact/building_pact_stonemason_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
 base/gfx/buildings/pact/building_pact_tower_col.dds	699192	f2cae026078737e9ed81717a8e5d6599	yes
-base/gfx/buildings/pact/building_pact_tower_decal.drs	860	72b5f6d6d22e5d5440a85768e7fc84f5	no: 56% original game data
-base/gfx/buildings/pact/building_pact_tower_frame.drs	70666	350fc8fff4250c9ea47949ab5e8cbab6	yes
-base/gfx/buildings/pact/building_pact_tower_main.drs	47932	7d1289023da1d7320c74b137e1c05256	no: 12% original game data
+base/gfx/buildings/pact/building_pact_tower_decal.drs	860	fd1e41c9902a493c21a842871e3deef5	no: 58% original game data
+base/gfx/buildings/pact/building_pact_tower_frame.drs	85174	1054532ce28b513b91d4eb396069a07c	yes
+base/gfx/buildings/pact/building_pact_tower_main.drs	130076	7d67095e81cb6434a0e9b81728cb0531	yes
 base/gfx/buildings/pact/building_pact_tower_of_faces_col.dds	699192	d132a11183bd90070a8109078b11b8f8	yes
-base/gfx/buildings/pact/building_pact_tower_of_faces_decal.drs	860	966671c0b66784684b91090a2637bc3a	no: 60% original game data
-base/gfx/buildings/pact/building_pact_tower_of_faces_decoration.drs	198374	3a59277c20fa37879a49b9d64642c86f	no: 93% original game data
-base/gfx/buildings/pact/building_pact_tower_of_faces_frame.drs	70666	ce3f69a9e3752ff972c6381668e87245	yes
-base/gfx/buildings/pact/building_pact_tower_of_faces_main.drs	68366	e4b10df7e054ac9b64ebfc5401566fc2	yes
+base/gfx/buildings/pact/building_pact_tower_of_faces_decal.drs	874	8f33fa94d82110473837580287384d3a	no: 56% original game data
+base/gfx/buildings/pact/building_pact_tower_of_faces_decoration.drs	126134	1944131dba07d69d38a0b6c94725d216	yes
+base/gfx/buildings/pact/building_pact_tower_of_faces_frame.drs	85192	32d51d07988aefb64595c4ace3fa3b41	yes
+base/gfx/buildings/pact/building_pact_tower_of_faces_main.drs	243094	e4c2d623f9d7ba19c4e2881df40a3cfe	yes
 base/gfx/buildings/pact/building_pact_tower_of_faces_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
 base/gfx/buildings/pact/building_pact_tower_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
 base/gfx/buildings/pact/building_pact_tower_up_darkelves_col.dds	174904	560e30ac77b686f4fd9217a0e333c3c4	yes
 base/gfx/buildings/pact/building_pact_tower_up_darkelves_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
 base/gfx/buildings/pact/building_pact_tower_up_gargoyles_col.dds	174904	df44909b4f3006f4e77c3d767074e0e4	yes
 base/gfx/buildings/pact/building_pact_tower_up_gargoyles_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
-base/gfx/buildings/pact/building_pact_tower_upgrade_darkelves.drs	9726	98bbeaefa89aa69e92f57ec6c15613cc	yes
-base/gfx/buildings/pact/building_pact_tower_upgrade_gargoyles.drs	19350	e75487379c194a96a2e2d35fb508ca37	yes
-base/gfx/buildings/pact/building_pact_tower_upgrade_shadows.drs	21360	6178eb74bd13adc4bcc0fbfc550c2702	no: 55% original game data
+base/gfx/buildings/pact/building_pact_tower_upgrade_darkelves.drs	61818	2f686b62aa8958c49645d746eb5e9f67	yes
+base/gfx/buildings/pact/building_pact_tower_upgrade_gargoyles.drs	236174	0a52400fef2318bae508df8bccefe6f7	yes
+base/gfx/buildings/pact/building_pact_tower_upgrade_shadows.drs	108584	50ee45e068088fefa372631c1e39bcf3	no: 25% original game data
+base/gfx/buildings/pact/building_pact_tower_upgrade_shadows_animation.ska	3688	d41ccd8c45e48d9a3d90819fc8324060	yes
 base/gfx/buildings/pact/building_pact_training_grounds_col.dds	699192	17e892968401d48d826a6d46df7a2004	yes
-base/gfx/buildings/pact/building_pact_training_grounds_decal.drs	860	292bfdf0723ba9bd9cbb71af784d4f91	no: 60% original game data
-base/gfx/buildings/pact/building_pact_training_grounds_frame.drs	65770	ca92f2821734615847f6fc5aa4bc2b5d	yes
-base/gfx/buildings/pact/building_pact_training_grounds_main.drs	61114	a2d77857a3b508811d1ccfb5df159d91	no: 18% original game data
+base/gfx/buildings/pact/building_pact_training_grounds_decal.drs	860	0890f94048131ad2420692f333061fd5	no: 58% original game data
+base/gfx/buildings/pact/building_pact_training_grounds_frame.drs	87564	1258117eba58fcbcf98913b044ab28bc	yes
+base/gfx/buildings/pact/building_pact_training_grounds_main.drs	180730	43fce6aeebbe5992e62ac54490bd80b0	yes
 base/gfx/buildings/pact/building_pact_training_grounds_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
-base/gfx/buildings/pact/building_pact_training_grounds_upgrade.drs	120828	aefeccfb89d60d2cc898a20b1bc893fc	yes
+base/gfx/buildings/pact/building_pact_training_grounds_upgrade.drs	109260	e7b0fc118365e7cf42b98bdf0b80f1af	yes
 base/gfx/buildings/pact/building_pact_training_up_col.dds	699192	df71cd595bef6474a43b4a92f3550f7a	yes
 base/gfx/buildings/pact/building_pact_training_up_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_void_alchemist_addon_col.dds	174904	57fbe36adc6041d742d0e033d1240abf	yes
+base/gfx/buildings/pact/building_pact_void_alchemist_addon_spec.dds	43832	fca5dc0ec6b0beb10eb1ea5b2e06f12d	yes
+base/gfx/buildings/pact/building_pact_void_alchemist_frame_col.dds	699192	3b8140844e5c42e52eafb4664ea4aee7	yes
+base/gfx/buildings/pact/building_pact_void_alchemist_frame_spec.dds	174904	583cb8888d2199b32f6454cf02b07c05	yes
+base/gfx/buildings/pact/building_pact_void_alchemist_main_col.dds	2796344	393caf68fb0bed961572123b793f0f7a	yes
+base/gfx/buildings/pact/building_pact_void_alchemist_main_spec.dds	699192	42889e2ab7556fcc3f00e9f79427cb7f	yes
+base/gfx/buildings/pact/building_pact_void_beetle_breeder_addon_col.dds	174904	96cb4734bd15e0e3eda23757bfdad19b	yes
+base/gfx/buildings/pact/building_pact_void_beetle_breeder_addon_spec.dds	43832	1c882bd5c0f55ecb1021dbdd18ab03dd	yes
+base/gfx/buildings/pact/building_pact_void_beetle_breeder_frame_col.dds	699192	4a381fc1c6752a3243ae11e00915543e	yes
+base/gfx/buildings/pact/building_pact_void_beetle_breeder_frame_spec.dds	174904	7879e42db97c95155868ff60b08de832	yes
+base/gfx/buildings/pact/building_pact_void_beetle_breeder_main_col.dds	2796344	a36e127e351e28b0300f02012413f436	yes
+base/gfx/buildings/pact/building_pact_void_beetle_breeder_main_spec.dds	699192	c26ce149d5afd4733dacc053a35ff546	yes
+base/gfx/buildings/pact/building_pact_void_beetle_breeder_upgrade_col.dds	699192	6c52a3ae9d701b187966f8d8584254a0	yes
+base/gfx/buildings/pact/building_pact_void_beetle_breeder_upgrade_spec.dds	174904	dcfbfd2a10f3e22d1700c4402248a1cd	yes
+base/gfx/buildings/pact/building_pact_void_bloodfire_frame_col.dds	699192	736bb7fe5b6f9e4dd40649234693ad37	yes
+base/gfx/buildings/pact/building_pact_void_bloodfire_frame_spec.dds	174904	6b842cb698a654d66ad872d85b8c8455	yes
+base/gfx/buildings/pact/building_pact_void_bloodfire_main_col.dds	2796344	26b7a946c0b1721d3529d31f6dc78eb1	yes
+base/gfx/buildings/pact/building_pact_void_bloodfire_main_spec.dds	699192	eca51228afe7ac6ed765e0ad9c1a8d3c	yes
+base/gfx/buildings/pact/building_pact_void_bloodfire_upgrade_addon_1_col.dds	174904	3651974587329979fe5936358b3190cb	yes
+base/gfx/buildings/pact/building_pact_void_bloodfire_upgrade_addon_1_spec.dds	43832	92111754c402505f59dd893cd93ee874	yes
+base/gfx/buildings/pact/building_pact_void_bloodfire_upgrade_addon_2_col.dds	174904	40f27946ce43862f72ed9f4b8c5270fc	yes
+base/gfx/buildings/pact/building_pact_void_bloodfire_upgrade_addon_2_spec.dds	43832	4ffa342a56dff21013837b50aaf08ec9	yes
+base/gfx/buildings/pact/building_pact_void_bloodfire_upgrade_main_col.dds	699192	5d3bab0ab74f9db6ce36caaa34663c5b	yes
+base/gfx/buildings/pact/building_pact_void_bloodfire_upgrade_main_spec.dds	174904	36aba67058f77f7cf31edd64e8bf4cfb	yes
+base/gfx/buildings/pact/building_pact_void_dark_fortress_frame_col.dds	699192	722092b038f509edd56cbd619df2fc94	yes
+base/gfx/buildings/pact/building_pact_void_dark_fortress_frame_spec.dds	174904	74619495a5b0c7a47df55f628d0913b3	yes
+base/gfx/buildings/pact/building_pact_void_dark_fortress_main_col.dds	2796344	f50566c31566a8ba56b0e292305c55d4	yes
+base/gfx/buildings/pact/building_pact_void_dark_fortress_main_spec.dds	699192	2ae314cb1b234cef3baa97c5d208a8e1	yes
+base/gfx/buildings/pact/building_pact_void_ground_col.dds	1398256	d6f4bbfa82d6285d9d855d71e1e5b60e	yes
+base/gfx/buildings/pact/building_pact_void_ground_fire_col.dds	1398256	66a4fc116303d0413790c99f5863038c	yes
+base/gfx/buildings/pact/building_pact_void_ground_fire_spec.dds	2872	abbc16da2cd5160193f4e0be954757fe	yes
+base/gfx/buildings/pact/building_pact_void_ground_shadow_col.dds	1398256	184a0ae32c3457f1740fa8f5be00db9f	yes
+base/gfx/buildings/pact/building_pact_void_ground_shadow_spec.dds	2872	abbc16da2cd5160193f4e0be954757fe	yes
+base/gfx/buildings/pact/building_pact_void_ground_spec.dds	2872	abbc16da2cd5160193f4e0be954757fe	yes
+base/gfx/buildings/pact/building_pact_void_hall_of_heroes_frame_col.dds	699192	b1e1fd165ebec8748b0dc9c41f2c06f2	yes
+base/gfx/buildings/pact/building_pact_void_hall_of_heroes_frame_spec.dds	174904	17783a9056274c21055f42ef0ea7791e	yes
+base/gfx/buildings/pact/building_pact_void_hall_of_heroes_main_col.dds	2796344	c936bb83a3efc3967e272019f3f92035	yes
+base/gfx/buildings/pact/building_pact_void_hall_of_heroes_main_spec.dds	699192	97b61b03abcbe366403e7720c08a947d	yes
+base/gfx/buildings/pact/building_pact_void_headquarter_frame_col.dds	699192	2f7167b1bc2a9031c40dafdf38d60347	yes
+base/gfx/buildings/pact/building_pact_void_headquarter_frame_spec.dds	174904	45ac098f4693ede22a82c851d8fd3a69	yes
+base/gfx/buildings/pact/building_pact_void_headquarter_main_col.dds	2796344	1e7dfed25e64044a0e3fa009c9cf29ee	yes
+base/gfx/buildings/pact/building_pact_void_headquarter_main_spec.dds	699192	23dbd6cc8144d55501719252d2cf9d47	yes
+base/gfx/buildings/pact/building_pact_void_headquarter_upgrade_darkelves_col.dds	699192	62693afe13b2a7d4ee79c886ba6bd4a0	yes
+base/gfx/buildings/pact/building_pact_void_headquarter_upgrade_darkelves_spec.dds	174904	3db2d8c6daa9468c588c115e94405daf	yes
+base/gfx/buildings/pact/building_pact_void_headquarter_upgrade_gargoyles_col.dds	699192	5417caf5ce8de84af571b23615598e84	yes
+base/gfx/buildings/pact/building_pact_void_headquarter_upgrade_gargoyles_spec.dds	174904	84fc1b90bc895f3a864dc554da58ad6d	yes
+base/gfx/buildings/pact/building_pact_void_headquarter_upgrade_shadows_col.dds	699192	f5106902ffe0fad1686f41fdb0e56671	yes
+base/gfx/buildings/pact/building_pact_void_headquarter_upgrade_shadows_spec.dds	174904	67b35fabe56692f7ef0a4f0516b8be83	yes
+base/gfx/buildings/pact/building_pact_void_onyx_temple_frame_col.dds	699192	b694f92db23653313b329c5bc7eb9ccc	yes
+base/gfx/buildings/pact/building_pact_void_onyx_temple_frame_spec.dds	174904	057b16382b87793582f9c3f0e3805726	yes
+base/gfx/buildings/pact/building_pact_void_onyx_temple_main_col.dds	2796344	8fa8797f1add1b72070b02e7a63e7b67	yes
+base/gfx/buildings/pact/building_pact_void_onyx_temple_main_spec.dds	699192	54b280658437a9eafb009212e533fcdb	yes
+base/gfx/buildings/pact/building_pact_void_onyx_temple_upgrade_col.dds	699192	b774894617c28b03c33ce28193dfee73	yes
+base/gfx/buildings/pact/building_pact_void_onyx_temple_upgrade_spec.dds	174904	d26b914a78f867648870937989a02280	yes
+base/gfx/buildings/pact/building_pact_void_shadow_crystal_frame_col.dds	699192	d5dfb7381f0747aeb0a82f8a27221ebe	yes
+base/gfx/buildings/pact/building_pact_void_shadow_crystal_frame_spec.dds	174904	6ed6614d87ea687c20ede9fc4cae7322	yes
+base/gfx/buildings/pact/building_pact_void_shadow_crystal_main_col.dds	2796344	d852e6df7ff0577ca52b61366c6e9cbb	yes
+base/gfx/buildings/pact/building_pact_void_shadow_crystal_main_spec.dds	699192	4010971b53ed64db0f04c35348cf7c33	yes
+base/gfx/buildings/pact/building_pact_void_smeltery_frame_col.dds	699192	4527c2464d04d34d7c867e842063437c	yes
+base/gfx/buildings/pact/building_pact_void_smeltery_frame_spec.dds	174904	d65638aeebe05c7e6ed39b61dde96557	yes
+base/gfx/buildings/pact/building_pact_void_smeltery_main_addon_col.dds	699192	5fde469eef114b8d4647a5d1c264b0f2	yes
+base/gfx/buildings/pact/building_pact_void_smeltery_main_addon_spec.dds	174904	dab2db3fd2058af03c94dcafaaee5b61	yes
+base/gfx/buildings/pact/building_pact_void_smeltery_main_col.dds	2796344	3e29361a6dee0a6afcd590dae164ef47	yes
+base/gfx/buildings/pact/building_pact_void_smeltery_main_spec.dds	699192	5332b000b2c465e5b4858d34ae3e5dd7	yes
+base/gfx/buildings/pact/building_pact_void_spire_of_negation_addon_col.dds	699192	e7196a9f4d3147a27eba6d2535d6c6a3	yes
+base/gfx/buildings/pact/building_pact_void_spire_of_negation_addon_spec.dds	174904	c9659d00140b891ffa14083cda268f3b	yes
+base/gfx/buildings/pact/building_pact_void_spire_of_negation_frame_col.dds	699192	d94b5618b59fdf2b56810f748f65140d	yes
+base/gfx/buildings/pact/building_pact_void_spire_of_negation_frame_spec.dds	174904	c60584bc0e9ae0f48560d8eda898217b	yes
+base/gfx/buildings/pact/building_pact_void_spire_of_negation_main_col.dds	2796344	584c9fa3dbfedfa9343ab6cf63b6f8ab	yes
+base/gfx/buildings/pact/building_pact_void_spire_of_negation_main_spec.dds	699192	0102db1c2b91eb3f5663bb82a63d8e9d	yes
+base/gfx/buildings/pact/building_pact_void_spire_of_negation_upgrade_addon_col.dds	699192	99b268e731c115057614f1002f9176a6	yes
+base/gfx/buildings/pact/building_pact_void_spire_of_negation_upgrade_addon_spec.dds	174904	89ced41df191e67d3a13d8c871a1fef2	yes
+base/gfx/buildings/pact/building_pact_void_spire_of_negation_upgrade_main_col.dds	699192	ddc0763199de241c909680a78216eaff	yes
+base/gfx/buildings/pact/building_pact_void_spire_of_negation_upgrade_main_spec.dds	174904	e3be17876fc193b738ab52335d62a4aa	yes
+base/gfx/buildings/pact/building_pact_void_stonemason_addon_col.dds	699192	d22410f28d7dcc9dc5aca4ebe8027f7e	yes
+base/gfx/buildings/pact/building_pact_void_stonemason_addon_spec.dds	174904	3a1a5492de5519b93afd0a2167278caa	yes
+base/gfx/buildings/pact/building_pact_void_stonemason_frame_col.dds	699192	dec90867f50d1e4942bfaf8701d0a03b	yes
+base/gfx/buildings/pact/building_pact_void_stonemason_frame_spec.dds	174904	29b717cb49f8b8ccb55b55e87b1d9978	yes
+base/gfx/buildings/pact/building_pact_void_stonemason_main_col.dds	2796344	d25a32a97fc50d199d87c9da3379193e	yes
+base/gfx/buildings/pact/building_pact_void_stonemason_main_spec.dds	699192	6c2095eb1b6b53f7259a6c14db64865d	yes
+base/gfx/buildings/pact/building_pact_void_tower_frame_col.dds	699192	540c00bf3850942493b4f9fd10d2fed5	yes
+base/gfx/buildings/pact/building_pact_void_tower_frame_spec.dds	174904	421fa5b7e578b05c7e9fff192bec9e24	yes
+base/gfx/buildings/pact/building_pact_void_tower_main_col.dds	2796344	19258e174dbe729ce88302d94c698b58	yes
+base/gfx/buildings/pact/building_pact_void_tower_main_spec.dds	699192	4d831e182bc9fd29c4ad8803a3393fc2	yes
+base/gfx/buildings/pact/building_pact_void_tower_of_faces_decoration_col.dds	174904	9deb09cd45aba41611f7cb7a7070aea9	yes
+base/gfx/buildings/pact/building_pact_void_tower_of_faces_decoration_spec.dds	43832	f8918a655c72f66fa8d741c04f6bebe6	yes
+base/gfx/buildings/pact/building_pact_void_tower_of_faces_frame_col.dds	699192	4ee939cd0153a144eb3762a08dcfb1cc	yes
+base/gfx/buildings/pact/building_pact_void_tower_of_faces_frame_spec.dds	174904	9bf5942376029db4d8127dc7dcf76bda	yes
+base/gfx/buildings/pact/building_pact_void_tower_of_faces_main_col.dds	2796344	746ea713f58a8aa5d05c3b80ce450258	yes
+base/gfx/buildings/pact/building_pact_void_tower_of_faces_main_spec.dds	699192	40b3b9d2c210f48d6a646b6edd4879b8	yes
+base/gfx/buildings/pact/building_pact_void_tower_upgrade_darkelves_col.dds	699192	54164513506f028778ee76957bd9a2ef	yes
+base/gfx/buildings/pact/building_pact_void_tower_upgrade_darkelves_spec.dds	174904	3ae385c916c5d728883bc0de55ef8d51	yes
+base/gfx/buildings/pact/building_pact_void_tower_upgrade_gargoyles_col.dds	699192	340ef95787f7660ceb27d07adcd72944	yes
+base/gfx/buildings/pact/building_pact_void_tower_upgrade_gargoyles_spec.dds	174904	a4c9e4845d0d8fe2d7c13e76543af4b2	yes
+base/gfx/buildings/pact/building_pact_void_tower_upgrade_shadows_col.dds	699192	184f34747ea8f55c37e4a52f8136e2ac	yes
+base/gfx/buildings/pact/building_pact_void_tower_upgrade_shadows_spec.dds	174904	c992b2aacdbced06a807694de8039444	yes
+base/gfx/buildings/pact/building_pact_void_training_grounds_frame_col.dds	699192	f860d70b8832649b6726a8952101de89	yes
+base/gfx/buildings/pact/building_pact_void_training_grounds_frame_spec.dds	174904	81b653a41375d4fc329c176f21e31180	yes
+base/gfx/buildings/pact/building_pact_void_training_grounds_main_col.dds	2796344	d785312cd590e9478479f6aa3e83dfcc	yes
+base/gfx/buildings/pact/building_pact_void_training_grounds_main_spec.dds	699192	cb588371b048643b42b29fe51312fe11	yes
+base/gfx/buildings/pact/building_pact_void_training_grounds_upgrade_col.dds	699192	e764a13b25c87327ec8f4039d4917036	yes
+base/gfx/buildings/pact/building_pact_void_training_grounds_upgrade_spec.dds	174904	37bbf881e40106149edfa3d564f690c9	yes
 base/gfx/buildings/realm/building_realm_alchemist_decal.drs	866	1ae369256cfdd225b5369738ed0742bc	no: 63% original game data
 base/gfx/buildings/realm/building_realm_alchemist_frame.drs	33708	dcf47b139c5e97a3a6516492e3a497a8	yes
 base/gfx/buildings/realm/building_realm_alchemist_main.drs	129432	7d33685e3e8e2312b5084149073c77cc	yes
@@ -362,12 +476,26 @@ base/gfx/buildings/realm/building_realm_tower_upgrade_human.drs	85870	454874b493
 base/gfx/buildings/realm/building_realm_warrior_guild_decal.drs	866	5cfe66b325f891b91d1a74d96f20223d	no: 52% original game data
 base/gfx/buildings/realm/building_realm_warrior_guild_frame.drs	104934	821cb84754c4765e714d88b5ad9b6ac0	yes
 base/gfx/buildings/realm/building_realm_warrior_guild_main.drs	418108	1668f03fd08d1e4b11967ec9e6c1bf79	yes
-base/gfx/effects/effect_arrow_tower_hit.xml	16886	14cb2f46ebbca35b0ab528e0cd121352	no: 98% original game data
-base/gfx/effects/effect_arrow_tower_improved_hit.xml	31862	8ed440241ab71dc2029808d55a3868d4	no: 100% original game data
-base/gfx/effects/effect_arrow_tower_improved_trajectory.xml	23825	2759552c80ebe352601b7e1aef62c793	no: 99% original game data
-base/gfx/effects/effect_arrow_tower_trajectory.xml	16967	f57ad53eef85c281f538082dcbbd5469	no: 98% original game data
-base/gfx/effects/effect_misc_arrowtrail_sound.xml	16037	5665d89629ef627c8f61d4ef6e8ba484	no: 99% original game data
-base/gfx/effects/effect_misc_bolttrail_sound.xml	16037	5665d89629ef627c8f61d4ef6e8ba484	no: 99% original game data
+base/gfx/effects/Effect_PactVoid_Arachnis.xml	14779	7b5b0631a87917c1d4d2c20ff07d25b4	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_Assassin.xml	14784	73ca813d23202ae8fd504074c4ed6c9d	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_BladeL.xml	14793	b50b7d544015b068c19f01c17154ed84	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_BladeR.xml	14793	f916d04d9b4dc9faa63ff68a568d4368	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_DaggerL.xml	14794	3f82f45aff35ecb7b534aa487f6fbbc3	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_DaggerR.xml	14794	20dac6af45e3de3907162b50380a5f89	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_Knight.xml	14790	7791364ec9a32933cdb6cefdab5fa978	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_LampFire.xml	15859	99964400598b1ed86d3bb34cdce81ef1	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_LampGreen.xml	15859	b21dd95af42e04fa84249c15a25436d2	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_LampMagenta.xml	15859	3bc22974f0e3177f4f9ac17cd4eec5de	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_LampViolet.xml	15859	d2aa4aeb8d802351827ce7a8a5d08d5b	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_NecroAura.xml	14784	95da2816e1939aa4cc6bc2f9dd062962	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_NecroStaff.xml	14795	30c4fe1d7223d0766d266452d7840ce3	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_Nightmare.xml	21659	17f2388fddf23a41fc9d3de1860c1eb4	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_Ravage.xml	28531	14120f49f627fe90773a9296c30fbf20	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_Staff.xml	14795	cfce9c99c35a9fc785bffe2eafe6fe5d	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_Stone.xml	14777	64861ce13aad4188c6660c4763fc8d5a	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_Sword.xml	14795	9bee1bb96d7abb1cd4ce9243db05520e	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_Thrall.xml	21658	f7ccfe9eb2bf3c42fe356747c17a5e02	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_Titan.xml	28524	36ce1def6433106c03f7ec85fb0aba49	no: effect, sound or data XML
 base/gfx/effects/Effect_RealmBase_LampAmber.xml	9001	7c2b975cc154f41ea092519bd93a7687	no: 97% original game data
 base/gfx/effects/Effect_RealmBase_LampBlue.xml	9001	8a9b67cc70721ab560f14ce200151de5	no: 97% original game data
 base/gfx/effects/Effect_RealmBase_LampPurple.xml	9001	e72ddfaf37ee11459fc0329778f2474f	no: 97% original game data
@@ -431,6 +559,12 @@ base/gfx/effects/TX_RealmTower_Missile_col.dds	87536	7a359c738aa525f6a6e131a6a19
 base/gfx/effects/TX_RealmTower_Missile_spec.dds	87536	31cf67a60ccfdb23e51d28b5da79a5e4	yes
 base/gfx/effects/TX_RealmTower_Shot_col.dds	5616	2a0144b996f9f46d85140779725dd184	yes
 base/gfx/effects/TX_RealmTower_Shot_spec.dds	5616	2854e50d03bf1ef6c6de9d063c5394d9	yes
+base/gfx/effects/effect_arrow_tower_hit.xml	16886	14cb2f46ebbca35b0ab528e0cd121352	no: 98% original game data
+base/gfx/effects/effect_arrow_tower_improved_hit.xml	31862	8ed440241ab71dc2029808d55a3868d4	no: 100% original game data
+base/gfx/effects/effect_arrow_tower_improved_trajectory.xml	23825	2759552c80ebe352601b7e1aef62c793	no: 99% original game data
+base/gfx/effects/effect_arrow_tower_trajectory.xml	16967	f57ad53eef85c281f538082dcbbd5469	no: 98% original game data
+base/gfx/effects/effect_misc_arrowtrail_sound.xml	16037	5665d89629ef627c8f61d4ef6e8ba484	no: 99% original game data
+base/gfx/effects/effect_misc_bolttrail_sound.xml	16037	5665d89629ef627c8f61d4ef6e8ba484	no: 99% original game data
 base/gfx/figures/fraction_1/figure_realm_bladetrooper.ams	2797	802460891cfcb34699a1752d36d93f3a	no: 100% original game data
 base/gfx/figures/fraction_1/figure_realm_bladetrooper.drs	176656	2f7a534b55394bd949aa6164e9822e0e	yes
 base/gfx/figures/fraction_1/figure_realm_bladetrooper_col.dds	349680	9da3c7adabccfb765d52d734ecbf36ca	yes
@@ -654,6 +788,146 @@ base/gfx/figures/fraction_1/weapon_realm_railrifle_spec.dds	349680	de9f8c95bb4d6
 base/gfx/figures/fraction_1/weapon_realm_rockdrill.drs	14038	430ce40e0756a65e3ffa729f1a40dd89	yes
 base/gfx/figures/fraction_1/weapon_realm_starblade.drs	14070	2beb0d2591af8fc222960baa329f2ff8	yes
 base/gfx/figures/fraction_1/weapon_realm_weldgun.drs	10178	91f5656a1793d1687da0157b11cfd8c3	yes
+base/gfx/figures/fraction_3/figure_voidelf_arachnis.ams	3227	a05c3e626169ea9ca608a23798178843	no: animation list of the original
+base/gfx/figures/fraction_3/figure_voidelf_arachnis.drs	523900	5269ac7f55da97dc7c0e8d13d83c4761	no: 28% original game data
+base/gfx/figures/fraction_3/figure_voidelf_arachnis_col.dds	1398256	9a51ac9b3d585756ccd253e78d6fe5d0	yes
+base/gfx/figures/fraction_3/figure_voidelf_arachnis_spec.dds	1398256	2a70772c40953cf9a3c89b08d8e7edfe	yes
+base/gfx/figures/fraction_3/figure_voidelf_necromancer.ams	2998	9c50f03db11a9a9a2dfbd4dc31ec7e7d	no: animation list of the original
+base/gfx/figures/fraction_3/figure_voidelf_necromancer.drs	270191	933bf5dba45044d830083996c89d5e4d	no: 27% original game data
+base/gfx/figures/fraction_3/figure_voidelf_necromancer_col.dds	1398256	a7f0770899f2f90a109b548b9f9605c6	yes
+base/gfx/figures/fraction_3/figure_voidelf_necromancer_spec.dds	1398256	d70f6d766c745d950832e7a82f78676b	yes
+base/gfx/figures/fraction_3/figure_voidelf_shadowblade.ams	2914	18189ba78c93143142b8051613da83e1	no: animation list of the original
+base/gfx/figures/fraction_3/figure_voidelf_shadowblade.drs	261222	ebf09ba52fbdfd7b5df9920d71bbeb46	no: 28% original game data
+base/gfx/figures/fraction_3/figure_voidelf_shadowblade_col.dds	1398256	4e7a5a81725af666bd8c0e1265a9e209	yes
+base/gfx/figures/fraction_3/figure_voidelf_shadowblade_spec.dds	1398256	e8f3ec2677e490bc16473880a3b649e3	yes
+base/gfx/figures/fraction_3/figure_voidelf_shadowknight.ams	2947	e0db376fce0f450cdba7e7ee61bc9c24	no: animation list of the original
+base/gfx/figures/fraction_3/figure_voidelf_shadowknight.drs	460821	5771b8612d52fef09fceb3553642663d	no: 28% original game data
+base/gfx/figures/fraction_3/figure_voidelf_shadowknight_col.dds	1398256	233c8be4f938d5218a6517a2311e33c9	yes
+base/gfx/figures/fraction_3/figure_voidelf_shadowknight_spec.dds	1398256	d24a14f1ff7d9746ab97d89b6330cef8	yes
+base/gfx/figures/fraction_3/figure_voidelf_slave.ams	3881	1e21aa4653780139383f183ffb65f5b4	no: animation list of the original
+base/gfx/figures/fraction_3/figure_voidelf_slave.drs	276048	e69f551f62fb942197a07bb5eb03efc3	no: 27% original game data
+base/gfx/figures/fraction_3/figure_voidelf_slave_attackright.ska	19760	199ff698c79468aa0f6ccb99a9580f20	yes
+base/gfx/figures/fraction_3/figure_voidelf_slave_build.ska	16880	55b33bf616090d6b8359fd1a3ab41505	yes
+base/gfx/figures/fraction_3/figure_voidelf_slave_carryshoulder.ska	8672	cc0d3aef7b0ec41a468da490b51269d6	yes
+base/gfx/figures/fraction_3/figure_voidelf_slave_chop.ska	29840	8478b5048b6b5655b7c9ea8eb2b130a4	yes
+base/gfx/figures/fraction_3/figure_voidelf_slave_chop_silver.ska	29840	8478b5048b6b5655b7c9ea8eb2b130a4	yes
+base/gfx/figures/fraction_3/figure_voidelf_slave_chop_stone.ska	29840	8478b5048b6b5655b7c9ea8eb2b130a4	yes
+base/gfx/figures/fraction_3/figure_voidelf_slave_col.dds	1398256	64ef919e51d007e7157e400dc8bc3317	yes
+base/gfx/figures/fraction_3/figure_voidelf_slave_die.ska	41936	9f96b0fedd4a17e56f300da6c79fdb0b	yes
+base/gfx/figures/fraction_3/figure_voidelf_slave_hit1.ska	5072	caa215fdf48e6b18c67d96a740d252e0	no: 11% original game data
+base/gfx/figures/fraction_3/figure_voidelf_slave_hit2.ska	5072	848416fd3e8103828ba3ce4a35927597	no: 11% original game data
+base/gfx/figures/fraction_3/figure_voidelf_slave_hit3.ska	5072	083581db4b85748ad144f58fefd57410	no: 11% original game data
+base/gfx/figures/fraction_3/figure_voidelf_slave_idle.ska	18680	5df2fc65c1810d5e9756a396573a6121	yes
+base/gfx/figures/fraction_3/figure_voidelf_slave_idleshoulder.ska	15116	7b7608f5f3a2bbc743f47dccc8a1a607	yes
+base/gfx/figures/fraction_3/figure_voidelf_slave_idlespecial.ska	30344	293f36536b00886b7434fc2f823fc555	yes
+base/gfx/figures/fraction_3/figure_voidelf_slave_idlewar.ska	12704	aac1d96f4eb648d4a567781ca0941944	yes
+base/gfx/figures/fraction_3/figure_voidelf_slave_pick_lenya.ska	26960	c092595c0106d9ff8b62c990a8973e40	yes
+base/gfx/figures/fraction_3/figure_voidelf_slave_run.ska	9248	2166fe0c93e0bb971a2e746cb77061d5	yes
+base/gfx/figures/fraction_3/figure_voidelf_slave_spec.dds	1398256	ac98dc6496f5b85460f105176558aa37	yes
+base/gfx/figures/fraction_3/figure_voidelf_slave_walk.ska	9968	fec6378b629406c6d4cc13af1b14f03c	yes
+base/gfx/figures/fraction_3/figure_voidelf_sorceress.ams	2968	c1efb95e7e3eda082a72c6d8e7a6fb6e	no: animation list of the original
+base/gfx/figures/fraction_3/figure_voidelf_sorceress.drs	347047	7f25a6fb217cc78a013b2587f96b143a	no: 28% original game data
+base/gfx/figures/fraction_3/figure_voidelf_sorceress_col.dds	1398256	084c1d83180b3f35f9705d9d217e2faf	yes
+base/gfx/figures/fraction_3/figure_voidelf_sorceress_spec.dds	1398256	3bbb9155361c2e08edd4f834032df478	yes
+base/gfx/figures/fraction_3/figure_voidelf_titan.ams	3182	9dcaed5c5f5f4a611180ed25eda7f9c8	no: animation list of the original
+base/gfx/figures/fraction_3/figure_voidelf_titan.drs	496564	c855e73804c95e474c8bdbb2bd81dde1	no: 28% original game data
+base/gfx/figures/fraction_3/figure_voidelf_titan_col.dds	1398256	46e5c5cf4f8a75fa3286be8d8b10be0a	yes
+base/gfx/figures/fraction_3/figure_voidelf_titan_spec.dds	1398256	377e5bb6bf0909f734c840ef96641613	yes
+base/gfx/figures/fraction_3/figure_voidgarg_fire.ams	3047	7155fc5afa446e91bd54f1f6fa5d9977	no: animation list of the original
+base/gfx/figures/fraction_3/figure_voidgarg_fire.drs	385219	1815545624ce342b3ff959ad500591e6	no: 29% original game data
+base/gfx/figures/fraction_3/figure_voidgarg_fire_col.dds	1398256	1b6a721328eff9cd2e2ee031a89fa26a	yes
+base/gfx/figures/fraction_3/figure_voidgarg_fire_spec.dds	1398256	9f9ef19b7feaa2db0f514ccbb54a36e5	yes
+base/gfx/figures/fraction_3/figure_voidgarg_ice.ams	3031	8db5f0025e5d2920d82e52689b468281	no: animation list of the original
+base/gfx/figures/fraction_3/figure_voidgarg_ice.drs	459117	2aa40fcc33cf22b133e2c062222ab526	no: 29% original game data
+base/gfx/figures/fraction_3/figure_voidgarg_ice_col.dds	1398256	7419966874f0de82b15ad5575fb07f11	yes
+base/gfx/figures/fraction_3/figure_voidgarg_ice_spec.dds	1398256	0d4071e28705b372e1f5125199ce504c	yes
+base/gfx/figures/fraction_3/figure_voidgarg_stone.ams	2841	f817c23f96662014a0e91bf1bf5e53a7	no: animation list of the original
+base/gfx/figures/fraction_3/figure_voidgarg_stone.drs	297357	8410b7ae7e9302070300efd8fcc6a686	no: 29% original game data
+base/gfx/figures/fraction_3/figure_voidgarg_stone_col.dds	1398256	aadccc3afaa9de360f4d058ffdcaa16d	yes
+base/gfx/figures/fraction_3/figure_voidgarg_stone_spec.dds	1398256	53bf3f0aab7b7ce8e4c339a870cd79dc	yes
+base/gfx/figures/fraction_3/figure_voidsh_assassin.ams	3021	60b477a78af1572411e55db128e6d1d3	no: animation list of the original
+base/gfx/figures/fraction_3/figure_voidsh_assassin.drs	184578	0e22e7fe4b114dd09526c48e1321a757	no: 28% original game data
+base/gfx/figures/fraction_3/figure_voidsh_assassin_col.dds	1398256	ea6e6936f2b89ad2cde32d0f1c5b39fe	yes
+base/gfx/figures/fraction_3/figure_voidsh_assassin_spec.dds	1398256	71053b34092bd0b963c91bb8185a8c79	yes
+base/gfx/figures/fraction_3/figure_voidsh_nightmare.ams	3190	8d7876b552c5cf29e654ba0295506c4c	no: animation list of the original
+base/gfx/figures/fraction_3/figure_voidsh_nightmare.drs	319359	3d689627ce6cb85af57f5de2446d1a85	no: 28% original game data
+base/gfx/figures/fraction_3/figure_voidsh_nightmare_col.dds	1398256	e381523d872e042f9927fd6f788793ee	yes
+base/gfx/figures/fraction_3/figure_voidsh_nightmare_spec.dds	1398256	866b2d8aa38cb4ea4c32836cfa3d1962	yes
+base/gfx/figures/fraction_3/figure_voidsh_ravage.ams	2993	e44159dc877cb091e9f2f80f1a7baee7	no: animation list of the original
+base/gfx/figures/fraction_3/figure_voidsh_ravage.drs	322663	e332f2055b0823a59592ca9117271e62	no: 28% original game data
+base/gfx/figures/fraction_3/figure_voidsh_ravage_col.dds	1398256	ed4c198037dd28c5c7a617e24d2a167b	yes
+base/gfx/figures/fraction_3/figure_voidsh_ravage_spec.dds	1398256	6b9501e29635e77bd84ee0fabb9575a5	yes
+base/gfx/figures/fraction_3/weapon_voidelf_necromancer_staff.drs	30826	585bea739add25e212e048deeb68e186	yes
+base/gfx/figures/fraction_3/weapon_voidelf_necromancer_staff_col.dds	349680	8d3468da6b90a1d4f8bd6fe29a303c26	yes
+base/gfx/figures/fraction_3/weapon_voidelf_necromancer_staff_spec.dds	349680	3eb9afef8f989af87658ad0b8dab1c95	yes
+base/gfx/figures/fraction_3/weapon_voidelf_shadowblade_dagger.drs	21032	94991575c61ebc4d17dc3e82a30c8147	yes
+base/gfx/figures/fraction_3/weapon_voidelf_shadowblade_dagger_col.dds	349680	f5453abab1fba11118415a73eb2cb8b7	yes
+base/gfx/figures/fraction_3/weapon_voidelf_shadowblade_dagger_spec.dds	349680	c8646745f588585eff1f72a74b7555c7	yes
+base/gfx/figures/fraction_3/weapon_voidelf_shadowknight_shield.drs	31738	21169c92ff34b71c753e784ef99f02dc	yes
+base/gfx/figures/fraction_3/weapon_voidelf_shadowknight_shield_col.dds	349680	dd1259cb4c9b2180d0b9c67ca760a0b3	yes
+base/gfx/figures/fraction_3/weapon_voidelf_shadowknight_shield_spec.dds	349680	4140f34159f154a2109a6daffbd3a34f	yes
+base/gfx/figures/fraction_3/weapon_voidelf_shadowknight_sword.drs	24648	4329e454486d9681b06604aaa60f44e1	yes
+base/gfx/figures/fraction_3/weapon_voidelf_shadowknight_sword_col.dds	349680	10211da8987ab9060e99d7a82aa38621	yes
+base/gfx/figures/fraction_3/weapon_voidelf_shadowknight_sword_spec.dds	349680	bc1adc1dd03f8fd8ba877daffa5edb19	yes
+base/gfx/figures/fraction_3/weapon_voidelf_slave_axe.drs	48770	33708e1f90c42ee74eaeaa89ea21eabf	yes
+base/gfx/figures/fraction_3/weapon_voidelf_slave_axe_col.dds	349680	89fcf7b90279434f35985eaac8e0d58c	yes
+base/gfx/figures/fraction_3/weapon_voidelf_slave_axe_spec.dds	349680	b91ce3aed47e1af2ae3a779fd2cb910c	yes
+base/gfx/figures/fraction_3/weapon_voidelf_slave_hammer.drs	22928	56e514672ebfe81589bb1e3848713c1a	yes
+base/gfx/figures/fraction_3/weapon_voidelf_slave_hammer_col.dds	349680	62c3196609c01328f8ee44cf3d4857a9	yes
+base/gfx/figures/fraction_3/weapon_voidelf_slave_hammer_spec.dds	349680	10be0c45aefc5affcf72c65c46e7cf28	yes
+base/gfx/figures/fraction_3/weapon_voidelf_slave_pickaxe.drs	22942	30741ba3c1509480086c676a7d62f433	yes
+base/gfx/figures/fraction_3/weapon_voidelf_slave_pickaxe_col.dds	349680	d42e5a9917a49b752237949b244d3799	yes
+base/gfx/figures/fraction_3/weapon_voidelf_slave_pickaxe_spec.dds	349680	1bd8cc9b8f237d96a979192ef1a74003	yes
+base/gfx/figures/fraction_3/weapon_voidelf_slave_sickle.drs	20028	6d904349ddf2a3a4f81e198ebe211694	yes
+base/gfx/figures/fraction_3/weapon_voidelf_slave_sickle_col.dds	349680	6cf5662a7d5f6fc5726cc2320e9b7f18	yes
+base/gfx/figures/fraction_3/weapon_voidelf_slave_sickle_spec.dds	349680	9fa3b428935bf07bc2104cfcddbe937d	yes
+base/gfx/figures/fraction_3/weapon_voidelf_sorceress_staff.drs	45954	bd9334d57ffd4d0bd742329e78aed8ec	yes
+base/gfx/figures/fraction_3/weapon_voidelf_sorceress_staff_col.dds	349680	9aaa5068a0f9d2e229b1ad4921db1408	yes
+base/gfx/figures/fraction_3/weapon_voidelf_sorceress_staff_spec.dds	349680	f86f1d13e1abaded2c167b8b50f642cf	yes
+base/gfx/figures/fraction_3/weapon_voidsh_assassin_dagger.drs	9116	d0ef9c7c04bd78126d7872adc4773df9	yes
+base/gfx/figures/fraction_3/weapon_voidsh_assassin_dagger_col.dds	349680	bbd4003cf0b3e7c690d89a97a375dde2	yes
+base/gfx/figures/fraction_3/weapon_voidsh_assassin_dagger_spec.dds	349680	49e6ba1b2095bf600288b9156a78e603	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_academy_upgrade_up.tga	10044	539c4dda2a5876b796476d75b7c27c49	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_alchemist_up.tga	10044	37e3cca7b1f67550c880dbfd04e3a0d9	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_beetle_breeder_upgrade_up.tga	10044	61d25f186c7bd38ff48516299538fe4a	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_bloodfire_up.tga	10044	70382a29c30e1c732312d379056d884f	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_dark_fortress_up.tga	10044	9ba2fc84ff5141e03d956f5f9dcf9017	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_farm_up.tga	10044	c832022a323c313de751359ca77dd175	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_hall_of_heroes_up.tga	10044	11136cab08b05f4891b89a3cf2bddb52	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_headquarter_darkelf_upgrade_up.tga	10044	7fab11b75ed0c2c4fc6b10ac9d3bb7b5	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_headquarter_gargoyl_upgrade_up.tga	10044	36fbdcbe91404fd118821e95cd0684e0	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_headquarter_shadow_upgrade_up.tga	10044	88045dd360b31b6102fe541cd3a2a8e0	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_headquarter_up.tga	10044	6f9ce19b93d6a83f969f79ca1cb5402e	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_magma_forge_upgrade_up.tga	10044	07c570917bc3b3056589e0bfd7dd58f5	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_onyx_temple_up.tga	10044	878ff321b530b593e3e074a9b15612cb	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_shadow_cathedral_upgrade_up.tga	10044	41596e08561344d4d3fbedbdf96e7eea	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_shadow_crystal_up.tga	10044	86c1f3187762f3006a935c4a9ac71995	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_silver_dome_upgrade_up.tga	10044	4a4c66d357e8ff0fd5a1f3f905915b36	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_smeltery_up.tga	10044	758aad8a133d756a2eb1106ae185a116	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_spire_of_negation_up.tga	10044	d825ab3e1ba6ac1c30dbdec884d541f0	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_stonemason_up.tga	10044	3fc655c239ad7d826164f3747aba9676	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_tower_darkelf_upgrade_up.tga	10044	5a6c34df3faec63a7f456ce4a6b031ad	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_tower_gargoyl_upgrade_up.tga	10044	d220a550d66350f10378fa0509cd9c5f	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_tower_of_faces_up.tga	10044	45b32fdb18a82384572a76f42cb60b69	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_tower_shadow_upgrade_up.tga	10044	fcb1efa7fab67731b4912d2425e903f3	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_tower_up.tga	10044	ccff91087a7328b11df3783cd122f675	yes
+base/gfx/ui/icon/buildings/pakt/icon_building_pakt_training_grounds_up.tga	10044	db0d6a789c681620b23056a2529202d4	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_arachnis_up.tga	10044	9a8987b5a5ac41abfb4c935b62c16485	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_gargoyle_fire_up.tga	10044	8f8f0fa05f216225ade594d22fbbba86	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_gargoyle_ice_up.tga	10044	1e5db71c23e83eaab13aede2b5b4278e	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_gargoyle_stone_up.tga	10044	3e65fc74d1d84eb0d5a3d01d74c2bfb0	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_necromancer_up.tga	10044	10a2dae521960c3796963ff3d79848c1	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_shadow_assasin_up.tga	10044	ca0060f6699543a4ecde2a91b9ba1631	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_shadow_nightmare_up.tga	10044	53d568e289d9dc05231e7dc906f083fc	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_shadow_ravage_up.tga	10044	5c15fd2f7e51a96b04a8f3fed98b3480	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_shadowblade_up.tga	10044	153194760e2828e4dbc0bcc76bde9531	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_shadowknight_up.tga	10044	d1ff3d4183f52008c65a19b69b1a8cb6	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_sorceress_up.tga	10044	dbc63e2fd7eef5678db069c9a104a480	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_titan_up.tga	10044	e84095525aaca15e73de3bb8b45da409	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_worker_iron_up.tga	10044	52dbc3e23e1b98cee512a687d4e646b2	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_worker_lenya_up.tga	10044	955a527589686dcde73cd567bc0beeb5	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_worker_stone_up.tga	10044	63043bf46a65c63771f1d08f80b9522c	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_worker_up.tga	10044	781b328848da5e8c3b076ec9929bde2c	yes
 base/gfx/ui/icon/units/realm/icon_unit_realm_dwarven_defender_up.tga	10044	ba29001c1f94be827505b56c0bc30145	yes
 base/gfx/ui/icon/units/realm/icon_unit_realm_dwarven_elite_up.tga	10044	5b7a692566541425f1ba59be77e3fddb	yes
 base/gfx/ui/icon/units/realm/icon_unit_realm_dwarven_onager_up.tga	10044	3e811f94f3d52d8d026d2368073978c3	yes
@@ -683,6 +957,26 @@ base/map/pvp/p330_pvp_nine_shadows_mountain.map	2627379	353bd116128767c51b6a3bf6
 base/map/pvp/p331_pvp_windtalker_gash.map	786594	879cc8974f200aa955c15454c5cb0fd6	no: game map
 base/map/pvp/p332_pvp_the_forsaken_shrine.map	2965951	87d1f9d0ab8d5d7c678086b93aa41af8	no: game map
 base/map/pvpcommunity/compvpsuns.map	2032209	1c361ff326ce3fe362e16226aacfd172	no: game map
+base/sound/02_units/pact_thrall_beam1.wav	54728	49c58eca8a3850652552542a1ed7f157	yes
+base/sound/02_units/pact_thrall_beam2.wav	54728	bf874c9d26dfccecb95161c0a82d9396	yes
+base/sound/02_units/pact_thrall_beam3.wav	54728	531ac1da326765563e677ea09f1ffdab	yes
+base/sound/02_units/pact_thrall_crash1.wav	211724	e62b838405ac417dacdf52b3708983fb	yes
+base/sound/02_units/pact_thrall_crash2.wav	211724	516c301b86fca4f22dfaa744e91cbaa7	yes
+base/sound/02_units/pact_thrall_drill1.wav	92654	3a7e7c70ba0c59eab384114ed43badc6	yes
+base/sound/02_units/pact_thrall_drill2.wav	92654	4d6888b146a809063fe4af301fd9e8e4	yes
+base/sound/02_units/pact_thrall_drill3.wav	92654	e49ad13f58e41a781b3e022ad37c1264	yes
+base/sound/02_units/pact_thrall_drill4.wav	92654	cbdd384362fbc268477c65be3f9b8b27	yes
+base/sound/02_units/pact_thrall_hit1.wav	35324	ccc2a391d9ea4760304dfa3407de1685	yes
+base/sound/02_units/pact_thrall_hit2.wav	35324	177c2179618446d3d7e189715f7fa3fd	yes
+base/sound/02_units/pact_thrall_hit3.wav	35324	29bcf44e5e33a9edacff68a3d8bd5cbb	yes
+base/sound/02_units/pact_thrall_hover.wav	88244	0b383c75ec5900473cc97fe28f4b85b0	yes
+base/sound/02_units/pact_thrall_hoverfast.wav	58844	63435484b86c9062eb3a2ea47065d34c	yes
+base/sound/02_units/pact_thrall_weld1.wav	79424	6e59739e0645d690a8f78f0b4ee78c2a	yes
+base/sound/02_units/pact_thrall_weld2.wav	79424	ffe680d8ad90f770a9b22b7f4cdcd9b5	yes
+base/sound/02_units/pact_thrall_weld3.wav	79424	41522e6342c8e380e044351f425961f8	yes
+base/sound/02_units/pact_thrall_weld4.wav	79424	9349b2d65756621cab780d111ba30ecf	yes
+base/sound/02_units/pact_thrall_zap1.wav	52964	698418a9236653c0fd3e0cdd6d844919	yes
+base/sound/02_units/pact_thrall_zap2.wav	52964	4460fd6a9693551947bc1494caff9d20	yes
 base/sound/02_units/realm_blade_swing1.wav	54728	3f6916b29f9be0774bc9bece9ca454dc	yes
 base/sound/02_units/realm_blade_swing2.wav	61782	e94c2c4d3066bb6f59312e83219ace24	yes
 base/sound/02_units/realm_blade_swing3.wav	51200	afbfc50fae57f0373a1187ed955f5195	yes
@@ -850,3 +1144,4 @@ base/sound/figure_realm_missiletank.xml	2324	c970f7352c22eebb845803972dfa14f0	no
 base/sound/figure_realm_siegeguard.xml	6256	195f2fcc82ec8324492b0afd14282fce	no: 88% original game data
 base/sound/figure_realm_stalker.xml	4523	20289bdb573bb828d54e3c78306708f2	no: 89% original game data
 base/sound/figure_realm_strider.xml	4669	d50c2e3cd0ae4bbaee8683a050573d2f	no: 75% original game data
+base/sound/figure_voidelf_slave.xml	6110	3ce4778e01748daf722cd82cdc0e6095	no: effect, sound or data XML
