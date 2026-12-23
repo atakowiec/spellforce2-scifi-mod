@@ -68,7 +68,9 @@ e0=1e-4; Z3=(e0,)*3; mu=lambda c,k:tuple(q*k for q in c)
 ME=ELT('effect_lifetap_cast','name="spirale 1"'); BB=ELT('effect_lifetap_hit','name="skull"'); DE=ELT('effect_lifetap_cast','name="floor"'); LI=ELT('effect_pain_tower_hit','type="Light"'); EM=ELT('effect_lifetap_cast','name="hand left"')
 def mesh(n,f,L,Tk,Sk,spin=0,rot=(0,0,0),t=.5):
     b=nm(lk(ME.replace('ME_Spirale.drs',f+'.drs'),**L),n); b=key(b,'Translate',Tk); b=key(b,'Scale',Sk); b=key(b,'Color',[(0,(1,1,1))]); return key(b,'Rotate',[(0,rot),(.99,(rot[0],rot[1],rot[2]+spin))],t,'Loop' if spin else 'Clamp')
-def board(n,f,L,Tk,Sk,Ck,rot=0): b=nm(lk(BB.replace('BB_Skull.dds',f+'.dds'),**L),n); b=tr(b,Shape=0,Rotate=(0,0,rot)); return key(key(key(b,'Translate',Tk),'Scale',Sk),'Color',Ck)
+def board(n,f,L,Tk,Sk,Ck,rot=0):
+    b=nm(lk(BB.replace('BB_Skull.dds',f+'.dds'),**L),n); b=tr(b,Shape=0,Rotate=(0,0,rot),AlignY=0. if f.endswith('Soul') else 1.); Sk=[(t,tuple(x*.55 for x in v)) for t,v in Sk]   # Scale = half the size in metres; AlignY 1 = faces the camera
+    return key(key(key(b,'Translate',Tk),'Scale',Sk),'Color',Ck)
 def ring(n,L,c,t0,t1,s0,s1,p=(0,0,0),k=1.): return board(n,'BB_PactFx_Ring',L,[(0,p)],[(0,(s0,)*3),(t0,(s0,)*3),(t1,(s1,)*3)],[(0,(0,0,0)),(t0,(0,0,0)),(t0+.02,mu(c,k)),(t0+(t1-t0)*.4,mu(c,k*.8)),(t1,(0,0,0))])
 def flash(n,L,c,t0,t1,s,p=(0,0,0)): return board(n,'BB_PactFx_Star',L,[(0,p)],[(0,(s*.4,)*3),(t0,(s*.4,)*3),(t0+.05,(s,)*3),(t1,(s*.55,)*3)],[(0,(0,0,0)),(max(t0-.01,.001),(0,0,0)),(t0+.02,c),(t1,(0,0,0))])
 def decal(n,c,t0,t1,size,p=(0,0,0),floor=0,turn=1.5): b=nm(lk(DE.replace('DE_Lifetap.dds','DE_PactFx_Rune.dds'),floor=floor),n); b=tr(b,Color=c,Translate=p); b=key(b,'Rotate',[(0,(0,0,0)),(.99,(0,-turn,0))]); b=key(b,'Alpha',[(0,0.),(max(t0,.001),0.),(t0+.10,1.),(t1-.2,1.),(t1,0.)]); return key(b,'Size',[(0,size*.35),(t0+.18,size),(.99,size)])

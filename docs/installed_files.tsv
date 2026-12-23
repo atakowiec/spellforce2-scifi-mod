@@ -492,41 +492,41 @@ base/gfx/effects/DE_RealmFx_Cracks.dds	87536	ec228a7c79006d3e9431880cf35a0142	ye
 base/gfx/effects/DE_RealmFx_Med.dds	87536	e57f03ac1deff4c7bccc9219302e2df5	yes
 base/gfx/effects/DE_RealmFx_Sun.dds	87536	dda5a741187782e50ac7b1675fc8a22e	yes
 base/gfx/effects/DE_RealmFx_Volt.dds	87536	762e14ee4e59f3cf0f7bdfcd140b88c4	yes
-base/gfx/effects/Effect_PactFx_Devourer_Impact.xml	18937	b66503f71b0df47abcd363cb5fb6aeaa	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Devourer_Start.xml	15673	43b9a1a653fc3c485ea38c713c9d8a0f	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Ember_Cast.xml	21961	c36ecb8df347d115245512a4315e900a	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Devourer_Impact.xml	18961	b6d4c247fdca4fae9ec68dda4bd7da14	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Devourer_Start.xml	15679	429c3d466f76d8300c886cae84d93527	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Ember_Cast.xml	21979	c7d06556f61913305df801b96add8721	no: effect XML built on original game data
 base/gfx/effects/Effect_PactFx_Ember_Flight.xml	23873	419fc59ef83e65cf68e5d659efc42c23	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Ember_Hit.xml	25560	f518edd6a3ead9ea6169adc48907eeb0	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Ember_Resolve.xml	13399	89aab42e9c834fb896bfa8351d6c2600	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Frost_Cast.xml	27982	d84366e11d53c1cdce441e125c05512a	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Frost_Hit.xml	21425	e46eece51eddf07068e3b0ef856d1fd5	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Frost_Resolve.xml	50670	2ef35218df43e201940d013fef42b50b	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Ember_Hit.xml	25572	4fbc4d96419f61a29dabcae61fa6e786	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Ember_Resolve.xml	13411	5c9d8ea6a36653ddf7172ec21f853b2d	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Frost_Cast.xml	28000	3f3ec91eb1ee5325ba57e8a974c496cd	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Frost_Hit.xml	21437	111e69159f0aa1b41c91b1c73ee8fc78	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Frost_Resolve.xml	50682	21303c1f500d9d7921431d7521ef76de	no: effect XML built on original game data
 base/gfx/effects/Effect_PactFx_Gaze_Flight.xml	16039	6b19d41b498637168f326f023874b9d6	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Gaze_Hit.xml	15924	8bf5a45fc8a11613e2aaed3c61c1bda5	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Gaze_Resolve.xml	9818	9648c2aedc930b1f998180d26d08582c	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Herald_Cast.xml	23617	6d623c55cef57f5fbe190d761988438e	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Herald_Hit.xml	17707	e4a5c6fca49f94168712d6f0c08ba481	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Herald_Resolve.xml	29694	5e716d1c4345ddf4eca1a446dc8fd224	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Oracle_Cast.xml	22016	449841489198f52a2d8d46a15d83cbc0	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Oracle_Resolve.xml	29599	ed0dc88766b469ce4adf0652b70c0666	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Gaze_Hit.xml	15942	032d87b019aee5b8688152aa57832ed3	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Gaze_Resolve.xml	9836	305ba13758d883cf0e2bae33ed7b375c	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Herald_Cast.xml	23635	d46f5743331be3ec679453506fc9b57c	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Herald_Hit.xml	17725	1d05cacea020681727319c598513e608	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Herald_Resolve.xml	29706	1f555339e6d20b34d93acf60ea2e07ad	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Oracle_Cast.xml	22034	048e3464ec211945fb7a25ea84e5fa0b	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Oracle_Resolve.xml	29611	e4c849311d0052a3b17c7202bb5f9c22	no: effect XML built on original game data
 base/gfx/effects/Effect_PactFx_Raise_Cast.xml	22013	0a3ca227537feb786dc4e158e20690e5	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Raise_Hit.xml	12327	72c16ce818f95000dd5543dfa3465464	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Raise_Resolve.xml	21036	4729fd041077e14b2ea68e9ea7138e24	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Reaper_Hit.xml	14872	c49e242a76d99dc245b4b79c0b6894bc	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Reaper_Start.xml	15674	bfdc747eda69eaf81d009beece542319	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Rift_Cast.xml	25470	348b417db425c3833a6e1410c12992fa	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Rift_Open.xml	16470	752a63fa07eb8b6f7cb50ea64c93f1cf	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Rift_Resolve.xml	25472	23c6fd52bd16606275ce9f89c9198ad8	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Raise_Hit.xml	12333	d56e400b5c2ad8c590334c144f2e2dff	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Raise_Resolve.xml	21048	5ad1b568df32206ba126589a2b2c11b1	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Reaper_Hit.xml	14890	f38e05c6ff361931f79e834d06aa0607	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Reaper_Start.xml	15680	82dfa853f6a236641a76c30ea8350102	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Rift_Cast.xml	25482	8694355cf4e83da3a3b8ad4b08223a7a	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Rift_Open.xml	16482	6f432f18cf61bd3bd02a97900de50c96	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Rift_Resolve.xml	25484	f1cf644937d257ec8aba6924f506232e	no: effect XML built on original game data
 base/gfx/effects/Effect_PactFx_Soul_Cast.xml	21954	6de48dcdb37086d891ce61a66ad98b4c	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Soul_Hit.xml	13421	c32bcc2ef60fcde28ebd46cb2849fbc1	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Soul_Hit.xml	13433	dc38685bfc9b70c2aea633d23a8f75cb	no: effect XML built on original game data
 base/gfx/effects/Effect_PactFx_Soul_Resolve.xml	53540	19389e14a306ef3a1115767c4ffcd838	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_SpirePlus_Hit.xml	17719	65ddadc7e5f3fb3c96c3e65794061d1c	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_SpirePlus_Resolve.xml	51995	29480469ec1762aa7a3bf4e7f245b5ae	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Spire_Hit.xml	17719	d9574e8c3c8bd3f12d9b5feedf1c9354	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Spire_Resolve.xml	35489	a8d08e664293d80c043d7774b945fa8c	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Void_Hit.xml	17708	fe08e93988cfa160c43c879bb92d239d	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Wing_Hit.xml	14872	c050481680fc1a9f4535f8e19c4da889	no: effect XML built on original game data
-base/gfx/effects/Effect_PactFx_Wing_Start.xml	15669	8e302ff53c8c4bce8e657432436c8ae9	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_SpirePlus_Hit.xml	17737	c249432bedd40abaa88f8bd2d34171a0	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_SpirePlus_Resolve.xml	52007	7460d5ed6eb5289442acb266ddfb19f9	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Spire_Hit.xml	17737	014a19615cbcb782f719837d036e632b	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Spire_Resolve.xml	35501	6ee99d3c599b2a2f66eca40cd768a2c7	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Void_Hit.xml	17726	09721318fd3fdf4212e3ddd76dc09ab2	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Wing_Hit.xml	14890	9c6b0d34b87fd6e22d350d7485d7c753	no: effect XML built on original game data
+base/gfx/effects/Effect_PactFx_Wing_Start.xml	15675	67cd07feb244fe595687a23b951ecc83	no: effect XML built on original game data
 base/gfx/effects/Effect_PactVoid_Arachnis.xml	14779	7b5b0631a87917c1d4d2c20ff07d25b4	no: effect, sound or data XML
 base/gfx/effects/Effect_PactVoid_Assassin.xml	14784	73ca813d23202ae8fd504074c4ed6c9d	no: effect, sound or data XML
 base/gfx/effects/Effect_PactVoid_BladeL.xml	14793	b50b7d544015b068c19f01c17154ed84	no: effect, sound or data XML

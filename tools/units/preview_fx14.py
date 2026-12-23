@@ -49,7 +49,7 @@ def play(w,h,who,fx,t,base=None,**k):
             if ty=='Mesh':
                 q=load_static(FD+res)[0]; s=tv(e,'Scale',tt); r=tv(e,'Rotate',tt); cz,sz=math.cos(r[2]),math.sin(r[2]); Rz=np.array([[cz,sz,0],[-sz,cz,0],[0,0,1]]); V=((q['V']*s)@Rz+T); 
                 if s.max()>.002: Nn=(q['N']@Rz)@np.linalg.inv(H[:3,:3]).T; Nn/=np.linalg.norm(Nn,axis=1)[:,None]+1e-9; ME.append((np.ascontiguousarray((V@H[:3,:3]+H[3,:3]).astype('f4')),Nn.astype('f4'),q))
-            elif ty=='Billboard': SP.append((P_(T),tv(e,'Scale',tt),pic(res),0,0,tv(e,'Color',tt),1.,False,tv(e,'Rotate',tt)[2]))
+            elif ty=='Billboard': SP.append((P_(T),tv(e,'Scale',tt)*2,pic(res),0,0,tv(e,'Color',tt),1.,False,tv(e,'Rotate',tt)[2]))
             elif ty=='Decal': DC.append((P_(T),tv(e,'Size',tt)[0],pic(res),tv(e,'Color',tt),tv(e,'Alpha',tt)[0],tv(e,'Rotate',tt)[1]))
             elif ty=='Light': LT.append((P_(T),tv(e,'Color',tt),(tv(e,'Light Range',tt) if tv(e,'Light Range',tt) is not None else [6.])[0]))
             elif ty=='Emitter':
