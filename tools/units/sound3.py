@@ -1,0 +1,12 @@
+"""Sounds of the gunship and the robot horse"""
+import sound2 as S; from sound2 import *; S.D=OUT+'/snd3'; os.makedirs(S.D,exist_ok=True)
+for i,sd in enumerate((1,2,3),1):                                  # ducted fans: soft whoosh + blade tone, long fades so repeats overlap into a hum
+    n=int(1.9*SR); t=np.arange(n)/SR; r=np.random.default_rng(sd); f=92*(1+.01*np.sin(2*np.pi*2.1*t+sd)); p=osc(f); w=r.normal(size=n); x=.5*np.sin(p)+.35*np.sin(2*p+1)+.18*np.sin(4*p)+.10*np.sin(7.03*p)+bp(w,180,900)*.9*(1+.35*np.sin(p/2))+bp(w,900,2600)*.25; save(f'realm_gunship_hover{i}',x*np.sin(np.pi*t/1.9)**1.0,.55,.05,.1)
+for i,(d,sd) in enumerate(((.62,31),(.55,32),(.70,33),(.60,34)),1):   # arc: crack, 100 Hz buzz with random gaps, sizzle
+    n=int(d*SR); t=np.arange(n)/SR; r=np.random.default_rng(sd); w=r.normal(size=n); gate=np.repeat(r.uniform(.25,1,int(d/.011)+2),int(.011*SR))[:n]; env=np.where(t<.36,1,np.exp(-(t-.36)/.05)); buzz=np.sign(np.sin(osc(100+0*t)))*bp(w,1500,7000)*1.6+bp(np.sign(np.sin(osc(200+30*np.sin(40*t)))),300,3500)*.6; crack=bp(w,900,11000)*np.exp(-t/.012)*2.2+np.sin(osc(70+300*np.exp(-t/.01)))*np.exp(-t/.05); save(f'realm_gunship_zap{i}',np.tanh(1.3*(buzz*gate*env+crack)),.85,.001,.1)
+n=int(1.15*SR); t=np.arange(n)/SR; r=np.random.default_rng(41); u=t/1.15; p=osc(120+780*u**2); x=(np.sin(p)+.4*np.sin(2.01*p)+.25*bp(r.normal(size=n),1500,6000)*(.3+u))*(u**1.3)*(1+.3*np.sin(osc(8+40*u))); save('realm_gunship_charge',np.tanh(1.2*x),.6,.02,.05)
+for i,(a,b,sd) in enumerate(((330,520,51),(480,300,52),(260,610,53)),1):   # horse servo: two short glides, a metallic snort
+    n=int(.85*SR); t=np.arange(n)/SR; r=np.random.default_rng(sd); f=np.where(t<.28,a+(b-a)*t/.28,b+(a*.8-b)*np.clip((t-.34)/.2,0,1)); e=((t<.28)|((t>.34)&(t<.54)))*1.; e=lp(e,40); x=(np.sin(osc(f))+.5*np.sin(osc(2*f))+.3*np.sign(np.sin(osc(f/2))))*e*.6+bp(r.normal(size=n),400,2200)*np.exp(-((t-.66)/.06)**2)*1.2; save(f'realm_horse_servo{i}',x,.5,.01,.1)
+n=int(1.7*SR); t=np.arange(n)/SR; r=np.random.default_rng(61); f=420*np.exp(-t/.7)+35; x=(np.sin(osc(f))+.5*np.sin(osc(2.02*f))+.3*np.sign(np.sin(osc(f/3))))*np.exp(-t/.8)*.7+bp(r.normal(size=n),300,5000)*np.exp(-t/.15)*.9
+for k0,g in((.52,1.),(.78,.6),(1.02,.35)): k=int(k0*SR); m=n-k; u=np.arange(m)/SR; x[k:]+=g*(np.sin(osc(np.full(m,70.)))*np.exp(-u/.09)+sum(np.sin(2*np.pi*q*u)*np.exp(-u/.08) for q in(410,1130,2210))*.3)
+save('realm_horse_shutdown',np.tanh(1.2*x),.9,.001,.3)

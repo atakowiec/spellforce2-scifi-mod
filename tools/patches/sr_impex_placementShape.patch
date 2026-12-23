@@ -1,0 +1,31 @@
+diff --git a/sr_impex/definitions/drs_definitions.py b/sr_impex/definitions/drs_definitions.py
+index 99c9efd..9aec21f 100644
+--- a/sr_impex/definitions/drs_definitions.py
++++ b/sr_impex/definitions/drs_definitions.py
+@@ -144,6 +144,7 @@ class DRS(BaseContainer):
+             735146985: "cdrw_locator_list_node",
+             -196433635: "gd_locator_list_node",
+             -1424862619: "fx_master_node",
++            -1746446328: "placement_shape_node",
+         }
+         for attribute in node_information_map.values():
+             setattr(self, attribute, None)
+@@ -179,6 +180,7 @@ class DRS(BaseContainer):
+             "CDrwLocatorList": "cdrw_locator_list_node",
+             "CGdLocatorList": "gd_locator_list_node",
+             "FxMaster": "fx_master_node",
++            "placementShape": "placement_shape_node",
+         }
+ 
+         for _ in range(self.node_count - 1):
+@@ -224,6 +226,10 @@ class DRS(BaseContainer):
+                 self.fx_master = FxMaster().read(reader)
+                 continue
+ 
++            if val == "placementShape":
++                self.placement_shape_raw = reader.read(node_info.node_size)
++                continue
++
+             if val == "CGdLocatorList":
+                 # Defer fallback selection until every modern node was read.
+                 self.gd_locator_list_raw = reader.read(node_info.node_size)

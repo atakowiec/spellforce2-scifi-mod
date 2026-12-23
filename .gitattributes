@@ -1,0 +1,9 @@
+* text=auto
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.drs binary
+*.dds binary
+*.ska binary
+*.tga binary
+*.wav binary
+*.bin binary

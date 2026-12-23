@@ -1,0 +1,852 @@
+path	bytes	md5	in_repo
+addon1/map/PVP/pvp1vs1vs1vs1.map	2372914	7f289d38b8255c9fa2c19aeb7a665753	no: game map
+addon1/map/PVP/pvp2vs2eis.map	2168862	840bb7418aa33cf5941e927dfeae731e	no: game map
+base/data/GameData.cff	241396	da87b2ce2ab54576a00fbf4eff9d5bbc	no: game database
+base/data/GdBaseValues.xml	1567	d3d29c1016a54ee5a88f808fb8d6af80	no: 98% original game data
+base/data/workertools.xml	2855	88b6ea1589d751617e703bb445713e7d	no: 95% original game data
+base/gfx/buildings/clan/building_clan_alchemist_addon.drs	49819	2a1fa108f93c21180e7af79141eed4c3	no: 67% original game data
+base/gfx/buildings/clan/building_clan_alchemist_col.dds	699192	cdee2415f22d400d1ce0d4598b391be9	yes
+base/gfx/buildings/clan/building_clan_alchemist_decal.drs	860	10c3d5025f9b1626ff3ddd707c56965c	no: 63% original game data
+base/gfx/buildings/clan/building_clan_alchemist_frame.drs	79234	e006706e4b46ea93af1d2e5a5933ca89	yes
+base/gfx/buildings/clan/building_clan_alchemist_main.drs	100472	081c95b8f60ecbfb9103c9897be4bed3	yes
+base/gfx/buildings/clan/building_clan_alchemist_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_arena_col.dds	699192	2fbcb9f9321cb371373002c3f5cfae44	yes
+base/gfx/buildings/clan/building_clan_arena_decal.drs	860	f18778af730df8d47e9fafc4048d2328	no: 63% original game data
+base/gfx/buildings/clan/building_clan_arena_decal_upgrade.drs	860	d48da332e6708874bb7c691bbb817209	no: 60% original game data
+base/gfx/buildings/clan/building_clan_arena_frame.drs	87802	5fff1c400abd1da1578a7dd7182271c6	yes
+base/gfx/buildings/clan/building_clan_arena_main.drs	74032	c9ac0ed362ddce30304ca8aa59a7de32	yes
+base/gfx/buildings/clan/building_clan_arena_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_arena_up_col.dds	699192	bcb13922caad92f1acaa46549747c33e	yes
+base/gfx/buildings/clan/building_clan_arena_up_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_arena_upgrade.drs	146206	0f6c3910622a1aadec21f6c748dfc4e4	yes
+base/gfx/buildings/clan/building_clan_bowyer_col.dds	699192	12270071a07842b92f35863aad23377b	yes
+base/gfx/buildings/clan/building_clan_bowyer_decal.drs	860	bb8a0a8ce150194431687bee54ba8f4b	no: 63% original game data
+base/gfx/buildings/clan/building_clan_bowyer_decal_upgrade.drs	860	b3fc62f1ee8e6ded90902eb0312605ab	no: 63% original game data
+base/gfx/buildings/clan/building_clan_bowyer_frame.drs	85354	d4b591318feb83eb9e65d1d7d14abfc2	yes
+base/gfx/buildings/clan/building_clan_bowyer_main.drs	76034	6b3003c09770bb9546c644bbb6476718	no: 13% original game data
+base/gfx/buildings/clan/building_clan_bowyer_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_bowyer_up_col.dds	699192	ee974089d86a0129c56240f4a385c122	yes
+base/gfx/buildings/clan/building_clan_bowyer_up_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_bowyer_upgrade.drs	108128	faf3b3056ae1a7f8579a1c123c19f3d2	yes
+base/gfx/buildings/clan/building_clan_bowyer_upgrade_addon.drs	19806	f6442b51cfab237a1c4cb13262b8391a	no: 62% original game data
+base/gfx/buildings/clan/building_clan_bowyer_upgrade_main.drs	108128	faf3b3056ae1a7f8579a1c123c19f3d2	yes
+base/gfx/buildings/clan/building_clan_farm_addon.drs	35720	e5d9dbfe36e3ca88fc8fcbed375d426a	no: 63% original game data
+base/gfx/buildings/clan/building_clan_farm_col.dds	699192	89eaacc3a2028dcf84280b3a767d8803	yes
+base/gfx/buildings/clan/building_clan_farm_decal.drs	860	9df8dc347ec7687d280b47a412f39050	no: 67% original game data
+base/gfx/buildings/clan/building_clan_farm_frame.drs	79234	46f7c1410a3df4664f9c7e4ec88c4378	yes
+base/gfx/buildings/clan/building_clan_farm_main.drs	65706	9d2d5f1d97f91c0b34b1a40c75a91a88	no: 10% original game data
+base/gfx/buildings/clan/building_clan_farm_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_farm_up_col.dds	699192	97559293ba41bd4f8940690a99619147	yes
+base/gfx/buildings/clan/building_clan_farm_up_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_farm_upgrade_addon.drs	43210	7d0de494af3c9ea04144948edee29150	no: 66% original game data
+base/gfx/buildings/clan/building_clan_farm_upgrade_decal.drs	860	9df8dc347ec7687d280b47a412f39050	no: 67% original game data
+base/gfx/buildings/clan/building_clan_farm_upgrade_main.drs	70136	6bb90ce7b1a766503fdc65de6531404a	yes
+base/gfx/buildings/clan/building_clan_field_camp_addon.drs	60329	3dffa087ec1046842b137aac7782aeb6	no: 70% original game data
+base/gfx/buildings/clan/building_clan_field_camp_col.dds	699192	9248150c82acb08dbccbbd0e174da2b2	yes
+base/gfx/buildings/clan/building_clan_field_camp_decal.drs	860	91e3be22a43afa7192a13777444db643	no: 63% original game data
+base/gfx/buildings/clan/building_clan_field_camp_frame.drs	104938	bda3e6a29e75843ca26c1dd745937e2b	yes
+base/gfx/buildings/clan/building_clan_field_camp_main.drs	52802	f9def62f71ed92e982d695d9e61b2125	no: 20% original game data
+base/gfx/buildings/clan/building_clan_field_camp_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_fighting_pit_col.dds	699192	8bcd36ac94478dc6934f213b9fcd720b	yes
+base/gfx/buildings/clan/building_clan_fighting_pit_decal.drs	860	5eb8af8cca94e31bec8214635328cf0e	no: 60% original game data
+base/gfx/buildings/clan/building_clan_fighting_pit_frame.drs	87802	a1397d483cc0499814711893ca88456c	yes
+base/gfx/buildings/clan/building_clan_fighting_pit_main.drs	75746	82d41b2b017d23be480e75274b165b60	no: 15% original game data
+base/gfx/buildings/clan/building_clan_fighting_pit_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_hall_of_heroes_col.dds	699192	e72e6c3fe4593cdf8aaf132e69c38bd4	yes
+base/gfx/buildings/clan/building_clan_hall_of_heroes_frame.drs	78010	d0d066224e522945dad4c0c6f57c169b	yes
+base/gfx/buildings/clan/building_clan_hall_of_heroes_main.drs	95934	b4caa087cac44e4ba42b1a329d6c476c	no: 11% original game data
+base/gfx/buildings/clan/building_clan_hall_of_heroes_main_decal.drs	860	667be0d1a55e9da9e845fba895006d02	no: 63% original game data
+base/gfx/buildings/clan/building_clan_hall_of_heroes_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_headquarter_col.dds	699192	3106b1e542efbf5053b04bec6345947a	yes
+base/gfx/buildings/clan/building_clan_headquarter_decal.drs	860	556b55460d79420bd39f217d952d4db8	no: 48% original game data
+base/gfx/buildings/clan/building_clan_headquarter_frame.drs	101266	327579b26c1a67cdb0208e955c25a397	yes
+base/gfx/buildings/clan/building_clan_headquarter_main.drs	172040	24dbc0b0690415690926ea6277a849ca	yes
+base/gfx/buildings/clan/building_clan_headquarter_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_headquarter_upgrade_barbarian.drs	13500	10746f130b865eaf57498b62929f97c1	yes
+base/gfx/buildings/clan/building_clan_headquarter_upgrade_orc.drs	64164	54996e6248969c49e614a4ca41a0c6ed	yes
+base/gfx/buildings/clan/building_clan_headquarter_upgrade_troll.drs	31036	cb870d9f478094729d5d84df7381bf3d	yes
+base/gfx/buildings/clan/building_clan_hq_up_barbarian_col.dds	174904	cd18b551d8d549b158a05f5f250678ac	yes
+base/gfx/buildings/clan/building_clan_hq_up_barbarian_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_hq_up_orc_col.dds	43832	423379286ddad70db8f85727981c7647	yes
+base/gfx/buildings/clan/building_clan_hq_up_orc_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_hq_up_troll_col.dds	174904	77cc34219c98be515b8cca77014dfa0d	yes
+base/gfx/buildings/clan/building_clan_hq_up_troll_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_mace_carver_col.dds	699192	e77b4da50007f433ddc4ed1ec0fea2f0	yes
+base/gfx/buildings/clan/building_clan_mace_carver_decal.drs	860	6dc7be5bb315eccb58dc1d05b9f45046	no: 60% original game data
+base/gfx/buildings/clan/building_clan_mace_carver_frame.drs	85354	e7d36500cb817bceb6f98101dc0f18c5	yes
+base/gfx/buildings/clan/building_clan_mace_carver_main.drs	60464	ce81a102afd7179b0fec2f758dd09e5d	no: 13% original game data
+base/gfx/buildings/clan/building_clan_mace_carver_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_mace_carver_upgrade.drs	123304	b2120a52d14f4a53a5796abab2a4109c	yes
+base/gfx/buildings/clan/building_clan_mace_up_col.dds	699192	6dbca603f928eeaea2a3fdd9b92efb49	yes
+base/gfx/buildings/clan/building_clan_mace_up_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_scaffold_col.dds	5592552	1253d58aad77acbf2ed1e3fbf661d3f2	yes
+base/gfx/buildings/clan/building_clan_scaffold_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_scifi_decal_col.dds	1398256	d73956c69d1f677811210471886bb8df	yes
+base/gfx/buildings/clan/building_clan_scifi_decal_spec.dds	87536	9d1bd8124ebe92b363d3782a4116ddcf	yes
+base/gfx/buildings/clan/building_clan_shrine_of_wrath_addon.drs	6408	181f7d15d298872c67ca9195a59c9e0c	no: 59% original game data
+base/gfx/buildings/clan/building_clan_shrine_of_wrath_col.dds	699192	9451a5bc5988346c98d5e2395bbc003a	yes
+base/gfx/buildings/clan/building_clan_shrine_of_wrath_decal.drs	860	c18ff18bad277b3283039491d83f11d8	no: 48% original game data
+base/gfx/buildings/clan/building_clan_shrine_of_wrath_frame.drs	69442	a9e8a7bb08d65f621899853653e04650	yes
+base/gfx/buildings/clan/building_clan_shrine_of_wrath_main.drs	103632	13010031ac3fe94d6ca037511cc9d9bc	yes
+base/gfx/buildings/clan/building_clan_shrine_of_wrath_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_shrine_of_wrath_upgrade.drs	153512	2602c29c027ac07e10ddb7b777d6c861	yes
+base/gfx/buildings/clan/building_clan_shrine_of_wrath_upgrade_addon.drs	72466	f4e3d395815dfddc02157f7248c91d0a	no: 63% original game data
+base/gfx/buildings/clan/building_clan_shrine_of_wrath_upgrade_main.drs	153512	2602c29c027ac07e10ddb7b777d6c861	yes
+base/gfx/buildings/clan/building_clan_shrine_up_col.dds	699192	ef5cb5b319f152346866888479fcdefa	yes
+base/gfx/buildings/clan/building_clan_shrine_up_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_smeltery_addon.drs	20928	975c9452b190420ebee89660aad9a385	no: 66% original game data
+base/gfx/buildings/clan/building_clan_smeltery_col.dds	699192	84f6c7b7e455d8810a415e615fa39d83	yes
+base/gfx/buildings/clan/building_clan_smeltery_decal.drs	860	d3533abeaa3c094380ec05d67c59cff2	no: 63% original game data
+base/gfx/buildings/clan/building_clan_smeltery_frame.drs	90250	3c74587b03483034b6c4da65a9bbdbff	yes
+base/gfx/buildings/clan/building_clan_smeltery_main.drs	163238	d1fe6aee05faab944e2c14585f1f30c5	yes
+base/gfx/buildings/clan/building_clan_smeltery_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_stonemason_col.dds	699192	5d67f4f723ddaca942a60cd5a1c499ba	yes
+base/gfx/buildings/clan/building_clan_stonemason_decal.drs	860	ce82f22ab95323900e69477f10becb31	no: 63% original game data
+base/gfx/buildings/clan/building_clan_stonemason_frame.drs	86578	b1e68d8e5e98233b226f492fd27ae9f7	yes
+base/gfx/buildings/clan/building_clan_stonemason_main.drs	46798	cb467cd3c9c8aa51e3b61faa6aaaf884	no: 20% original game data
+base/gfx/buildings/clan/building_clan_stonemason_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_tower_col.dds	699192	759307e38d3c86704106a49cb81143de	yes
+base/gfx/buildings/clan/building_clan_tower_decal.drs	860	fc0c9457fa6cecb434c0685d15041463	no: 48% original game data
+base/gfx/buildings/clan/building_clan_tower_frame.drs	70666	2774b62c871a31b2720d2aacec6f4543	yes
+base/gfx/buildings/clan/building_clan_tower_main.drs	47420	b8f55e097643ebabfd59ff80e7d8d270	no: 14% original game data
+base/gfx/buildings/clan/building_clan_tower_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_tower_up_barbarian_col.dds	174904	448899c10670f851402b21f4ee1014d2	yes
+base/gfx/buildings/clan/building_clan_tower_up_barbarian_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_tower_up_orc_col.dds	43832	547849ca3b96319b23fdbc959ba33b6b	yes
+base/gfx/buildings/clan/building_clan_tower_up_orc_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_tower_up_troll_col.dds	174904	7eb9a10d833cfb906f8735e3f3cd9fec	yes
+base/gfx/buildings/clan/building_clan_tower_up_troll_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/clan/building_clan_tower_upgrade_barbarian.drs	3438	fa77281fba29894ff52864fdd98c54c9	yes
+base/gfx/buildings/clan/building_clan_tower_upgrade_barbarian_decal.drs	860	0b392fd9cd6985356e97050dcca2ada9	no: 45% original game data
+base/gfx/buildings/clan/building_clan_tower_upgrade_orc.drs	19282	9470ef44aa7a273cb9889c35bd8d7425	yes
+base/gfx/buildings/clan/building_clan_tower_upgrade_troll.drs	35646	d3278794fdd24aab6d03ad2cf4c3b5ad	yes
+base/gfx/buildings/clan/building_clan_troll_lair_addon.drs	45472	d41684747281ab63e4b384c275c02f22	no: 70% original game data
+base/gfx/buildings/clan/building_clan_troll_lair_col.dds	699192	062779a73a7c254e04ecb8dbf9731af5	yes
+base/gfx/buildings/clan/building_clan_troll_lair_decal.drs	860	1c1c191e93f4f528a5a7d67861add588	no: 63% original game data
+base/gfx/buildings/clan/building_clan_troll_lair_frame.drs	89026	1c0f3a5ff86b7a3d3f93cf5826fe477c	yes
+base/gfx/buildings/clan/building_clan_troll_lair_main.drs	60438	2f1f70a184bfa024b7281078c72e7884	no: 16% original game data
+base/gfx/buildings/clan/building_clan_troll_lair_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_alchemist_addon.drs	8483	c7ec8b4ff7d756b3fa3034fed858c6fc	no: 54% original game data
+base/gfx/buildings/pact/building_pact_alchemist_col.dds	699192	b3a86c0a7e3e1de9696a3a29d7669cc8	yes
+base/gfx/buildings/pact/building_pact_alchemist_decal.drs	864	1272cdb096dbdc57a7b474614902b814	no: 59% original game data
+base/gfx/buildings/pact/building_pact_alchemist_frame.drs	78010	9e6ea6ffb562a98932e796f28641ded9	yes
+base/gfx/buildings/pact/building_pact_alchemist_main.drs	35488	d2f21b51406c224ab29aaa6380efd2e8	no: 17% original game data
+base/gfx/buildings/pact/building_pact_alchemist_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_beetle_breeder_addon.drs	92302	47866c659594e44b2ad01a5c1c240781	no: 62% original game data
+base/gfx/buildings/pact/building_pact_beetle_breeder_col.dds	699192	e8ac43638a20ea383828dd4644cfad5b	yes
+base/gfx/buildings/pact/building_pact_beetle_breeder_decal.drs	860	129c971b2a04efa3fa18a88a6484b4ce	no: 60% original game data
+base/gfx/buildings/pact/building_pact_beetle_breeder_frame.drs	65770	619dc0a12db183529a2e7bac0e465735	yes
+base/gfx/buildings/pact/building_pact_beetle_breeder_main.drs	68952	1b9640b4186d2b75dba840e84a463c77	no: 26% original game data
+base/gfx/buildings/pact/building_pact_beetle_breeder_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_beetle_breeder_upgrade.drs	72532	2da8f40e77f08a24164715c75514fd37	yes
+base/gfx/buildings/pact/building_pact_beetle_up_col.dds	699192	560cf4d99a710179f337bb68b0a5e0c7	yes
+base/gfx/buildings/pact/building_pact_beetle_up_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_bloodfire_col.dds	699192	548e28e2a2330af5698a933a49021c2f	yes
+base/gfx/buildings/pact/building_pact_bloodfire_decal.drs	860	55c838efd4e1706e14ceae179cc63b55	no: 60% original game data
+base/gfx/buildings/pact/building_pact_bloodfire_frame.drs	95146	d4be34f5c720ec98799cf58236fed149	yes
+base/gfx/buildings/pact/building_pact_bloodfire_main.drs	45800	6817be47f573ffd3f4e7218e595a65c3	no: 25% original game data
+base/gfx/buildings/pact/building_pact_bloodfire_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_bloodfire_up_col.dds	699192	d32c111b4606649f9c9eb2d1588719e2	yes
+base/gfx/buildings/pact/building_pact_bloodfire_up_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_bloodfire_upgrade_main.drs	98518	c640fa8b1f3178673cc1d712f8a20ccc	yes
+base/gfx/buildings/pact/building_pact_dark_fortress_col.dds	699192	af51d5166c8e9fa170aea3d85f51c659	yes
+base/gfx/buildings/pact/building_pact_dark_fortress_decal.drs	860	e7a538d6f4f64c3620a322ba711b4383	no: 56% original game data
+base/gfx/buildings/pact/building_pact_dark_fortress_frame.drs	90250	743324806989b0cead5033315e5e9a5e	yes
+base/gfx/buildings/pact/building_pact_dark_fortress_main.drs	30552	81ed37051b4a3762bffa0639925f9ca8	no: 29% original game data
+base/gfx/buildings/pact/building_pact_dark_fortress_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_hall_of_heroes_col.dds	699192	7c973cf937efab91663656ba36d36b1d	yes
+base/gfx/buildings/pact/building_pact_hall_of_heroes_frame.drs	86578	f7587e1ed0b23dd0c88e95b7f0534a6c	yes
+base/gfx/buildings/pact/building_pact_hall_of_heroes_main.drs	36386	ee3706cefd99ad539793a10ff37446d6	no: 29% original game data
+base/gfx/buildings/pact/building_pact_hall_of_heroes_main_decal.drs	860	b0aab2f176ccf2e204700a64851c297d	no: 60% original game data
+base/gfx/buildings/pact/building_pact_hall_of_heroes_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_headquarter_col.dds	699192	cce0d78cfb5f466e3aca75f418dbf2d4	yes
+base/gfx/buildings/pact/building_pact_headquarter_decal.drs	868	78ceb1c6ba32b954512e882b5fa4fdcc	no: 59% original game data
+base/gfx/buildings/pact/building_pact_headquarter_decal_darkelves.drs	868	e60cfdc3f04d9d7ff5b69823ad541178	no: 63% original game data
+base/gfx/buildings/pact/building_pact_headquarter_frame.drs	97594	5ba40fa570cf414b5dbff274d5d28b76	yes
+base/gfx/buildings/pact/building_pact_headquarter_main.drs	151376	d65a1522612f9b407439a3261047a150	yes
+base/gfx/buildings/pact/building_pact_headquarter_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_headquarter_upgrade_darkelves.drs	29352	8f8219a907a1796bc26e00896a99dc2b	yes
+base/gfx/buildings/pact/building_pact_headquarter_upgrade_gargoyles.drs	90112	dbf57b4dc5ff8b734367f023e2a80955	yes
+base/gfx/buildings/pact/building_pact_headquarter_upgrade_shadows.drs	21354	47bd72e9dd27fe62fb4ebffdeac92275	no: 54% original game data
+base/gfx/buildings/pact/building_pact_hq_up_darkelves_col.dds	174904	77ef999ec979f39b46a0ca32baf0968f	yes
+base/gfx/buildings/pact/building_pact_hq_up_darkelves_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_hq_up_gargoyles_col.dds	174904	c32b17f2ec8e92deae32b11f0d1ca625	yes
+base/gfx/buildings/pact/building_pact_hq_up_gargoyles_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_onyx_temple_col.dds	699192	e483d655a73ad589a0aac163e7e51fc6	yes
+base/gfx/buildings/pact/building_pact_onyx_temple_decal.drs	860	d2024b3959408998a2bf5459bb5226f1	no: 63% original game data
+base/gfx/buildings/pact/building_pact_onyx_temple_frame.drs	65770	ccbdcc8417bf60d2572d90d774f62db6	yes
+base/gfx/buildings/pact/building_pact_onyx_temple_main.drs	36824	cd46bcd9450ebb09990cf5cc5602a65b	no: 22% original game data
+base/gfx/buildings/pact/building_pact_onyx_temple_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_onyx_temple_upgrade.drs	56788	c04042d760a3b8781087e98b344e1ce0	yes
+base/gfx/buildings/pact/building_pact_onyx_up_col.dds	699192	4998bf07fab619c7715e02c625528ff0	yes
+base/gfx/buildings/pact/building_pact_onyx_up_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_scaffold_col.dds	5592552	7a0b3fa3af875a8990203a581d1d61e0	yes
+base/gfx/buildings/pact/building_pact_scaffold_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_scifi_decal_col.dds	1398256	3f741eb2f176262605a0c8d1126f57d6	yes
+base/gfx/buildings/pact/building_pact_scifi_decal_spec.dds	87536	9d1bd8124ebe92b363d3782a4116ddcf	yes
+base/gfx/buildings/pact/building_pact_shadow_crystal_col.dds	699192	37ea35e274351c6d77acaf2186db4767	yes
+base/gfx/buildings/pact/building_pact_shadow_crystal_decal.drs	860	5dc156f4ffa92e9f59012fde3f368e28	no: 48% original game data
+base/gfx/buildings/pact/building_pact_shadow_crystal_frame.drs	65770	5195182078d59b1555c622686db91029	yes
+base/gfx/buildings/pact/building_pact_shadow_crystal_main.drs	110362	4e45ace6585fbf9cf315bd7a7a86ba1d	no: 19% original game data
+base/gfx/buildings/pact/building_pact_shadow_crystal_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_smeltery_col.dds	699192	f6913361d6994b1404b8b0813b38c2ab	yes
+base/gfx/buildings/pact/building_pact_smeltery_decal.drs	860	3124ff4864e345046646d3a2fb62fd7e	no: 63% original game data
+base/gfx/buildings/pact/building_pact_smeltery_frame.drs	86578	79e877402871aeaa5ad2cdc53df5e28a	yes
+base/gfx/buildings/pact/building_pact_smeltery_main.drs	81962	251eb9a7ddc8ef9909b1c85a5d6b4d5b	yes
+base/gfx/buildings/pact/building_pact_smeltery_main_addon.drs	6302	fad3a017b56bed34bf543f51445fa1b8	no: 61% original game data
+base/gfx/buildings/pact/building_pact_smeltery_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_spire_of_negation_addon.drs	41450	3eec0b149ec7b23ba2f7ce0f4b4cfec7	no: 64% original game data
+base/gfx/buildings/pact/building_pact_spire_of_negation_col.dds	699192	2cae1a902393cfab6d512cc2cdf249cc	yes
+base/gfx/buildings/pact/building_pact_spire_of_negation_decal.drs	860	3aa5fcc9fec7757ae15e4b3e78101f39	no: 56% original game data
+base/gfx/buildings/pact/building_pact_spire_of_negation_frame.drs	76786	8213eeafe5105f70968294ead991bad7	yes
+base/gfx/buildings/pact/building_pact_spire_of_negation_main.drs	77976	b8d43674ee8890b76031ef997272d1e4	no: 12% original game data
+base/gfx/buildings/pact/building_pact_spire_of_negation_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_spire_of_negation_upgrade_addon.drs	60292	8f20caf5540701e63a5033c46d452f89	no: 63% original game data
+base/gfx/buildings/pact/building_pact_spire_of_negation_upgrade_main.drs	100078	528e11407bf8aa372c9d19125b65d8c2	yes
+base/gfx/buildings/pact/building_pact_spire_up_col.dds	699192	0477e65966149bc91361a675045e5b60	yes
+base/gfx/buildings/pact/building_pact_spire_up_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_stonemason_addon.drs	108939	7c4a691925fa065192d63afaef89dd60	no: 86% original game data
+base/gfx/buildings/pact/building_pact_stonemason_col.dds	699192	0548195c1921016577aa80d200339f6c	yes
+base/gfx/buildings/pact/building_pact_stonemason_decal.drs	860	dfe597a6aa429a850cf8f0230b04cb0f	no: 48% original game data
+base/gfx/buildings/pact/building_pact_stonemason_frame.drs	75562	b8ee6ef8f9346c793092aa563001bd87	yes
+base/gfx/buildings/pact/building_pact_stonemason_main.drs	103646	a5c214d398c979dc7aef75f94dbf29d8	yes
+base/gfx/buildings/pact/building_pact_stonemason_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_tower_col.dds	699192	f2cae026078737e9ed81717a8e5d6599	yes
+base/gfx/buildings/pact/building_pact_tower_decal.drs	860	72b5f6d6d22e5d5440a85768e7fc84f5	no: 56% original game data
+base/gfx/buildings/pact/building_pact_tower_frame.drs	70666	350fc8fff4250c9ea47949ab5e8cbab6	yes
+base/gfx/buildings/pact/building_pact_tower_main.drs	47932	7d1289023da1d7320c74b137e1c05256	no: 12% original game data
+base/gfx/buildings/pact/building_pact_tower_of_faces_col.dds	699192	d132a11183bd90070a8109078b11b8f8	yes
+base/gfx/buildings/pact/building_pact_tower_of_faces_decal.drs	860	966671c0b66784684b91090a2637bc3a	no: 60% original game data
+base/gfx/buildings/pact/building_pact_tower_of_faces_decoration.drs	198374	3a59277c20fa37879a49b9d64642c86f	no: 93% original game data
+base/gfx/buildings/pact/building_pact_tower_of_faces_frame.drs	70666	ce3f69a9e3752ff972c6381668e87245	yes
+base/gfx/buildings/pact/building_pact_tower_of_faces_main.drs	68366	e4b10df7e054ac9b64ebfc5401566fc2	yes
+base/gfx/buildings/pact/building_pact_tower_of_faces_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_tower_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_tower_up_darkelves_col.dds	174904	560e30ac77b686f4fd9217a0e333c3c4	yes
+base/gfx/buildings/pact/building_pact_tower_up_darkelves_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_tower_up_gargoyles_col.dds	174904	df44909b4f3006f4e77c3d767074e0e4	yes
+base/gfx/buildings/pact/building_pact_tower_up_gargoyles_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_tower_upgrade_darkelves.drs	9726	98bbeaefa89aa69e92f57ec6c15613cc	yes
+base/gfx/buildings/pact/building_pact_tower_upgrade_gargoyles.drs	19350	e75487379c194a96a2e2d35fb508ca37	yes
+base/gfx/buildings/pact/building_pact_tower_upgrade_shadows.drs	21360	6178eb74bd13adc4bcc0fbfc550c2702	no: 55% original game data
+base/gfx/buildings/pact/building_pact_training_grounds_col.dds	699192	17e892968401d48d826a6d46df7a2004	yes
+base/gfx/buildings/pact/building_pact_training_grounds_decal.drs	860	292bfdf0723ba9bd9cbb71af784d4f91	no: 60% original game data
+base/gfx/buildings/pact/building_pact_training_grounds_frame.drs	65770	ca92f2821734615847f6fc5aa4bc2b5d	yes
+base/gfx/buildings/pact/building_pact_training_grounds_main.drs	61114	a2d77857a3b508811d1ccfb5df159d91	no: 18% original game data
+base/gfx/buildings/pact/building_pact_training_grounds_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/pact/building_pact_training_grounds_upgrade.drs	120828	aefeccfb89d60d2cc898a20b1bc893fc	yes
+base/gfx/buildings/pact/building_pact_training_up_col.dds	699192	df71cd595bef6474a43b4a92f3550f7a	yes
+base/gfx/buildings/pact/building_pact_training_up_spec.dds	2872	893fb3e26b6f3c11af1daf8ae2d4bd02	yes
+base/gfx/buildings/realm/building_realm_alchemist_decal.drs	866	1ae369256cfdd225b5369738ed0742bc	no: 63% original game data
+base/gfx/buildings/realm/building_realm_alchemist_frame.drs	33708	dcf47b139c5e97a3a6516492e3a497a8	yes
+base/gfx/buildings/realm/building_realm_alchemist_main.drs	129432	7d33685e3e8e2312b5084149073c77cc	yes
+base/gfx/buildings/realm/building_realm_blacksmith_decal.drs	866	c7cb023baae239d6ef804bbaa019b7de	no: 63% original game data
+base/gfx/buildings/realm/building_realm_blacksmith_frame.drs	33708	a34caac706ffdda771e655618f0f6d20	yes
+base/gfx/buildings/realm/building_realm_blacksmith_main.drs	88264	dbe5840825aaa844f16471c10ac3edfa	no: 14% original game data
+base/gfx/buildings/realm/building_realm_blacksmith_upgrade_addon.drs	6554	c3c5f6cda0317829e0fe27ae22d98145	no: 12% original game data
+base/gfx/buildings/realm/building_realm_blacksmith_upgrade_addon_animation_1.ska	1384	9e7cc22ddd1ffb3d19bdaf4994c27406	yes
+base/gfx/buildings/realm/building_realm_blacksmith_upgrade_decal.drs	866	6d97848f31eb440596c13e8fa81e310c	no: 63% original game data
+base/gfx/buildings/realm/building_realm_blacksmith_upgrade_main.drs	51012	8e946394ec8386e98ae1089397ab6df5	yes
+base/gfx/buildings/realm/building_realm_castle_decal.drs	864	22fe4f5f1a063902423e15b8104ea9dd	no: 63% original game data
+base/gfx/buildings/realm/building_realm_castle_frame.drs	107382	3d53e23adc5f32f31d2bae7a90f828f9	yes
+base/gfx/buildings/realm/building_realm_castle_main.drs	252516	ddbddd87d6daedae24d7fc62a4126575	yes
+base/gfx/buildings/realm/building_realm_crystal_col.dds	1398248	13148cfb6c3413f841b58c542cbe71d7	yes
+base/gfx/buildings/realm/building_realm_crystal_decal_col.dds	1398256	9b29831f40dac5cd89aa9d79b80f2974	yes
+base/gfx/buildings/realm/building_realm_crystal_spec.dds	349672	82ca23b86c1e45ceec3dd5dbda80cd16	yes
+base/gfx/buildings/realm/building_realm_cubehouse_col.dds	699192	6fdd1bb36612a09a3fdbbcdc9b1b21bf	no: 100% original game data
+base/gfx/buildings/realm/building_realm_cubehouse_spec.dds	349680	9fc7e58b401c67ddc364251dda146f21	no: 93% original game data
+base/gfx/buildings/realm/building_realm_cubetest_col.dds	43832	afa989515798dde08011cda99c249009	yes
+base/gfx/buildings/realm/building_realm_cubetest_spec.dds	43832	0acc251a65f70089e67a82def50259e7	yes
+base/gfx/buildings/realm/building_realm_dwarven_forge_decal.drs	866	c0f645d4ca1ca26a65740e09f53647ef	no: 33% original game data
+base/gfx/buildings/realm/building_realm_dwarven_forge_frame.drs	78006	043249d96191f46364d5ecbf34c25733	yes
+base/gfx/buildings/realm/building_realm_dwarven_forge_main.drs	239120	4bbc11a75003e4286792ff865fe48cc1	yes
+base/gfx/buildings/realm/building_realm_dwarven_forge_upgrade_addon.drs	103118	7103e9787728447d760ca26ae5cd500e	no: 43% original game data
+base/gfx/buildings/realm/building_realm_dwarven_forge_upgrade_addon_animation_1.ska	5672	f8ca56e813d4a1bf35c7e43c2bf0b378	yes
+base/gfx/buildings/realm/building_realm_dwarven_forge_upgrade_main.drs	313982	0d219c9b0a930543e6d862ee6f6bf256	yes
+base/gfx/buildings/realm/building_realm_elen_shrine_frame.drs	80454	7d55476c83c432d1f83c64e8d7aaa8c8	yes
+base/gfx/buildings/realm/building_realm_elf_elen_shrine_addon.drs	58052	a3e8f743b697043218028ee27d6ccca4	no: 93% original game data
+base/gfx/buildings/realm/building_realm_elf_elen_shrine_decal.drs	864	8fd77f00a0b771f018fdd2372ebc3a72	no: 26% original game data
+base/gfx/buildings/realm/building_realm_elf_elen_shrine_main.drs	194930	aedd6aed488f5ca36d149448a61a8efc	yes
+base/gfx/buildings/realm/building_realm_elf_elen_shrine_upgrade.drs	268796	e037b904ad7c25c5f9c9c030889e3567	yes
+base/gfx/buildings/realm/building_realm_elvenfortress_decal.drs	864	2e29be33ce20ab7ff5229cdbe9fc3d1b	no: 33% original game data
+base/gfx/buildings/realm/building_realm_elvenfortress_frame.drs	70662	1adb59415ebf24ace2f5029cd7528d5b	yes
+base/gfx/buildings/realm/building_realm_elvenfortress_main.drs	277970	fbc457fefadd95f2e6987bcf91db0c15	yes
+base/gfx/buildings/realm/building_realm_future_col.dds	174904	4299d42f491dbf3923836f6315a1e9f0	yes
+base/gfx/buildings/realm/building_realm_future_decal_col.dds	1398256	d28cc39656b4e6f4a157cc0023d99a15	yes
+base/gfx/buildings/realm/building_realm_future_decal_spec.dds	349680	09c02df6f7f80c9f236ae85211af7e6b	yes
+base/gfx/buildings/realm/building_realm_future_spec.dds	174904	061134cbf4eb9bcc42937e15ef44db84	yes
+base/gfx/buildings/realm/building_realm_futurefarm_col.dds	2796344	22c23b76741c2bf5c9b0e907200400cf	yes
+base/gfx/buildings/realm/building_realm_futurefarm_decal_col.dds	1398256	4b601699b5029ee20bbc6bc12fd90b1e	yes
+base/gfx/buildings/realm/building_realm_futurefarm_spec.dds	699192	305712b673ba3d0df6e1eb2eb0cdc027	yes
+base/gfx/buildings/realm/building_realm_futurehq_col.dds	699192	869e4d7221f145b3c891d0aa556bbc8e	yes
+base/gfx/buildings/realm/building_realm_futurehq_spec.dds	699192	305712b673ba3d0df6e1eb2eb0cdc027	yes
+base/gfx/buildings/realm/building_realm_hall_of_heroes_decal.drs	866	1b4ea847fe67b420c414f5ec01e1f605	no: 59% original game data
+base/gfx/buildings/realm/building_realm_hall_of_heroes_frame.drs	33708	8897a85e3bbbe2c854fe2a52abcfacc9	yes
+base/gfx/buildings/realm/building_realm_hall_of_heroes_main.drs	101708	48257efbc72d3d36d7f7ad3f22fb8b63	no: 10% original game data
+base/gfx/buildings/realm/building_realm_headquarter_decal.drs	874	adeb9fcd2f6591a9293c1deb5db70ec7	no: 66% original game data
+base/gfx/buildings/realm/building_realm_headquarter_frame.drs	33708	863572e23295c0414e85912bc3fb220d	yes
+base/gfx/buildings/realm/building_realm_headquarter_main.drs	162600	3275dd34f2f5d5223765b78db4ba2268	yes
+base/gfx/buildings/realm/building_realm_headquarter_upgrade_dwarves.drs	118578	2de6f847ec6dde5ce834cb33dea0b17f	yes
+base/gfx/buildings/realm/building_realm_headquarter_upgrade_elves.drs	101758	c9ea551b7070497a58acfe6d8fd58a0e	yes
+base/gfx/buildings/realm/building_realm_headquarter_upgrade_human.drs	136920	ff9338f4fcbca7628e23c7bd263f5461	yes
+base/gfx/buildings/realm/building_realm_human_farm_decal.drs	866	e1a27f02f2b0262116e2ca072e58d0b3	no: 26% original game data
+base/gfx/buildings/realm/building_realm_human_farm_frame.drs	33708	9b80f19ce7e32f3d546d81bf623f5b9b	yes
+base/gfx/buildings/realm/building_realm_human_farm_main.drs	135064	fccf27c8074ece4c8d525b437318f245	yes
+base/gfx/buildings/realm/building_realm_human_farm_upgrade.drs	168196	ca951da0d614b5b9959a3b704e5ab6ba	yes
+base/gfx/buildings/realm/building_realm_human_farm_upgrade_decal.drs	866	49fec2517bfd349fcd0191fba07fa753	no: 26% original game data
+base/gfx/buildings/realm/building_realm_human_order_stronghold_decal.drs	864	fb809e48f1586ba5fecf050eadce4d97	no: 48% original game data
+base/gfx/buildings/realm/building_realm_human_order_stronghold_main.drs	105132	c1216b9ed7e8f75d6c7e75d8ac3408f5	no: 10% original game data
+base/gfx/buildings/realm/building_realm_human_order_stronghold_upgrade.drs	147914	b4173c93ffeca34110a18598e5a37c7c	yes
+base/gfx/buildings/realm/building_realm_magma_col.dds	1398248	a341e9d1f6117d7f9b20ff865584169e	yes
+base/gfx/buildings/realm/building_realm_magma_decal_col.dds	1398256	b2c5066e8bf1ec04bf1cdcf2dfc379a3	yes
+base/gfx/buildings/realm/building_realm_magma_spec.dds	349672	8ecced1344d323e3fdb8d4841158e388	yes
+base/gfx/buildings/realm/building_realm_mechbase_col.dds	2796344	308a9147c2a276324b0369b1c4d0c5f2	yes
+base/gfx/buildings/realm/building_realm_mechbase_decal_col.dds	1398256	5203f4e72d2257801e66481d17c9aef5	yes
+base/gfx/buildings/realm/building_realm_mechbase_spec.dds	699192	2768312d75d22a15e36b18cc0ba08ede	yes
+base/gfx/buildings/realm/building_realm_mechcastle_col.dds	2796344	c23149a8a9c41faa10a957a2000ecda4	yes
+base/gfx/buildings/realm/building_realm_mechcastle_spec.dds	699192	fe6783b46fb3031f6cb02a48081d0403	yes
+base/gfx/buildings/realm/building_realm_mechcitadel_col.dds	2796344	ab25ad427039eb29cb16c175f95e1f2e	yes
+base/gfx/buildings/realm/building_realm_mechcitadel_spec.dds	699192	2ffa6b5cddfe89391f2ecd65a2cdc604	yes
+base/gfx/buildings/realm/building_realm_mechhq_col.dds	2796344	d561afc4dddb611b4ccd14e9474d9c10	yes
+base/gfx/buildings/realm/building_realm_mechhq_spec.dds	699192	1b0249f6bf3cd7e059a24e79f60e487b	yes
+base/gfx/buildings/realm/building_realm_mechstronghold_col.dds	2796344	ee5da754898f2b0337b1310417196ab6	yes
+base/gfx/buildings/realm/building_realm_mechstronghold_spec.dds	699192	db93a1a494ada3213598ab351edc3d0f	yes
+base/gfx/buildings/realm/building_realm_mechtower_col.dds	2796344	238be87158b7a6fc160455f292759f17	yes
+base/gfx/buildings/realm/building_realm_mechtower_spec.dds	699192	75d00c325855628a3fec2513adc1c5f5	yes
+base/gfx/buildings/realm/building_realm_mildwarf_addon_col.dds	699192	80f3ec9ef68622a828b75565967ba94d	yes
+base/gfx/buildings/realm/building_realm_mildwarf_addon_spec.dds	174904	f83884d2d526723a283165a126ecb267	yes
+base/gfx/buildings/realm/building_realm_mildwarf_armory_col.dds	2796344	c92759a33372002401f7849847513ddf	yes
+base/gfx/buildings/realm/building_realm_mildwarf_armory_spec.dds	699192	33afc3b9c483c4276abed015d5bb2018	yes
+base/gfx/buildings/realm/building_realm_mildwarf_decal_col.dds	1398256	e5f3af9d2639d82dc23ad3c4ea3d05d5	yes
+base/gfx/buildings/realm/building_realm_mildwarf_forge_col.dds	2796344	5033420270e6cd2826d8fd1b678349a2	yes
+base/gfx/buildings/realm/building_realm_mildwarf_forge_spec.dds	699192	509e3cae6bb6526587942b712b887ec5	yes
+base/gfx/buildings/realm/building_realm_mildwarf_guild_col.dds	2796344	52fd30b266cec6dba7af1b9e5f4cf873	yes
+base/gfx/buildings/realm/building_realm_mildwarf_guild_spec.dds	699192	32eaf27daba451509e58186dafb11a6d	yes
+base/gfx/buildings/realm/building_realm_mildwarf_hq_col.dds	2796344	6923b0915bf968386cdada5bb2b006e0	yes
+base/gfx/buildings/realm/building_realm_mildwarf_hq_spec.dds	699192	b91767c905c45db71de6bef78e909b90	yes
+base/gfx/buildings/realm/building_realm_mildwarf_tower_col.dds	2796344	224e77f97658248c7d0251efc74f963e	yes
+base/gfx/buildings/realm/building_realm_mildwarf_tower_spec.dds	699192	882e8445da81c95407bf2532f5f1f662	yes
+base/gfx/buildings/realm/building_realm_milelf_decal_col.dds	1398256	6317d860bd2bec3955bf29100d9e84ee	yes
+base/gfx/buildings/realm/building_realm_milelf_fortress_col.dds	2796344	953846d75e0d756044da298729daaca7	yes
+base/gfx/buildings/realm/building_realm_milelf_fortress_spec.dds	699192	4fe9711c9883fe47dbcd9b79d7730c90	yes
+base/gfx/buildings/realm/building_realm_milelf_grove_col.dds	2796344	6b490dee3f3a558097f591f9f2aad3b9	yes
+base/gfx/buildings/realm/building_realm_milelf_grove_spec.dds	699192	f87cac623728a8e554552c3ce5353422	yes
+base/gfx/buildings/realm/building_realm_milelf_hq_col.dds	2796344	7eec28b7361c9881ba907bd322b77d2a	yes
+base/gfx/buildings/realm/building_realm_milelf_hq_spec.dds	699192	4bec7894ae2d1d8c4a65f388b5774fb9	yes
+base/gfx/buildings/realm/building_realm_milelf_shrine_col.dds	2796344	f0ad57d854d1a757f7865ca6c2923550	yes
+base/gfx/buildings/realm/building_realm_milelf_shrine_spec.dds	699192	cd331d050a2342bdff366fd2d04a4778	yes
+base/gfx/buildings/realm/building_realm_milelf_tower_col.dds	2796344	348768199cbf029e6c205cb4754a7b59	yes
+base/gfx/buildings/realm/building_realm_milelf_tower_spec.dds	699192	0f0e287ad095ac35547e04b4a7ffb280	yes
+base/gfx/buildings/realm/building_realm_order_stronghold_frame.drs	90246	f1f7d6a63908c3a4e04ef28680e62e3f	yes
+base/gfx/buildings/realm/building_realm_scifi_col.dds	5592552	4b3ee606ba38c1313b6009cd20b668b8	yes
+base/gfx/buildings/realm/building_realm_scifi_spec.dds	349672	40342e5a3a20d86fc461dd4d59e95b09	yes
+base/gfx/buildings/realm/building_realm_smeltery_addon.drs	27489	146fc4386daa0a56e8bf51a70e5dd5b0	no: 56% original game data
+base/gfx/buildings/realm/building_realm_smeltery_addon2.drs	9746	c485a70054c50a1071e8420a380781eb	yes
+base/gfx/buildings/realm/building_realm_smeltery_addon2_animation.ska	35312	3689fb4b7da7ef59aa8f792fb121cd37	yes
+base/gfx/buildings/realm/building_realm_smeltery_addon_animation_1.ska	15408	9d20f1a160e2fbcd0f85932ffffb2b0e	yes
+base/gfx/buildings/realm/building_realm_smeltery_decal.drs	886	21a8cc0a7863fa7c7be30c97ab7be48e	no: 58% original game data
+base/gfx/buildings/realm/building_realm_smeltery_frame.drs	33708	4eccc476ebb7c56a40e4ddb494aa7bfc	yes
+base/gfx/buildings/realm/building_realm_smeltery_main.drs	77928	f971853d7e936305efa7a851047b6d95	no: 11% original game data
+base/gfx/buildings/realm/building_realm_stonemason_addon.drs	43420	bfa3773f1bd014fe56b518fb426eeee2	no: 27% original game data
+base/gfx/buildings/realm/building_realm_stonemason_addon_animation_1.ska	35312	ec95c2e8032bd4bf83dcf29b65987362	yes
+base/gfx/buildings/realm/building_realm_stonemason_decal.drs	866	d290926005fdff52ca4a5b5911f176b3	no: 59% original game data
+base/gfx/buildings/realm/building_realm_stonemason_frame.drs	33708	43d9e0ad6769225e57cc30cd5b00f90e	yes
+base/gfx/buildings/realm/building_realm_stonemason_main.drs	65412	204ce42f78ae2391d512e35181fe9989	no: 11% original game data
+base/gfx/buildings/realm/building_realm_tower_decal.drs	866	47af6ecdecb494c31395c64fff36b2d0	no: 52% original game data
+base/gfx/buildings/realm/building_realm_tower_decal_dwarves.drs	866	0828a9bd2042abf8d99e4eeb11d4cc10	no: 33% original game data
+base/gfx/buildings/realm/building_realm_tower_frame.drs	33708	325fab5679858476fb71ac93806d3cb6	yes
+base/gfx/buildings/realm/building_realm_tower_main.drs	58672	d03e0d11858d73e5418796f751ea1cf9	yes
+base/gfx/buildings/realm/building_realm_tower_upgrade_dwarves.drs	212440	7e876e5d770c9a0dddc1a901dfb11dcd	yes
+base/gfx/buildings/realm/building_realm_tower_upgrade_elves.drs	125484	1bc28a7de02c739c68b8f4e0d120203b	yes
+base/gfx/buildings/realm/building_realm_tower_upgrade_human.drs	85870	454874b493671bb0b19e2645ba5859c0	yes
+base/gfx/buildings/realm/building_realm_warrior_guild_decal.drs	866	5cfe66b325f891b91d1a74d96f20223d	no: 52% original game data
+base/gfx/buildings/realm/building_realm_warrior_guild_frame.drs	104934	821cb84754c4765e714d88b5ad9b6ac0	yes
+base/gfx/buildings/realm/building_realm_warrior_guild_main.drs	418108	1668f03fd08d1e4b11967ec9e6c1bf79	yes
+base/gfx/effects/effect_arrow_tower_hit.xml	16886	14cb2f46ebbca35b0ab528e0cd121352	no: 98% original game data
+base/gfx/effects/effect_arrow_tower_improved_hit.xml	31862	8ed440241ab71dc2029808d55a3868d4	no: 100% original game data
+base/gfx/effects/effect_arrow_tower_improved_trajectory.xml	23825	2759552c80ebe352601b7e1aef62c793	no: 99% original game data
+base/gfx/effects/effect_arrow_tower_trajectory.xml	16967	f57ad53eef85c281f538082dcbbd5469	no: 98% original game data
+base/gfx/effects/effect_misc_arrowtrail_sound.xml	16037	5665d89629ef627c8f61d4ef6e8ba484	no: 99% original game data
+base/gfx/effects/effect_misc_bolttrail_sound.xml	16037	5665d89629ef627c8f61d4ef6e8ba484	no: 99% original game data
+base/gfx/effects/Effect_RealmBase_LampAmber.xml	9001	7c2b975cc154f41ea092519bd93a7687	no: 97% original game data
+base/gfx/effects/Effect_RealmBase_LampBlue.xml	9001	8a9b67cc70721ab560f14ce200151de5	no: 97% original game data
+base/gfx/effects/Effect_RealmBase_LampPurple.xml	9001	e72ddfaf37ee11459fc0329778f2474f	no: 97% original game data
+base/gfx/effects/Effect_RealmBlade_Glow.xml	14796	6097386e1d9c90a2b90cec5bed5ef43c	no: 97% original game data
+base/gfx/effects/Effect_RealmCrystal_Arrow.xml	16058	69233b506315b75cf4d0b46e1e4442bf	no: 97% original game data
+base/gfx/effects/Effect_RealmCrystal_Bow.xml	7918	4ef973c9022c76d11940c30cc0b6406c	no: 96% original game data
+base/gfx/effects/Effect_RealmCrystal_Heart.xml	14783	ee50058cce8ffe0df481a154f0ec5d31	no: 96% original game data
+base/gfx/effects/Effect_RealmCrystal_Lamp.xml	15857	a7117ab94a1dc94f49439a78adef5893	no: 97% original game data
+base/gfx/effects/Effect_RealmCrystal_Staff.xml	14797	e17f8922e6187edf6d865395fbb78353	no: 96% original game data
+base/gfx/effects/Effect_RealmDrone.xml	21663	c03a9a9a3031e55ec9983d3550a165ac	no: 96% original game data
+base/gfx/effects/Effect_RealmDwarf_Lava.xml	22721	021f509d2a4a2586a5637d92cd6acf0f	no: 96% original game data
+base/gfx/effects/Effect_RealmGunship_Coil.xml	28545	78648f8981d4fbfb1585d8491d9fd9e2	no: 97% original game data
+base/gfx/effects/Effect_RealmGunship_Death.xml	29710	7b453a833ce210abba3cd14e1e2ca248	no: 100% original game data
+base/gfx/effects/Effect_RealmMagma_Boulder.xml	29740	abe89dbe9b31f926511059e49b3da366	no: 98% original game data
+base/gfx/effects/Effect_RealmMagma_DefenderAura.xml	35403	7f0d36e9177fa61a46c4629bb6d0ad42	no: 96% original game data
+base/gfx/effects/Effect_RealmMagma_EliteAura.xml	28532	fb1660db2147bef67d51a21f6d82d093	no: 95% original game data
+base/gfx/effects/Effect_RealmMagma_Hammer.xml	14796	e040a3dddd47c47c1b9f8d5354c0a8c0	no: 96% original game data
+base/gfx/effects/Effect_RealmMagma_MortarAura.xml	28526	7341d132971aabd1f3438aabd09c7cd5	no: 96% original game data
+base/gfx/effects/Effect_RealmMagma_SawL.xml	14797	041643f417b08f73c8cd62061013b1a1	no: 97% original game data
+base/gfx/effects/Effect_RealmMagma_SawR.xml	14797	f395186a9ab21ec97b0c0145347bc0ec	no: 97% original game data
+base/gfx/effects/Effect_RealmMil_Breacher.xml	35400	19490686d9793925615d8482a21b6c8c	no: 96% original game data
+base/gfx/effects/Effect_RealmMil_Emitter.xml	14795	17d23e816a3ba8b5b0f903468bdfa06a	no: 96% original game data
+base/gfx/effects/Effect_RealmMil_Hammer.xml	14796	021a21e56fcf901931917491653bca80	no: 97% original game data
+base/gfx/effects/Effect_RealmMil_Howitzer.xml	35402	c49932d81d2e82c79190f3aa15cd2128	no: 96% original game data
+base/gfx/effects/Effect_RealmMil_RailShot.xml	16024	96ffe1e815eff1da3a44b58ee676ca28	no: 98% original game data
+base/gfx/effects/Effect_RealmMil_Rifle.xml	21672	bfa29441ade721cd063800f09d7828b7	no: 97% original game data
+base/gfx/effects/Effect_RealmMil_SawL.xml	14797	0cbda7a81ba5956e7c6be0ff0674a319	no: 97% original game data
+base/gfx/effects/Effect_RealmMil_SawR.xml	14797	337cc852be5315309f2786f63dd8cf72	no: 97% original game data
+base/gfx/effects/Effect_RealmMil_Shell.xml	22880	504e0e76b05908f8dcdb2d58448f61cd	no: 99% original game data
+base/gfx/effects/Effect_RealmMil_SiegeGuard.xml	35397	1078b1e79c55ff73b9b4fef6e49fa4ea	no: 96% original game data
+base/gfx/effects/Effect_RealmMil_TechPack.xml	21653	9f2158aaac31c2de02ef07761016fa3f	no: 96% original game data
+base/gfx/effects/Effect_RealmMil_Walker.xml	35400	5390e33ccacc2a741b4a843aff7ae54e	no: 96% original game data
+base/gfx/effects/Effect_RealmPaladin_Glow.xml	14798	65f877414fdffdd5e28b542f42c59c3a	no: 97% original game data
+base/gfx/effects/Effect_RealmTank_Exhaust.xml	14805	517cc70a566ed2ca4a337b9781b6a178	no: 96% original game data
+base/gfx/effects/Effect_RealmTank_Missile.xml	22881	b0b60fb5bc5dd81d010b434ddf648fb5	no: 99% original game data
+base/gfx/effects/Effect_RealmTitan_BladeL.xml	28557	b67751fc5cad5508c13217a8954a1e5e	no: 96% original game data
+base/gfx/effects/Effect_RealmTitan_BladeR.xml	28557	b8e6cab3e18711b44e6c3504f6ae890a	no: 96% original game data
+base/gfx/effects/Effect_RealmTitan_Star.xml	156008	c524028b8b3bc57fd6e8273af50006b6	no: 96% original game data
+base/gfx/effects/ME_RealmCrystal_Arrow.drs	6448	94c0ab8991e2f610e63c9b8f58c37fba	yes
+base/gfx/effects/ME_RealmHowitzer_Shell.drs	11662	d6c7b0e71a77e06f389e4d49108785ce	yes
+base/gfx/effects/ME_RealmMagma_Boulder.drs	2832	582fbf92d9717e15c22307b73bc550eb	yes
+base/gfx/effects/ME_RealmMech_Bolt.drs	5832	979d3834fd7ca0ca10a7bfe591eb472a	yes
+base/gfx/effects/ME_RealmMil_RailSlug.drs	5318	98ac6c4ef964bcf8f01df65480347d0b	yes
+base/gfx/effects/ME_RealmTank_Missile.drs	10310	4d615bad0b4f31b53b90860878ce10bf	yes
+base/gfx/effects/ME_RealmTower_Lance.drs	38666	e7240f89682827b759d192359cbbec41	yes
+base/gfx/effects/ME_RealmTower_Missile.drs	17264	047dd13b0e3ca527a5bdd158e367360b	yes
+base/gfx/effects/ME_RealmTower_Twin.drs	11018	221f7e3450d911aecbec0e455aaca1ea	yes
+base/gfx/effects/TX_RealmCrystal_Arrow_col.dds	21992	906b57d351a2e87726c64ce2554bbff3	yes
+base/gfx/effects/TX_RealmCrystal_Arrow_spec.dds	43856	0b60871ea1546fe31217449c0e21c5cc	yes
+base/gfx/effects/TX_RealmHowitzer_Shell_col.dds	22000	c91e208c0ac2d09644ac2dc5ec7c23f7	yes
+base/gfx/effects/TX_RealmHowitzer_Shell_spec.dds	22000	5d9dc222d02a8d35dbeae1fd91a3f7c4	yes
+base/gfx/effects/TX_RealmMagma_Boulder_col.dds	87528	8f08b34730344bf75e5c77932c51e7ed	yes
+base/gfx/effects/TX_RealmMagma_Boulder_spec.dds	43856	2e5b9ada1222f2559e29f181f38752d0	yes
+base/gfx/effects/TX_RealmMech_Bolt_col.dds	5616	2befd9cd8a55154c08dfb44ba2cb9f31	yes
+base/gfx/effects/TX_RealmMech_Bolt_spec.dds	5616	fd88e1031899ce93295ffba0c0b194c7	yes
+base/gfx/effects/TX_RealmMil_RailSlug_col.dds	5616	4a5f71bf1f9708c2fb8f07aa980518b9	yes
+base/gfx/effects/TX_RealmMil_RailSlug_spec.dds	5616	138c6fc1eff2af89d0fa8e362b980d6a	yes
+base/gfx/effects/TX_RealmTank_Missile_col.dds	22000	7e99e9b4d5edbbc64266ac13065e9fac	yes
+base/gfx/effects/TX_RealmTank_Missile_spec.dds	22000	bc451bda875a5e5ac6ce22428625733b	yes
+base/gfx/effects/TX_RealmTower_Missile_col.dds	87536	7a359c738aa525f6a6e131a6a1942a08	yes
+base/gfx/effects/TX_RealmTower_Missile_spec.dds	87536	31cf67a60ccfdb23e51d28b5da79a5e4	yes
+base/gfx/effects/TX_RealmTower_Shot_col.dds	5616	2a0144b996f9f46d85140779725dd184	yes
+base/gfx/effects/TX_RealmTower_Shot_spec.dds	5616	2854e50d03bf1ef6c6de9d063c5394d9	yes
+base/gfx/figures/fraction_1/figure_realm_bladetrooper.ams	2797	802460891cfcb34699a1752d36d93f3a	no: 100% original game data
+base/gfx/figures/fraction_1/figure_realm_bladetrooper.drs	176656	2f7a534b55394bd949aa6164e9822e0e	yes
+base/gfx/figures/fraction_1/figure_realm_bladetrooper_col.dds	349680	9da3c7adabccfb765d52d734ecbf36ca	yes
+base/gfx/figures/fraction_1/figure_realm_bladetrooper_spec.dds	349680	6f879c1522c4495195bb3ef85fe2a630	yes
+base/gfx/figures/fraction_1/figure_realm_breacher.ams	2699	9a89f1768b4967ad74df3f6118832d1a	no: 98% original game data
+base/gfx/figures/fraction_1/figure_realm_breacher.drs	358295	a845b8f4dc22dfd514eb59a2bb23b2f8	yes
+base/gfx/figures/fraction_1/figure_realm_breacher_col.dds	1398256	90d9d4c009b0f68d55e4b1fc589b04f9	yes
+base/gfx/figures/fraction_1/figure_realm_breacher_spec.dds	1398256	6b3ab7894cff038c6ae84a8a63840884	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone.ams	3986	058757925b392fdee8e0bd4d04319751	no: 76% original game data
+base/gfx/figures/fraction_1/figure_realm_builderdrone.drs	95336	d95b8f500940c4d6cd7cb5cd94e79015	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_attackright.ska	22064	d5edf06b90c5ccb56938d9721d40ecbe	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_build.ska	19184	905b7db14832efca3c10af73c920ff95	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_carryshoulder.ska	12128	f3f91f2c1585d89889b2543e6a964678	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_chop.ska	32144	55ae7a3f569dad8ecff3d601de5cd803	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_chop_silver.ska	32144	55ae7a3f569dad8ecff3d601de5cd803	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_chop_stone.ska	32144	55ae7a3f569dad8ecff3d601de5cd803	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_die.ska	41936	d343d421ecb437467167110372aa945b	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_hit1.ska	5648	35ef9447605b50ecaeacd2fc6dbeb234	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_hit2.ska	5648	ffe3228a4f6c350219c6b662442b64eb	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_hit3.ska	5648	42dc1d24dc40e88942467a79cb0e3a48	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_idle.ska	39416	5284ac345ec9718c55481e559306b6a8	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_idleshoulder.ska	40460	2cde8c5094a9bc8e45868762718711c1	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_idlespecial.ska	48776	3400a864eabb485e204542a28d5168e9	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_idlewar.ska	32288	60b1ab156a2d7dc39dd5c98e66f8132b	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_pick_lenya.ska	38480	0ff9d494daaa8f0d7eca32d9547ccf3b	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_run.ska	12704	81401e10229537c8280be0cb0bc83f1e	yes
+base/gfx/figures/fraction_1/figure_realm_builderdrone_walk.ska	13424	7c4788d1b757f552473ccceebfa17653	yes
+base/gfx/figures/fraction_1/figure_realm_crystaldruid.ams	2983	c856c515cf414c0c55c9b13642a4ce9d	no: 82% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaldruid.drs	133164	e8e10969d9fc2cbfd0f30ec3269c225a	yes
+base/gfx/figures/fraction_1/figure_realm_crystaldruid_attack1.ska	45356	b37e19357a16b206a1945d0334ee88a0	no: 61% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaldruid_cast.ska	28220	58ab845c001457f1353397273dd8611f	no: 50% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaldruid_die.ska	69368	f6d46c8747da632acaab58b76566ed8c	no: 54% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaldruid_hit1.ska	6368	fc80e6ccc5c110e7391a9b5054ddb2b1	no: 82% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaldruid_hit2.ska	6368	4392a7bab2b675aed4a158aa8f88879b	no: 82% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaldruid_hit3.ska	6368	c2c15938df54bd16d4fd6b003b4fdc1b	no: 82% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaldruid_idle.ska	42044	825228019db501d72dfc3b9ba123422b	no: 25% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaldruid_idlespecial.ska	85316	6f7594ac3ebb9144604da97929066043	no: 31% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaldruid_idlewar.ska	55076	3608e59647e2db4c97df0eb8ac8bf77e	no: 30% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaldruid_resolve_enemy.ska	28868	ba45807ae0095f1e4da3ed99d43e45e8	no: 52% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaldruid_resolve_self.ska	30560	28392e0b694868057f7999a17c0b597c	no: 55% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaldruid_run.ska	23648	97c3b7cb77b593f2fe142f5bf892720f	no: 63% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaldruid_walk.ska	27468	82fb65038057107ac74a987dbb40bcfb	no: 58% original game data
+base/gfx/figures/fraction_1/figure_realm_crystalranger.ams	2851	8123bfa50928e4a42c2cc1157210911d	no: 100% original game data
+base/gfx/figures/fraction_1/figure_realm_crystalranger.drs	97990	231efb77535854663428343681cd4dd3	yes
+base/gfx/figures/fraction_1/figure_realm_crystaltreant.ams	2619	c244c42684c2497572ec92105a1e5c45	no: 74% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaltreant.drs	268259	92b6ea7e7895b081e355b889540ad193	yes
+base/gfx/figures/fraction_1/figure_realm_crystaltreant_attackleft.ska	112872	616bd268557848b189d408205891c17c	no: 86% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaltreant_attackright.ska	102864	c59ecb2458fdec385dbf2b80e3dc8b8f	no: 83% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaltreant_attackspecial.ska	121620	8c18b67a0e1728be192650a452e1b138	no: 85% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaltreant_cast.ska	32592	627bf21d88e75e15beabbda2f3b71562	no: 59% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaltreant_die.ska	90876	d2a74bfe324e91e8c34cca0df1fbe9b2	no: 83% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaltreant_hit1.ska	6888	48a23c100afe4310478d6eba35d8f0f4	no: 87% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaltreant_hit2.ska	6888	b294c779857e53d121cbd92d7c49c282	no: 85% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaltreant_hit3.ska	6888	3b482c705a1e437c2ff423982245aa46	no: 85% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaltreant_idle.ska	39252	f34f318a81a59fc1d5dc0ec1b8b53667	no: 38% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaltreant_idlespecial.ska	113700	f0867996156d1372e7f035ce55c1f528	no: 64% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaltreant_resolve_enemy.ska	35040	2fcc85f0a577574f14d695db8f80f982	no: 62% original game data
+base/gfx/figures/fraction_1/figure_realm_crystaltreant_walk.ska	95124	4240b7e633e111d7126492c80f7afc19	no: 86% original game data
+base/gfx/figures/fraction_1/figure_realm_cyberpaladin.ams	3537	441eb4b4d72c65a7db10b18d7ba18f31	no: 100% original game data
+base/gfx/figures/fraction_1/figure_realm_cyberpaladin.drs	409987	1257071a9e9e86d728d02ae604a65b94	yes
+base/gfx/figures/fraction_1/figure_realm_cyberpaladin_col.dds	1398256	d2de37ccbcbbd7d5cfe4effedfe65101	yes
+base/gfx/figures/fraction_1/figure_realm_cyberpaladin_spec.dds	1398256	041616dcf57c7e484f185560b8a9a465	yes
+base/gfx/figures/fraction_1/figure_realm_fieldtech.ams	2848	07f3f4676e094466c033332142a82c61	no: 99% original game data
+base/gfx/figures/fraction_1/figure_realm_fieldtech.drs	400368	ea407f1032fa1a001c303a638a5b2360	yes
+base/gfx/figures/fraction_1/figure_realm_fieldtech_col.dds	1398256	396dfd1864f14c036932a412d8bbc9bb	yes
+base/gfx/figures/fraction_1/figure_realm_fieldtech_spec.dds	1398256	198b5ccef9c7b5173cd828c2f49f8280	yes
+base/gfx/figures/fraction_1/figure_realm_hovergunship.ams	2676	5bf2e661e48b1483e4aa349ec456e8e4	no: 74% original game data
+base/gfx/figures/fraction_1/figure_realm_hovergunship.drs	234370	86d99e2fe7f4d0a1e225ffa51967833f	yes
+base/gfx/figures/fraction_1/figure_realm_hovergunship_attack1.ska	69632	618f101e29717101a1aaecf09c7fe0fa	yes
+base/gfx/figures/fraction_1/figure_realm_hovergunship_attack2.ska	69632	f73d3b5726a2271cfe4cff4d23f567f8	yes
+base/gfx/figures/fraction_1/figure_realm_hovergunship_cast.ska	23768	2aee3cb48a65b79cb3210a2969327c7b	yes
+base/gfx/figures/fraction_1/figure_realm_hovergunship_col.dds	1398256	0954fc617e1cb4263f0dc858cb13b1ef	yes
+base/gfx/figures/fraction_1/figure_realm_hovergunship_hit1.ska	11816	328c71211509e50a045f2e0aec2eb0ad	yes
+base/gfx/figures/fraction_1/figure_realm_hovergunship_hit2.ska	11816	8bfe7ce8d92ea73fa6f236801e604024	yes
+base/gfx/figures/fraction_1/figure_realm_hovergunship_hit3.ska	11816	7db77808b7e2d02638d8343523fe86dd	yes
+base/gfx/figures/fraction_1/figure_realm_hovergunship_idle.ska	44900	93590d9c41b0afa48f60bab96766a54b	yes
+base/gfx/figures/fraction_1/figure_realm_hovergunship_idlespecial.ska	65600	c2f71c25e97d40a5350fd4748d66721d	yes
+base/gfx/figures/fraction_1/figure_realm_hovergunship_resolve.ska	26792	f9a4f70ae2335ebc264a9a78afe59fdf	yes
+base/gfx/figures/fraction_1/figure_realm_hovergunship_run.ska	40112	af616fab463fadce01b07f732f5ed450	yes
+base/gfx/figures/fraction_1/figure_realm_hovergunship_spec.dds	1398256	7217f275c7f42b58327619a9c9296b80	yes
+base/gfx/figures/fraction_1/figure_realm_howitzer.ams	2258	beb381c4b303bc2f4015e06e612cf583	no: 75% original game data
+base/gfx/figures/fraction_1/figure_realm_howitzer.drs	357361	66e01040c1635b606c18a735c7d38aa9	yes
+base/gfx/figures/fraction_1/figure_realm_howitzer_aim.ska	4624	2b29aef2034ccb12a5d1d496bd342ce1	yes
+base/gfx/figures/fraction_1/figure_realm_howitzer_col.dds	1398256	6bc77c79a819a16675b3a4d7c227fd18	yes
+base/gfx/figures/fraction_1/figure_realm_howitzer_die.drs	246116	23e7c8735497507f1e01678869f1b799	yes
+base/gfx/figures/fraction_1/figure_realm_howitzer_die_col.dds	1398256	1d87b043de23902f5f08c58769543bab	yes
+base/gfx/figures/fraction_1/figure_realm_howitzer_die_spec.dds	1398256	b767f36061e92c8cfbeaa976d58da39d	yes
+base/gfx/figures/fraction_1/figure_realm_howitzer_hit1.ska	1384	2818be75310924b10f7eb779d8fc1a4b	yes
+base/gfx/figures/fraction_1/figure_realm_howitzer_hit2.ska	1384	3701310e1c684c1fdf178824f25c71a7	yes
+base/gfx/figures/fraction_1/figure_realm_howitzer_idle.ska	5776	e1d3c42bb7a3eb0dfaf5944e283fc5fe	yes
+base/gfx/figures/fraction_1/figure_realm_howitzer_run.ska	14632	89a2ae7baa43ffd6c4752f9530bee4f4	yes
+base/gfx/figures/fraction_1/figure_realm_howitzer_shoot.ska	5776	7d52647e4bb4ce60bea535891287c614	yes
+base/gfx/figures/fraction_1/figure_realm_howitzer_spec.dds	1398256	0433f26a0c3df62f41aaa6bf79138e13	yes
+base/gfx/figures/fraction_1/figure_realm_livingstar.ams	3334	06a1da5528b8d18bc54ec60852c81798	no: 79% original game data
+base/gfx/figures/fraction_1/figure_realm_livingstar.drs	616997	8008fdf5bc426c0981c43ab11e76cd01	yes
+base/gfx/figures/fraction_1/figure_realm_livingstar_attackleft.ska	96128	e4fb60660614da16d2ccb465c31c7214	no: 78% original game data
+base/gfx/figures/fraction_1/figure_realm_livingstar_attackright.ska	65060	08ca85ffb9fe51ea3691209640f02902	no: 68% original game data
+base/gfx/figures/fraction_1/figure_realm_livingstar_attackspecial.ska	90404	4cf3ad3070304f0cab4830372db6adb5	no: 68% original game data
+base/gfx/figures/fraction_1/figure_realm_livingstar_cast.ska	116972	80aeeedafb6ba0d0bdb002287ed32972	no: 81% original game data
+base/gfx/figures/fraction_1/figure_realm_livingstar_die.ska	134252	78042173dcb4af638e38acaca6b160f6	no: 80% original game data
+base/gfx/figures/fraction_1/figure_realm_livingstar_hit1.ska	10952	b623ee79e2285649cd69aab100d5dd02	no: 60% original game data
+base/gfx/figures/fraction_1/figure_realm_livingstar_hit2.ska	10952	bd64d10883c5c30f9967722ed434d992	no: 61% original game data
+base/gfx/figures/fraction_1/figure_realm_livingstar_hit3.ska	10952	dd73b4816af3beaa9c1cf7c2d0ec5924	no: 61% original game data
+base/gfx/figures/fraction_1/figure_realm_livingstar_idle.ska	88640	6fbaba5fea2d5e4dd27289b63b63908d	no: 50% original game data
+base/gfx/figures/fraction_1/figure_realm_livingstar_idlespecial.ska	141200	26d281d0e22b89395dffb2f88a1dbf14	no: 68% original game data
+base/gfx/figures/fraction_1/figure_realm_livingstar_idlewar.ska	102248	021ca942179b55644a3913475a14fa02	no: 63% original game data
+base/gfx/figures/fraction_1/figure_realm_livingstar_resolve.ska	87776	b27e286cb6359d268b51ce1b572d48ca	no: 76% original game data
+base/gfx/figures/fraction_1/figure_realm_livingstar_run.ska	60704	1a102f3115b46c855df2824771779cef	no: 80% original game data
+base/gfx/figures/fraction_1/figure_realm_livingstar_special_cast.ska	87632	4bd844f55e9fff649b03579489197082	no: 77% original game data
+base/gfx/figures/fraction_1/figure_realm_livingstar_special_resolve.ska	45980	7645268664cc3b2f19ce75016f41e81b	no: 72% original game data
+base/gfx/figures/fraction_1/figure_realm_livingstar_walk.ska	59336	4985b01b7a22018cfbd9f19f57f23ed7	no: 74% original game data
+base/gfx/figures/fraction_1/figure_realm_magmadefender.ams	4532	aa754732232bec7546a86247d574617e	no: 100% original game data
+base/gfx/figures/fraction_1/figure_realm_magmadefender.drs	125045	f6e6a01b6844b48bcccd2adbd0d6d22c	yes
+base/gfx/figures/fraction_1/figure_realm_magmaelite.ams	2699	592ad4b05e8a45c9e30e9d86e1d9a004	no: 100% original game data
+base/gfx/figures/fraction_1/figure_realm_magmaelite.drs	114517	7d33427e8a5a1caed8711f139abb6d59	yes
+base/gfx/figures/fraction_1/figure_realm_magmamortar.ams	2300	7da8de812e4c3b87a574f9ca52643772	no: 74% original game data
+base/gfx/figures/fraction_1/figure_realm_magmamortar.drs	140529	18ddfb62097d3f18da1e0653bea545b1	yes
+base/gfx/figures/fraction_1/figure_realm_magmamortar_aim.ska	6928	10a30e04b1c353a8d702ee712c0441b6	yes
+base/gfx/figures/fraction_1/figure_realm_magmamortar_die.drs	108950	df45012070e18e7313a5651f6c7681b7	yes
+base/gfx/figures/fraction_1/figure_realm_magmamortar_hit1.ska	1384	6ed275e83f136117380675c3c70757d6	yes
+base/gfx/figures/fraction_1/figure_realm_magmamortar_hit2.ska	1384	279dc295ca2818bbdbe23171031a2fb4	yes
+base/gfx/figures/fraction_1/figure_realm_magmamortar_idle.ska	8080	2003827dac1c97b072d3617b60e7cb02	yes
+base/gfx/figures/fraction_1/figure_realm_magmamortar_run.ska	13948	b13678db6eee1bd5e8587af4365e367c	yes
+base/gfx/figures/fraction_1/figure_realm_magmamortar_shoot.ska	8080	2ec1682beacca03f45b8ff2209659aa9	yes
+base/gfx/figures/fraction_1/figure_realm_mech_aim.ska	11184	4609d481aecbc8ccc13f083f384f223a	yes
+base/gfx/figures/fraction_1/figure_realm_mech_aim_65degree.ska	16584	87ad5915120315b48435082b98e750bb	yes
+base/gfx/figures/fraction_1/figure_realm_mech_col.dds	349680	33f3b3446161ee0840f2906b101887ea	yes
+base/gfx/figures/fraction_1/figure_realm_mech_idlewar.ska	26700	98f5b7e7de51fdc880faddadb53d5c7d	yes
+base/gfx/figures/fraction_1/figure_realm_mech_run.ska	25224	18b94fcf23b1261ca6bb3a68c9ead484	no: 21% original game data
+base/gfx/figures/fraction_1/figure_realm_mech_shoot.ska	34944	f9b8f7342c0a399fe7eeede2c68de4c7	yes
+base/gfx/figures/fraction_1/figure_realm_mech_shoot_65degree.ska	34944	1c9b2f4a2b50a7e85ce41f03ca659a62	yes
+base/gfx/figures/fraction_1/figure_realm_mech_spec.dds	349680	4954de286ec34de501afcb6ee710ad56	yes
+base/gfx/figures/fraction_1/figure_realm_mech_walk.ska	32028	333268fb3469d4ba222567edc46e1697	yes
+base/gfx/figures/fraction_1/figure_realm_mechs.ams	3102	b5714cf13c7ae925333490150cfad5d9	no: 92% original game data
+base/gfx/figures/fraction_1/figure_realm_mechs.drs	192388	15efd311a9d698a4cec790d87f0ac1ea	yes
+base/gfx/figures/fraction_1/figure_realm_missiletank.ams	2764	c0435a56c0b1d27de749156bd1375f41	no: 76% original game data
+base/gfx/figures/fraction_1/figure_realm_missiletank.drs	217055	c1b48d295b89711d1d44ace0c18d1a7d	yes
+base/gfx/figures/fraction_1/figure_realm_missiletank_aim.ska	8324	b37871e0260e637c372559154b9c49be	no: 23% original game data
+base/gfx/figures/fraction_1/figure_realm_missiletank_aim_65degree.ska	8324	a7f94e25292356052dae647e446ac631	no: 23% original game data
+base/gfx/figures/fraction_1/figure_realm_missiletank_col.dds	1398256	9541a1ea1a1bad904521db224ecdfc8d	yes
+base/gfx/figures/fraction_1/figure_realm_missiletank_die.ska	18008	a909a6144c515f3dcef2492d520593c9	yes
+base/gfx/figures/fraction_1/figure_realm_missiletank_hit1.ska	7964	0465d180dfb77db50649708108ef559a	yes
+base/gfx/figures/fraction_1/figure_realm_missiletank_hit2.ska	7964	96e40f1f5e0aa2b776d906610ade0a53	yes
+base/gfx/figures/fraction_1/figure_realm_missiletank_hit3.ska	7964	1edbd65ca2a169f1d4e8970f865f2309	yes
+base/gfx/figures/fraction_1/figure_realm_missiletank_idle.ska	17000	9735fad6a887f55a8203095bd7304371	yes
+base/gfx/figures/fraction_1/figure_realm_missiletank_idlespecial.ska	18152	0eae3d9bb2bedf8b00680c512592cb61	yes
+base/gfx/figures/fraction_1/figure_realm_missiletank_idlewar.ska	14732	797d537a576f9a8d34cdef9917adfc36	yes
+base/gfx/figures/fraction_1/figure_realm_missiletank_run.ska	16208	82af7803bd13d25e6383959dcbdfc22b	yes
+base/gfx/figures/fraction_1/figure_realm_missiletank_shoot.ska	13544	60baa3bca1b951362c9f171f14514bfd	yes
+base/gfx/figures/fraction_1/figure_realm_missiletank_shoot_65degree.ska	13544	15bc57c1d6ee2cbf177259b985af0050	yes
+base/gfx/figures/fraction_1/figure_realm_missiletank_spec.dds	1398256	7576ec5d0b2effbde154270ede3bfffa	yes
+base/gfx/figures/fraction_1/figure_realm_missiletank_walk.ska	16208	b8dc739f7d8f06e10cba4c9447360d0e	yes
+base/gfx/figures/fraction_1/figure_realm_siegeguard.ams	4532	df6dbd50cace6e0f64a833b75fa20b01	no: 99% original game data
+base/gfx/figures/fraction_1/figure_realm_siegeguard.drs	287695	0bafaecc05c0e508bea41eaaece11f76	yes
+base/gfx/figures/fraction_1/figure_realm_siegeguard_col.dds	1398256	c4a5fff2477a3ad343b29b67be4c56b9	yes
+base/gfx/figures/fraction_1/figure_realm_siegeguard_spec.dds	1398256	0a654e6534c47745d8be931860fe44c6	yes
+base/gfx/figures/fraction_1/figure_realm_stalker.ams	3102	786432dc1cdf0d90020c0975bd6579e3	no: 92% original game data
+base/gfx/figures/fraction_1/figure_realm_stalker.drs	300444	5c62fea362514327824b09df5b0c8306	yes
+base/gfx/figures/fraction_1/figure_realm_stalker_col.dds	1398256	24c8c190024712b8777952f5ffb9824a	yes
+base/gfx/figures/fraction_1/figure_realm_stalker_spec.dds	1398256	157f6c8b2793afd7355704ddf25705a4	yes
+base/gfx/figures/fraction_1/figure_realm_strider.ams	2475	6d26df89774f27fe82207322d695c4f4	no: 98% original game data
+base/gfx/figures/fraction_1/figure_realm_strider.drs	485205	a4449e0c7f2e16b81591b85e789b1b0d	yes
+base/gfx/figures/fraction_1/figure_realm_strider_col.dds	1398256	6fe55f74ebf7e2a2c9d7b0ee8b975105	yes
+base/gfx/figures/fraction_1/figure_realm_strider_spec.dds	1398256	f2b52c4d25d1fbb73242db01a686506d	yes
+base/gfx/figures/fraction_1/good_human_worker_iron.drs	7522	75760b03d1b4751668bbb6b6875012be	yes
+base/gfx/figures/fraction_1/good_human_worker_lenya.drs	8794	2514caf6fff47054124e26a22307b2b8	yes
+base/gfx/figures/fraction_1/good_human_worker_stone.drs	14362	e8c61028d82135339019d5e1f568ff06	yes
+base/gfx/figures/fraction_1/texture_realm_builderdrone_col.dds	349672	ca2d1ab31db8514ffa5ee2cf3f2b510c	yes
+base/gfx/figures/fraction_1/texture_realm_builderdrone_spec.dds	699216	201d09687bf53312512f5f8c12f91748	yes
+base/gfx/figures/fraction_1/texture_realm_crystaldruid_col.dds	349672	8080e5928335edd0238e57a525585205	yes
+base/gfx/figures/fraction_1/texture_realm_crystaldruid_spec.dds	699216	d37e39a8634f91f76c2d3cb84b210e36	yes
+base/gfx/figures/fraction_1/texture_realm_crystalelves_col.dds	349672	8d2f2dbf9bd2859917ee9867d32e1471	yes
+base/gfx/figures/fraction_1/texture_realm_crystalelves_spec.dds	699216	d37e39a8634f91f76c2d3cb84b210e36	yes
+base/gfx/figures/fraction_1/texture_realm_livingstar_col.dds	1398248	390a727c1858b3673eb2a9b6cd711efe	yes
+base/gfx/figures/fraction_1/texture_realm_livingstar_spec.dds	699216	81577af88dadc6579d2f89f001f0678a	yes
+base/gfx/figures/fraction_1/texture_realm_magmadwarves_col.dds	349672	c053e2e941bc4f537420fe244a7287e9	yes
+base/gfx/figures/fraction_1/texture_realm_magmadwarves_spec.dds	699216	97812d29af61126b78ab9fd58a0829d8	yes
+base/gfx/figures/fraction_1/weapon_realm_arccoil.drs	17430	048464b6313fde9b411967d6145300f1	yes
+base/gfx/figures/fraction_1/weapon_realm_arccoil_col.dds	22000	03aecb869f0f7ab84ff3327067c64c77	yes
+base/gfx/figures/fraction_1/weapon_realm_arccoil_spec.dds	22000	f2227caa0292e082480a02b33a93fdf0	yes
+base/gfx/figures/fraction_1/weapon_realm_blastshield.drs	27126	0492a46a298f2eb89d8a20364057f66c	yes
+base/gfx/figures/fraction_1/weapon_realm_blastshield_col.dds	349680	08ec50049dd6a1d555ef8fb2642662e8	yes
+base/gfx/figures/fraction_1/weapon_realm_blastshield_spec.dds	349680	7430db8ca1c13949b13d1729f5839213	yes
+base/gfx/figures/fraction_1/weapon_realm_breachsaw.drs	46446	559c48bd5f2ae8f197748fc2886fdb6a	yes
+base/gfx/figures/fraction_1/weapon_realm_breachsaw_col.dds	87536	b93b0d62d4578894b6fbe6e949dfd8aa	yes
+base/gfx/figures/fraction_1/weapon_realm_breachsaw_spec.dds	87536	887435c26b5455298c12f9af0613409e	yes
+base/gfx/figures/fraction_1/weapon_realm_chainsaw.drs	14050	72b91f7d6c5a37b767c82187b37cdecb	yes
+base/gfx/figures/fraction_1/weapon_realm_crystalbow.drs	16582	9ae524e667e7762926cf4bd318233c5c	yes
+base/gfx/figures/fraction_1/weapon_realm_crystalstaff.drs	19090	655e79e500a1e6a974735ffddfe1d667	yes
+base/gfx/figures/fraction_1/weapon_realm_emitterstaff.drs	32828	763d37ae11b807029ed008daaef0d92a	yes
+base/gfx/figures/fraction_1/weapon_realm_emitterstaff_col.dds	87536	12610a59c566c0d72c15ac05563b01e1	yes
+base/gfx/figures/fraction_1/weapon_realm_emitterstaff_spec.dds	87536	8536cabcca9e0e93e335c319b0a9a6d9	yes
+base/gfx/figures/fraction_1/weapon_realm_energyblade.drs	15350	c473470695497c48f1140f605bc53b08	yes
+base/gfx/figures/fraction_1/weapon_realm_energyblade_col.dds	22000	ee463c43ae188175c0a51bffb6144dd4	yes
+base/gfx/figures/fraction_1/weapon_realm_energyblade_spec.dds	22000	0ed360c721a6a0c6ecf656728baa9a1c	yes
+base/gfx/figures/fraction_1/weapon_realm_energybuckler.drs	12650	94e0af0b875f52d4b624fa0eb45c50fb	yes
+base/gfx/figures/fraction_1/weapon_realm_energybuckler_col.dds	87536	9b66ffe3f9ce3de07dec665b308ffcf6	yes
+base/gfx/figures/fraction_1/weapon_realm_energybuckler_spec.dds	87536	a2e80443eabecac19eabbe172950cf7a	yes
+base/gfx/figures/fraction_1/weapon_realm_kiteshield.drs	15868	83368f7cb3bd29553e2aa79756c5bfcd	yes
+base/gfx/figures/fraction_1/weapon_realm_kiteshield_col.dds	87536	e177fba0c256d15de9de14384f887a06	yes
+base/gfx/figures/fraction_1/weapon_realm_kiteshield_spec.dds	87536	d69945d222b277497c9550323fb8485f	yes
+base/gfx/figures/fraction_1/weapon_realm_lasercutter.drs	7190	36e8b16d4abc98112efe3baf57e26e48	yes
+base/gfx/figures/fraction_1/weapon_realm_longsaber.drs	18234	1a641cde3c9aa08c9773ed84fdd8d0c1	yes
+base/gfx/figures/fraction_1/weapon_realm_longsaber_col.dds	22000	1e30bfe38cef213729c6198d523e3d2c	yes
+base/gfx/figures/fraction_1/weapon_realm_longsaber_spec.dds	22000	d4967ac6be689e4c583e768b5db1b7f7	yes
+base/gfx/figures/fraction_1/weapon_realm_magmahammer.drs	11314	c07eae81a2be34a679807fe8db2e70f0	yes
+base/gfx/figures/fraction_1/weapon_realm_magmasaw.drs	15154	e2edb3d9841db2dbfd377cf55b26ece2	yes
+base/gfx/figures/fraction_1/weapon_realm_magmashield.drs	32538	24867b5528a0fa7df54e0fd7c419b558	yes
+base/gfx/figures/fraction_1/weapon_realm_mech_rifle_col.dds	87536	b6916a77539eef9e9c2bbd67a9865bcb	yes
+base/gfx/figures/fraction_1/weapon_realm_mech_rifle_spec.dds	87536	ccc72717b2c41e2a2e090b9d4e7b7f0f	yes
+base/gfx/figures/fraction_1/weapon_realm_mechs_crossbow.drs	22764	cd9a234cc61e823d68b956c2cbcdb673	yes
+base/gfx/figures/fraction_1/weapon_realm_missilepod.drs	43076	0cd3fae94961b8a350e3d41f6f85420a	yes
+base/gfx/figures/fraction_1/weapon_realm_missilepod_col.dds	349680	aea2bad18327de44528dd05696a41818	yes
+base/gfx/figures/fraction_1/weapon_realm_missilepod_spec.dds	349680	ee6a3bf02dd32534a5bea57a104bb4c6	yes
+base/gfx/figures/fraction_1/weapon_realm_powerhammer.drs	39342	65b68b36b18bb9a790de1287abc1eb8f	yes
+base/gfx/figures/fraction_1/weapon_realm_powerhammer_col.dds	87536	3faddcef0e42b628a654ad2fba5ec4fe	yes
+base/gfx/figures/fraction_1/weapon_realm_powerhammer_spec.dds	87536	2a64e0a75f7e01d1a7127685371013e8	yes
+base/gfx/figures/fraction_1/weapon_realm_railrifle.drs	48966	6f0f9ab260873396689209c21cb5eaba	yes
+base/gfx/figures/fraction_1/weapon_realm_railrifle_col.dds	349680	389a980c42084a77661792db4cb642cb	yes
+base/gfx/figures/fraction_1/weapon_realm_railrifle_spec.dds	349680	de9f8c95bb4d61bbf6692477f05cd7c7	yes
+base/gfx/figures/fraction_1/weapon_realm_rockdrill.drs	14038	430ce40e0756a65e3ffa729f1a40dd89	yes
+base/gfx/figures/fraction_1/weapon_realm_starblade.drs	14070	2beb0d2591af8fc222960baa329f2ff8	yes
+base/gfx/figures/fraction_1/weapon_realm_weldgun.drs	10178	91f5656a1793d1687da0157b11cfd8c3	yes
+base/gfx/ui/icon/units/realm/icon_unit_realm_dwarven_defender_up.tga	10044	ba29001c1f94be827505b56c0bc30145	yes
+base/gfx/ui/icon/units/realm/icon_unit_realm_dwarven_elite_up.tga	10044	5b7a692566541425f1ba59be77e3fddb	yes
+base/gfx/ui/icon/units/realm/icon_unit_realm_dwarven_onager_up.tga	10044	3e811f94f3d52d8d026d2368073978c3	yes
+base/gfx/ui/icon/units/realm/icon_unit_realm_elven_archer_up.tga	10044	27997564b4a57e725f543910df6bd3c5	yes
+base/gfx/ui/icon/units/realm/icon_unit_realm_elven_druid_up.tga	10044	713f20f694d0fb87fb5256de07f4869b	yes
+base/gfx/ui/icon/units/realm/icon_unit_realm_elven_treant_up.tga	10044	8d46ced315f5b74df48d2140d09a9453	yes
+base/gfx/ui/icon/units/realm/icon_unit_realm_guard_up.tga	10044	0d23c450fceeceb1d50b3d0674a16425	yes
+base/gfx/ui/icon/units/realm/icon_unit_realm_mage_up.tga	10044	78fec8cb358c03e41d8fc35bd128e456	yes
+base/gfx/ui/icon/units/realm/icon_unit_realm_mounted_crossbowman_up.tga	10044	35822e741d23fbca27acc2eff0257e5b	yes
+base/gfx/ui/icon/units/realm/icon_unit_realm_paladin_up.tga	10044	f5472f620f26125d7d12c4b6464f09f5	yes
+base/gfx/ui/icon/units/realm/icon_unit_realm_scout_up.tga	10044	84fca80ab2ebd9de1f1b7d2a848a7b53	yes
+base/gfx/ui/icon/units/realm/icon_unit_realm_titan_up.tga	10044	47b7395862876d8faa17d10a7ae3c82a	yes
+base/gfx/ui/icon/units/realm/icon_unit_realm_worker_iron_up.tga	10044	6aa0cb518d10fd60e1c8ea8d37edb94a	yes
+base/gfx/ui/icon/units/realm/icon_unit_realm_worker_lenya_up.tga	10044	e71aabc688d45cfd1481eaaf1b1f72f2	yes
+base/gfx/ui/icon/units/realm/icon_unit_realm_worker_stone_up.tga	10044	ce3e015fad2fe4055c77aea9e4834a56	yes
+base/gfx/ui/icon/units/realm/icon_unit_realm_worker_up.tga	10044	33568b407025ee90d8fddff762eb076e	yes
+base/map/pvp/p321_pvp_ironheart_foothills.map	706229	9cfecc4633e53734957adab97bb85cd3	no: game map
+base/map/pvp/p322_pvp_howler_pass.map	1630861	92f4def5206f2391b34de8a7d0957d5e	no: game map
+base/map/pvp/p323_pvp_the_icefangs.map	1462035	156f10edb4fd898ae09a0cbf3532ad7f	no: game map
+base/map/pvp/p324_pvp_sundancer_plain.map	745677	b53ec66b5e16ec72d57c453c3db6b708	no: game map
+base/map/pvp/p325_pvp_gillyshire.map	3226450	dcc53d6831cd34d2f31bcc9dc1a0b093	no: game map
+base/map/pvp/p326_pvp_judgement_stones.map	2846112	f7ae55c30653ac0602451f76a76cdf15	no: game map
+base/map/pvp/p327_pvp_summers_end.map	2879410	46b72715fe2c3f5b8b3aeaafae83de5d	no: game map
+base/map/pvp/p328_pvp_the_sunken_city.map	502438	64fde1e831a78611d5f7ea65ffa769ed	no: game map
+base/map/pvp/p329_pvp_sunspear_ridge.map	2035711	0ca5310b89e1620a2961551708e35823	no: game map
+base/map/pvp/p330_pvp_nine_shadows_mountain.map	2627379	353bd116128767c51b6a3bf61f91828c	no: game map
+base/map/pvp/p331_pvp_windtalker_gash.map	786594	879cc8974f200aa955c15454c5cb0fd6	no: game map
+base/map/pvp/p332_pvp_the_forsaken_shrine.map	2965951	87d1f9d0ab8d5d7c678086b93aa41af8	no: game map
+base/map/pvpcommunity/compvpsuns.map	2032209	1c361ff326ce3fe362e16226aacfd172	no: game map
+base/sound/02_units/realm_blade_swing1.wav	54728	3f6916b29f9be0774bc9bece9ca454dc	yes
+base/sound/02_units/realm_blade_swing2.wav	61782	e94c2c4d3066bb6f59312e83219ace24	yes
+base/sound/02_units/realm_blade_swing3.wav	51200	afbfc50fae57f0373a1187ed955f5195	yes
+base/sound/02_units/realm_blade_swing4.wav	66194	8b7d0aa9ec2c84a19cff4dc59e264046	yes
+base/sound/02_units/realm_crystal_giant_fall.wav	202902	2c891f94659c0a30b8474724c54c6326	yes
+base/sound/02_units/realm_crystal_groan.wav	158804	1b61a380572641a492b699007d23ace1	yes
+base/sound/02_units/realm_crystal_hit1.wav	37088	c64685001016d9e890b9d488401a1d0d	yes
+base/sound/02_units/realm_crystal_hit2.wav	37088	1e2639bf1f16a1ab492523a5746f9db0	yes
+base/sound/02_units/realm_crystal_hit3.wav	37088	de232e48dcd30f7ab8a9805eddb52dd8	yes
+base/sound/02_units/realm_crystal_hit4.wav	37088	2d42dc66bbd0abfe8421761b3392dc30	yes
+base/sound/02_units/realm_crystal_shatter1.wav	114704	fefdfc1d1749516441c3fee66e5d05f2	yes
+base/sound/02_units/realm_crystal_shatter2.wav	132344	ca30f4d90923ccb1c8f97ac9e7ca6edd	yes
+base/sound/02_units/realm_crystal_shimmer1.wav	114704	9d7f5195469ea676f81128030f279998	yes
+base/sound/02_units/realm_crystal_shimmer2.wav	114704	2108201941757606c55aa7e1a35f976c	yes
+base/sound/02_units/realm_crystal_shimmer3.wav	114704	acf95e691d4a5718ba33006c089ae459	yes
+base/sound/02_units/realm_crystal_shot1.wav	63548	c2755c11607dc8b2e0703b9c58510f2f	yes
+base/sound/02_units/realm_crystal_shot2.wav	63548	7888991b35205280d5a0ca4d088741bd	yes
+base/sound/02_units/realm_crystal_shot3.wav	63548	c5a744c31a796020ff75253247edc4b8	yes
+base/sound/02_units/realm_crystal_shot4.wav	63548	b33d603f667080a7e7fafe70a9aa2d30	yes
+base/sound/02_units/realm_crystal_smash1.wav	83834	8a4ef0579a9762d43d8c7293558cbdc5	yes
+base/sound/02_units/realm_crystal_smash2.wav	83834	4ea60d036f45bbdc375499db6c1ef1ea	yes
+base/sound/02_units/realm_crystal_smash3.wav	83834	044ea0c3202f2c1f104528257ff45f4b	yes
+base/sound/02_units/realm_crystal_step1.wav	39734	bcfa9bd2232d5995c1b9b63717ebfb7b	yes
+base/sound/02_units/realm_crystal_step2.wav	39734	cce1b8dbe17522b076d75a0440128ebf	yes
+base/sound/02_units/realm_crystal_step3.wav	39734	91cd3370561620481e973483459271be	yes
+base/sound/02_units/realm_crystal_step4.wav	39734	918cbf21043245f04b3095d635d8b9d7	yes
+base/sound/02_units/realm_crystal_swing1.wav	52964	5ec3734ea9a46ba12d3a9eede36998f4	yes
+base/sound/02_units/realm_crystal_swing2.wav	52964	7f31ce18fcaaf9a44fa0f4b3d63368d2	yes
+base/sound/02_units/realm_crystal_swing3.wav	52964	6dc6728155549d796b5f81db3ac9842d	yes
+base/sound/02_units/realm_crystal_swing4.wav	52964	304089b8e735024e2e0c289ddc89d9f8	yes
+base/sound/02_units/realm_drone_crash1.wav	211724	a48a573554dab60bbd05cbcec3cf8a8c	yes
+base/sound/02_units/realm_drone_crash2.wav	211724	9f65745183156c14f7de9161dfe6269c	yes
+base/sound/02_units/realm_drone_drill1.wav	92654	d8439a366bfc6bc0ec3be4b5828b9c4b	yes
+base/sound/02_units/realm_drone_drill2.wav	92654	0df7534e2cf47a389ca1cce7f132da3f	yes
+base/sound/02_units/realm_drone_drill3.wav	92654	d19610a921247b38facd57218796da4a	yes
+base/sound/02_units/realm_drone_drill4.wav	92654	2505a8ab2edebfa1aa5b147930f9bb09	yes
+base/sound/02_units/realm_drone_hit1.wav	30912	43aa143fa930c9bcb40f2c642082eab6	yes
+base/sound/02_units/realm_drone_hit2.wav	30912	0454a7f026aafcd957dc59f78e242ed2	yes
+base/sound/02_units/realm_drone_hit3.wav	30912	96d62659b2daa1717efcba4db5dc3195	yes
+base/sound/02_units/realm_drone_hover.wav	88244	a235c977eb68601c816fd53a40b577d3	yes
+base/sound/02_units/realm_drone_hoverfast.wav	59138	d2fb26c34188b07bf8f067b93c5accfd	yes
+base/sound/02_units/realm_drone_laser1.wav	54728	2b31422a713294694bcbbd1338d69921	yes
+base/sound/02_units/realm_drone_laser2.wav	54728	ec269c571d0a0bbfd8d9c9477e0f066a	yes
+base/sound/02_units/realm_drone_laser3.wav	54728	a66639c7f1be98bf567db36ecf010932	yes
+base/sound/02_units/realm_drone_weld1.wav	79424	402dd4d0f97484460a28cd5055b72ab5	yes
+base/sound/02_units/realm_drone_weld2.wav	79424	5ec9acb81ec1186e8996d90b017fbc53	yes
+base/sound/02_units/realm_drone_weld3.wav	79424	b9373841f898646bc1774832d3e7959e	yes
+base/sound/02_units/realm_drone_weld4.wav	79424	33d108bd6f380f2be2712d78cfcd6fed	yes
+base/sound/02_units/realm_drone_zap1.wav	52964	7725ed8a7ba5231fbf990c34951a39eb	yes
+base/sound/02_units/realm_drone_zap2.wav	52964	5b03eb16e5d31b649157cb85531792dc	yes
+base/sound/02_units/realm_gunship_charge.wav	101472	7094b835f038139572f4131542cc675a	yes
+base/sound/02_units/realm_gunship_hover1.wav	167624	3fca22c8ebcdc4fe365f33b1f9c137dc	yes
+base/sound/02_units/realm_gunship_hover2.wav	167624	cd54818aa4316a12dc2d6768af28e1d3	yes
+base/sound/02_units/realm_gunship_hover3.wav	167624	7399dc8d7ea7fa609351ce0f207711ba	yes
+base/sound/02_units/realm_gunship_zap1.wav	54728	145a3d66831962443ba7a85fb69a75d8	yes
+base/sound/02_units/realm_gunship_zap2.wav	48554	cbcfe6246b63a7714c23fbf5598d1eb0	yes
+base/sound/02_units/realm_gunship_zap3.wav	61782	728671b313493442f50b7a082b344d7b	yes
+base/sound/02_units/realm_gunship_zap4.wav	52964	b399593b4e13d6bf4a19c15c1840dbf1	yes
+base/sound/02_units/realm_horse_servo1.wav	75014	e218914a54c0b337c1def7f3ef3de8b2	yes
+base/sound/02_units/realm_horse_servo2.wav	75014	aa02ea6f24bc4ea58d659190d40185da	yes
+base/sound/02_units/realm_horse_servo3.wav	75014	fc6fa7486f577ab8fb92a4c7d7e0e5d6	yes
+base/sound/02_units/realm_horse_shutdown.wav	149984	e1ed78561260af0bba890daa00bdbba4	yes
+base/sound/02_units/realm_magma_boulder1.wav	123522	12372c63c8e6928f27dde1cf9e3e6a93	yes
+base/sound/02_units/realm_magma_boulder2.wav	123522	5aa095fd1bddde22f200d35955a4a049	yes
+base/sound/02_units/realm_magma_charge1.wav	141164	b1c3e2007df65bfbfb3ff50205a69b17	yes
+base/sound/02_units/realm_magma_charge2.wav	141164	0937c6ab737ed78ff628d8accb91854e	yes
+base/sound/02_units/realm_magma_crumble1.wav	149984	cd5ac5c4ad6aef3f2266a8188a63ad1c	yes
+base/sound/02_units/realm_magma_crumble2.wav	149984	3d83909f93eb54e60810c6e8b7058d66	yes
+base/sound/02_units/realm_magma_hammer1.wav	83834	54353b1469ae49ef59cd1b450f7ee06c	yes
+base/sound/02_units/realm_magma_hammer2.wav	83834	b0dd606ef40cdb3a5ca8c9f0f082eb2c	yes
+base/sound/02_units/realm_magma_hammer3.wav	83834	6de950866b5110c120faf8a63bad94e3	yes
+base/sound/02_units/realm_magma_hammer4.wav	83834	b092ec22d9600fbf7677054598b178a1	yes
+base/sound/02_units/realm_magma_hit1.wav	37088	f6b51068c06b2f765bdbefb2aa551d67	yes
+base/sound/02_units/realm_magma_hit2.wav	37088	753ff971420b97e6f32328642b7792a9	yes
+base/sound/02_units/realm_magma_hit3.wav	37088	8f5af01b0db55eaccb40424538ee4095	yes
+base/sound/02_units/realm_magma_hit4.wav	37088	155bbe7fd65697ede3222af06ddf2efe	yes
+base/sound/02_units/realm_magma_metal1.wav	52964	5aafe30345e805b6d2f262f109ec2183	yes
+base/sound/02_units/realm_magma_metal2.wav	52964	b3d04983895492a0aeb5168d976c6dc7	yes
+base/sound/02_units/realm_magma_metal3.wav	52964	1244165d94f409e7bcd2bc3ca9bdf7e4	yes
+base/sound/02_units/realm_magma_mortar1.wav	141164	581178230cfebdf7eeb2d65154a0b01f	yes
+base/sound/02_units/realm_magma_mortar2.wav	141164	3a8a2cd338f5c50c452129280a8f9030	yes
+base/sound/02_units/realm_magma_mortar3.wav	141164	e3d269414a1fb0c8f3821fefb8818c0e	yes
+base/sound/02_units/realm_magma_mortar4.wav	141164	1efdbf7e32c447e5285f2043fb3675eb	yes
+base/sound/02_units/realm_magma_saw1.wav	63548	3e9ecbc93155b80f79d611c77cec1d2c	yes
+base/sound/02_units/realm_magma_saw2.wav	63548	64c9e3f72d057dc7de742335920ff28b	yes
+base/sound/02_units/realm_magma_saw3.wav	63548	d14a90720ed204974dd4b1df11c3366e	yes
+base/sound/02_units/realm_magma_saw4.wav	63548	b24eb329add8d89435ee2371aeffe084	yes
+base/sound/02_units/realm_magma_treads.wav	176444	a4855921d238a0b5a9009bd0d6f9199c	yes
+base/sound/02_units/realm_magma_wreck.wav	229364	aed43563c4f338f05fbdaea99122489e	yes
+base/sound/02_units/realm_mech_plasma_shoot1.wav	42486	b621c3d310b903aa45442ba78987e575	yes
+base/sound/02_units/realm_mech_plasma_shoot2.wav	62406	9fc4af8b2df914ccf031c547d7b4393e	yes
+base/sound/02_units/realm_mech_plasma_shoot3.wav	68028	c54f05007514c9962731732785bc3b3b	yes
+base/sound/02_units/realm_mech_plasma_shoot4.wav	58796	f70c96c684b70295011c1de04855d2af	yes
+base/sound/02_units/realm_mil_collapse.wav	220544	b947fa9a699fe6efb9ecdb8c25cce7e6	yes
+base/sound/02_units/realm_mil_down1.wav	132344	ee584b07376c0fc6b9eb83eb56922374	yes
+base/sound/02_units/realm_mil_down2.wav	158804	cdf6fb40946e04ed9196a0eae9e6e07a	yes
+base/sound/02_units/realm_mil_hit1.wav	28268	a60cadb110ef48244e5465bcaf3ad856	yes
+base/sound/02_units/realm_mil_hit2.wav	28268	fd8062fbdae20d766661ce20de3280e2	yes
+base/sound/02_units/realm_mil_hit3.wav	28268	8bfecdc6e1849655dae5cae645aad4d4	yes
+base/sound/02_units/realm_mil_hit4.wav	28268	e5aeeb82373e8f849cb35ef2f129efc4	yes
+base/sound/02_units/realm_mil_rail1.wav	92654	0facd5f208d9e0a192f0eaf42af9ac3e	yes
+base/sound/02_units/realm_mil_rail2.wav	92654	57e09b072db986dc547c0e6ac852d215	yes
+base/sound/02_units/realm_mil_rail3.wav	92654	69201fd1d387cae58248b9622e1dc85d	yes
+base/sound/02_units/realm_mil_rail4.wav	92654	31b04bf9b052c5081541b5ecde74babc	yes
+base/sound/02_units/realm_mil_servo1.wav	132344	db853c9822d34b0b9c7613f0e0717f32	yes
+base/sound/02_units/realm_mil_servo2.wav	132344	a8d4156bfbc3ec0930c3ec81cd5219fd	yes
+base/sound/02_units/realm_mil_smash1.wav	88244	65a357c36177d657eee790b1fb30890e	yes
+base/sound/02_units/realm_mil_smash2.wav	88244	6f753132fead76b38a400b2165bcd28f	yes
+base/sound/02_units/realm_mil_smash3.wav	88244	c697f53447ac9fcc64077a78624e5052	yes
+base/sound/02_units/realm_mil_step1.wav	54728	a58a0c8a6cf06e267f0808a337c93f45	yes
+base/sound/02_units/realm_mil_step2.wav	54728	0e57df7dc374f1344d646508088ac3a7	yes
+base/sound/02_units/realm_mil_step3.wav	54728	f189dd8e942d500c88bb2e53dc941590	yes
+base/sound/02_units/realm_mil_step4.wav	54728	035dbcc621172dd58c96282ad9b6be59	yes
+base/sound/02_units/realm_missile_launch1.wav	101472	c85cf1db35e84294bd6b4b8ae01a2a4b	yes
+base/sound/02_units/realm_missile_launch2.wav	92654	5278892b22402085dc0d7d115f03c876	yes
+base/sound/02_units/realm_missile_launch3.wav	110294	6a312ef0815c281d79661fc005d1f11f	yes
+base/sound/02_units/realm_star_charge.wav	176444	375b3eeac6874d31c8151641d0f44240	yes
+base/sound/02_units/realm_star_die.wav	370484	7f615ecf3ffea4f8d5a10faf0fa5eb58	yes
+base/sound/02_units/realm_star_hit1.wav	88244	0c979d62255a743b4e1338ecd8bee37d	yes
+base/sound/02_units/realm_star_hit2.wav	88244	c3b8b5b3ad1865fcd805ff76b5fd7b2a	yes
+base/sound/02_units/realm_star_hit3.wav	88244	8df5e5d9b3e3ffab889736b5ab194407	yes
+base/sound/02_units/realm_star_hit4.wav	88244	94512f173a12711bcce2c878d0aa3568	yes
+base/sound/02_units/realm_star_slam1.wav	229364	f4c13f8ca70b294d5579d5e62f6cf909	yes
+base/sound/02_units/realm_star_slam2.wav	229364	b5f29af20cfc64351e785a9e77b2b55f	yes
+base/sound/02_units/realm_star_step1.wav	79424	47cb156e119deac837d67ae6c4db1f3e	yes
+base/sound/02_units/realm_star_step2.wav	79424	74ce363d0400e50cae0e95992ff16f3e	yes
+base/sound/02_units/realm_star_step3.wav	79424	456342db23c2b9463120d3671ac235d0	yes
+base/sound/02_units/realm_star_step4.wav	79424	32c1d0c1507658c71ad91f95dd66c346	yes
+base/sound/02_units/realm_star_swing1.wav	132344	72d5432e6a4fed709d2c37fa080ee880	yes
+base/sound/02_units/realm_star_swing2.wav	132344	7f864b2a46404b75b1e6cbc255fb314f	yes
+base/sound/02_units/realm_star_swing3.wav	132344	1b0b6d11466bf79f23e04e33bb0e0440	yes
+base/sound/02_units/realm_star_swing4.wav	132344	2073ff61ddeaebe2dd125b3ac14fdc66	yes
+base/sound/02_units/realm_star_wing1.wav	88244	7443357b1c21256a101cc5acde6abab1	yes
+base/sound/02_units/realm_star_wing2.wav	88244	e968961a7c42c1d1813fbe742b99d4e2	yes
+base/sound/02_units/realm_star_wing3.wav	88244	b4c07a6f3b182b9fb85811d9593f2043	yes
+base/sound/02_units/realm_star_wing4.wav	88244	7158b1b66d144c41e6077cb8ec83bc9d	yes
+base/sound/02_units/realm_tank_explode.wav	194084	20d98201c97bc9880a0cfee92d0d8bb8	yes
+base/sound/02_units/realm_tank_hit1.wav	30032	d96f8f440500000cce3066ae07711d65	yes
+base/sound/02_units/realm_tank_hit2.wav	30032	7173b711242e33fffdc93042f4e0daf4	yes
+base/sound/02_units/realm_tank_hit3.wav	30032	b648301389eaa92a152839b60cb9e2c5	yes
+base/sound/02_units/realm_tank_run.wav	83834	9a53d48a5dbb680483acf3353e7cd9f7	yes
+base/sound/02_units/realm_tank_walk.wav	167624	112e46e37eeb0406a17f5edd87accef2	yes
+base/sound/04_spells/effect_realm_crystal_arrow.xml	341	6d034b44a5ad9e939108feacfce0436d	no: 38% original game data
+base/sound/04_spells/effect_realm_gunship_death.xml	107	3f8c70ff4dd5a0218b058736b3e4a6ca	no: 30% original game data
+base/sound/04_spells/effect_realm_magma_boulder.xml	187	638efe699bf3fe72597f25a90c2927e8	no: 34% original game data
+base/sound/04_spells/effect_realm_mech_shot_sound.xml	361	4661dab85f779e22bd88c41c7cb63be4	no: 44% original game data
+base/sound/04_spells/effect_realm_mil_railshot.xml	325	abcb7e06f00984e3dbe65171d4e9233a	no: 39% original game data
+base/sound/04_spells/effect_realm_tank_launch.xml	269	35a44ff7276b5e2e76b59bc48ea00b18	no: 36% original game data
+base/sound/figure_realm_bladetrooper.xml	6276	07285460928378e3147d796449f6efb0	no: 94% original game data
+base/sound/figure_realm_breacher.xml	6135	3fafe8fedd71a5baf3ecff6daa690315	no: 89% original game data
+base/sound/figure_realm_builderdrone.xml	6181	f51975a2c84f09c3f4a70c8703be5ab8	no: 64% original game data
+base/sound/figure_realm_crystaldruid.xml	5122	a6685273d2c0fea9eed2a17d81e08111	no: 62% original game data
+base/sound/figure_realm_crystalranger.xml	4526	7c7dbe514834e05ebccaa1f43423ba0d	no: 91% original game data
+base/sound/figure_realm_crystaltreant.xml	4793	1afffd5a8c0aacc9d946091b777e6002	no: 69% original game data
+base/sound/figure_realm_cyberpaladin.xml	6820	71b063b73dc0bdb62ea206fe51cd24f6	no: 92% original game data
+base/sound/figure_realm_fieldtech.xml	3060	b692941e6967a96d4f396008baadf8c7	no: 73% original game data
+base/sound/figure_realm_hovergunship.xml	8932	cd688451cbca22ef363bf3796cb5ff64	no: 58% original game data
+base/sound/figure_realm_howitzer.xml	2232	75936205c3b3b06e3b29381cab685251	no: 64% original game data
+base/sound/figure_realm_livingstar.xml	11168	3e81fc76dab4de81a66de7f3ac95d2a3	no: 73% original game data
+base/sound/figure_realm_magmadefender.xml	6290	7699a83796be22c0fe04484637bd20ca	no: 88% original game data
+base/sound/figure_realm_magmaelite.xml	6169	1cd110727b94c601c4e48c5bb8ed2d9a	no: 89% original game data
+base/sound/figure_realm_magmamortar.xml	2255	0cbb1d45b4d8213786b332195adc3048	no: 64% original game data
+base/sound/figure_realm_mechtrooper.xml	4633	743333a6f3dfe7248ed9942012de6097	no: 97% original game data
+base/sound/figure_realm_missiletank.xml	2324	c970f7352c22eebb845803972dfa14f0	no: 69% original game data
+base/sound/figure_realm_siegeguard.xml	6256	195f2fcc82ec8324492b0afd14282fce	no: 88% original game data
+base/sound/figure_realm_stalker.xml	4523	20289bdb573bb828d54e3c78306708f2	no: 89% original game data
+base/sound/figure_realm_strider.xml	4669	d50c2e3cd0ae4bbaee8683a050573d2f	no: 75% original game data

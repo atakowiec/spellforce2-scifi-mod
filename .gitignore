@@ -1,0 +1,22 @@
+# Original game content never belongs in this repository
+*.exe
+*.dll
+*.pak
+*.cff
+*.map
+*.ams
+*.bak
+*.pkl
+extracted/
+reference/
+before/
+_vanilla/
+_mod_profiles/
+_modding_work/
+pakindex.json
+
+# Python and build output
+__pycache__/
+*.pyc
+out/
+.env
