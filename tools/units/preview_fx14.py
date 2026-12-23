@@ -6,9 +6,9 @@ FD=OUT+'/fx14/'; EXD=os.path.join(HERE,'..','..','extracted','pactfx')+'/'
 from ddsx import op   # opens .dds, also alpha-only ones
 _t={}; nr=lambda v:np.asarray(v,float)/np.linalg.norm(v)
 def pic(f):
-    if f not in _t: p=FD+f if os.path.exists(FD+f) else EXD+f.lower(); _t[f]=np.asarray(op(p)).astype('f4')/255
+    if f not in _t: p=FD+f if os.path.exists(FD+f) else EXD+f.lower().split('/')[-1]; _t[f]=np.asarray(op(p)).astype('f4')/255
     return _t[f]
-def els(f): s=open(FD+f'Effect_PactFx_{f}.xml',encoding='latin1').read(); h=s[:s.index('<Element')]; return tv(h,'Translate',0),re.findall(r'<Element type="[^"]+".*?</Element>',s,re.S)
+def els(f): s=open(f if '/' in f else FD+f'Effect_PactFx_{f}.xml',encoding='latin1').read(); h=s[:s.index('<Element')]; return tv(h,'Translate',0),re.findall(r'<Element type="[^"]+".*?</Element>',s,re.S)
 def tv(e,n,t):
     m=re.search(r'<Track type="'+re.escape(n)+r' ?" length="([^"]*)" dim="[^"]*" mode="([^"]*)">(.*?)</Track>',e,re.S)
     if not m: return None

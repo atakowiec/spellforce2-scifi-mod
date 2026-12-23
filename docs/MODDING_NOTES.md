@@ -596,3 +596,14 @@ The player found the crystal elves "just a bunch of crystals" and the dwarves to
 - Effects have at most 48 particles, the ember bolt in flight 134 (original 620).
 - Scripts: `units/build_fx14.py` (needs the originals in `extracted/pactfx`), `install14.py <GameData.cff> <out>`, `preview_fx14.py out.jpg` (plays the finished files on the units; particle motion and brightness are approximations). Copies and undo: `_modding_work/pact_magic/{before,final}`.
 - To check in game: does the bolt start at the hand / tower crystal and reach the target, size of the rings, brightness, direction of the ember bolt.
+
+## 39. Void Herald (Pact Titan, unit 107), second version (installed 2026-12-23, ONLY SEEN IN RENDERS)
+
+- Reason: the first version looked like a plastic toy (smooth lilac plates, thick solid glow tubes, flat cloth). Same file names, skeleton, clips and `.ams`; no change in GameData.cff or list.txt. Five files: `figure_voidelf_titan.drs/_col/_spec`, `Effect_PactVoid_Titan.xml`, unit icon.
+- Model `units/pact_titan.py`: 16,020 triangles (before 5,728), textures 2048 (before 1024). Muscle body under overlapping plates, ribs around the void in the chest, helm with bone mask and horns, broken eclipse, torn cloth in team colour. `titan()` in `pact_beasts.py` is the old version, do not run it for the game.
+- **How the metal gets rid of the plastic look (`forged()`):** a clean material map is drawn from the triangles, then the distance to the plate outline gives rim, groove, toothed line and inner line, so every plate gets its own engraving. Rims are only brass on large plates, otherwise steel. Widths must stay below about 5 px at 2048, because most plates are only 40 to 100 px wide (12 px made the whole model golden). Glow is only used for eyes, void ring, eclipse edge, runes and thin cracks.
+- New bone while modelling: call `on(bone)` before every `arm()`, otherwise parts stick to the bone used last (floating barrels in the first try).
+- Aura `units/build_fx15.py`: 259 particles, 27 elements (Living Star: 418): violet light on `SpellHit`, flames on the eclipse, shoulders and hands, back smoke, ground fog, rising motes. Hands use the slots `LeftHand` / `RightHand` of the `.ams`.
+- `light()` in `build_fx12.py` does not apply its radiance values (returns the text before the change), so the Pact building lamps have the torch's 0.2 to 0.3. Harmless; `lum()` in `build_fx15.py` does it right.
+- Pictures: `preview_herald.py out.jpg`, `cmp_herald.py` (old and new). Copies and undo: `_modding_work/void_herald2/{before,final}`.
+- To check in game: brightness of light and fog when several units stand near, flames on hands, speed with several Titans.

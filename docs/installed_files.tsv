@@ -537,7 +537,7 @@ base/gfx/effects/Effect_PactVoid_Staff.xml	14795	cfce9c99c35a9fc785bffe2eafe6fe5
 base/gfx/effects/Effect_PactVoid_Stone.xml	14777	64861ce13aad4188c6660c4763fc8d5a	no: effect, sound or data XML
 base/gfx/effects/Effect_PactVoid_Sword.xml	14795	9bee1bb96d7abb1cd4ce9243db05520e	no: effect, sound or data XML
 base/gfx/effects/Effect_PactVoid_Thrall.xml	21658	f7ccfe9eb2bf3c42fe356747c17a5e02	no: effect, sound or data XML
-base/gfx/effects/Effect_PactVoid_Titan.xml	28524	36ce1def6433106c03f7ec85fb0aba49	no: effect, sound or data XML
+base/gfx/effects/Effect_PactVoid_Titan.xml	180942	54985ef69dd1fabbe84efe836ad57685	no: effect, sound or data XML
 base/gfx/effects/Effect_RealmBase_LampAmber.xml	9001	7c2b975cc154f41ea092519bd93a7687	no: 97% original game data
 base/gfx/effects/Effect_RealmBase_LampBlue.xml	9001	8a9b67cc70721ab560f14ce200151de5	no: 97% original game data
 base/gfx/effects/Effect_RealmBase_LampPurple.xml	9001	e72ddfaf37ee11459fc0329778f2474f	no: 97% original game data
@@ -881,9 +881,9 @@ base/gfx/figures/fraction_3/figure_voidelf_sorceress.drs	347047	7f25a6fb217cc78a
 base/gfx/figures/fraction_3/figure_voidelf_sorceress_col.dds	1398256	084c1d83180b3f35f9705d9d217e2faf	yes
 base/gfx/figures/fraction_3/figure_voidelf_sorceress_spec.dds	1398256	3bbb9155361c2e08edd4f834032df478	yes
 base/gfx/figures/fraction_3/figure_voidelf_titan.ams	3182	9dcaed5c5f5f4a611180ed25eda7f9c8	no: animation list of the original
-base/gfx/figures/fraction_3/figure_voidelf_titan.drs	496564	c855e73804c95e474c8bdbb2bd81dde1	no: 28% original game data
-base/gfx/figures/fraction_3/figure_voidelf_titan_col.dds	1398256	46e5c5cf4f8a75fa3286be8d8b10be0a	yes
-base/gfx/figures/fraction_3/figure_voidelf_titan_spec.dds	1398256	377e5bb6bf0909f734c840ef96641613	yes
+base/gfx/figures/fraction_3/figure_voidelf_titan.drs	1198148	63cb993882f879d71f7ddf45df02fb60	no: 12% original game data
+base/gfx/figures/fraction_3/figure_voidelf_titan_col.dds	5592560	939fb9e37001724fc4187307f01a2cce	yes
+base/gfx/figures/fraction_3/figure_voidelf_titan_spec.dds	5592560	a81114fdd9f10f28df8864bef0986ee0	yes
 base/gfx/figures/fraction_3/figure_voidgarg_fire.ams	3047	7155fc5afa446e91bd54f1f6fa5d9977	no: animation list of the original
 base/gfx/figures/fraction_3/figure_voidgarg_fire.drs	385219	1815545624ce342b3ff959ad500591e6	no: 29% original game data
 base/gfx/figures/fraction_3/figure_voidgarg_fire_col.dds	1398256	1b6a721328eff9cd2e2ee031a89fa26a	yes
@@ -1024,7 +1024,7 @@ base/gfx/ui/icon/units/pact/icon_unit_pact_shadow_ravage_up.tga	10044	5c15fd2f7e
 base/gfx/ui/icon/units/pact/icon_unit_pact_shadowblade_up.tga	10044	153194760e2828e4dbc0bcc76bde9531	yes
 base/gfx/ui/icon/units/pact/icon_unit_pact_shadowknight_up.tga	10044	d1ff3d4183f52008c65a19b69b1a8cb6	yes
 base/gfx/ui/icon/units/pact/icon_unit_pact_sorceress_up.tga	10044	dbc63e2fd7eef5678db069c9a104a480	yes
-base/gfx/ui/icon/units/pact/icon_unit_pact_titan_up.tga	10044	e84095525aaca15e73de3bb8b45da409	yes
+base/gfx/ui/icon/units/pact/icon_unit_pact_titan_up.tga	10044	7dea75d212079739168aee055adc7c06	yes
 base/gfx/ui/icon/units/pact/icon_unit_pact_worker_iron_up.tga	10044	52dbc3e23e1b98cee512a687d4e646b2	yes
 base/gfx/ui/icon/units/pact/icon_unit_pact_worker_lenya_up.tga	10044	955a527589686dcde73cd567bc0beeb5	yes
 base/gfx/ui/icon/units/pact/icon_unit_pact_worker_stone_up.tga	10044	63043bf46a65c63771f1d08f80b9522c	yes

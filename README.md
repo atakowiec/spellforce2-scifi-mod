@@ -28,6 +28,7 @@ A fan-made makeover for *SpellForce 2 Gold Edition*. Models, textures and sounds
 The Pact fights with magic instead of machines: violet dark elves, magenta shadows, and gargoyles of fire, frost and stone. Its worker is a floating thrall drone.
 
 ![Pact units](images/pact.jpg)
+![Void Herald, before and after the rework](images/void_herald.jpg)
 ![Pact base](images/pact_base.jpg)
 ![Pact magic: void bolts, soul fire, frost shards, ember bolts, shadow claws and rifts](images/pact_magic.jpg)
 
