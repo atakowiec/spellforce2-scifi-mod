@@ -1,7 +1,7 @@
 path	bytes	md5	in_repo
 addon1/map/PVP/pvp1vs1vs1vs1.map	2372914	7f289d38b8255c9fa2c19aeb7a665753	no: game map
 addon1/map/PVP/pvp2vs2eis.map	2168862	840bb7418aa33cf5941e927dfeae731e	no: game map
-base/data/GameData.cff	241655	73f783d456c0da038e1eceb943d29259	yes
+base/data/GameData.cff	241752	a88fc596db94d6a721276ac7ae4a2908	yes
 base/data/GdBaseValues.xml	1567	d3d29c1016a54ee5a88f808fb8d6af80	no: 98% original game data
 base/data/english.cff	303353	dfb8064c74ced65619ce59c24af1a4c2	no: original game texts
 base/data/polish.cff	319925	851016ddfad6d1b9b6024d4c5dd442c7	no: original game texts
@@ -482,7 +482,16 @@ base/gfx/effects/BB_PactFx_Ring.dds	87536	320faa5747eb81a39dbf293868a42c72	yes
 base/gfx/effects/BB_PactFx_Slash.dds	87536	b1ebabbc9f6fcc63afdd2687dc9ff8a6	yes
 base/gfx/effects/BB_PactFx_Soul.dds	87536	9cb50d81e758cc4e52572e653c41bb4a	yes
 base/gfx/effects/BB_PactFx_Star.dds	87536	3c89d8abf1b965ea1891a7e70082a7de	yes
+base/gfx/effects/BB_RealmFx_Cross.dds	87536	184bd61e37fcc8b66610b5941b868a2d	yes
+base/gfx/effects/BB_RealmFx_Cut.dds	87536	c6c4189819db22a8eaeb88a2f796e028	yes
+base/gfx/effects/BB_RealmFx_Ring.dds	87536	41271357394709a0e9f5fbdd5563cdc9	yes
+base/gfx/effects/BB_RealmFx_Star.dds	87536	ec0802f15b7073ce08126e14ac95f31a	yes
+base/gfx/effects/BB_RealmFx_Sunbeam.dds	87536	3d5327a90f258467fd2102e4328e9843	yes
 base/gfx/effects/DE_PactFx_Rune.dds	87536	2b42158df49fd4d797799ebecb9d7fa6	yes
+base/gfx/effects/DE_RealmFx_Cracks.dds	87536	ec228a7c79006d3e9431880cf35a0142	yes
+base/gfx/effects/DE_RealmFx_Med.dds	87536	e57f03ac1deff4c7bccc9219302e2df5	yes
+base/gfx/effects/DE_RealmFx_Sun.dds	87536	dda5a741187782e50ac7b1675fc8a22e	yes
+base/gfx/effects/DE_RealmFx_Volt.dds	87536	762e14ee4e59f3cf0f7bdfcd140b88c4	yes
 base/gfx/effects/Effect_PactFx_Devourer_Impact.xml	18937	b66503f71b0df47abcd363cb5fb6aeaa	no: effect XML built on original game data
 base/gfx/effects/Effect_PactFx_Devourer_Start.xml	15673	43b9a1a653fc3c485ea38c713c9d8a0f	no: effect XML built on original game data
 base/gfx/effects/Effect_PactFx_Ember_Cast.xml	21961	c36ecb8df347d115245512a4315e900a	no: effect XML built on original game data
@@ -549,6 +558,19 @@ base/gfx/effects/Effect_RealmCrystal_Lamp.xml	15857	a7117ab94a1dc94f49439a78adef
 base/gfx/effects/Effect_RealmCrystal_Staff.xml	14797	e17f8922e6187edf6d865395fbb78353	no: 96% original game data
 base/gfx/effects/Effect_RealmDrone.xml	21663	c03a9a9a3031e55ec9983d3550a165ac	no: 96% original game data
 base/gfx/effects/Effect_RealmDwarf_Lava.xml	22721	021f509d2a4a2586a5637d92cd6acf0f	no: 96% original game data
+base/gfx/effects/Effect_RealmFx_Arc_Bolt.xml	27241	fc9abdecf3c47e9d6200df61dc295a12	no: effect XML built on original game data
+base/gfx/effects/Effect_RealmFx_Arc_Cast.xml	28711	0c8cadf35b86b7c944709a37f16e52c2	no: effect XML built on original game data
+base/gfx/effects/Effect_RealmFx_Arc_Hit.xml	36398	595e6ad8d6d4695b7a78bd036344e160	no: effect XML built on original game data
+base/gfx/effects/Effect_RealmFx_Repair_Beam.xml	32567	ac04c0191b426b104f82eea7e29021a9	no: effect XML built on original game data
+base/gfx/effects/Effect_RealmFx_Repair_Cast.xml	25378	8165c4c8bf5d0b815fa48ba31cdaa735	no: effect XML built on original game data
+base/gfx/effects/Effect_RealmFx_Repair_Hit.xml	30389	18ca5dcb003f506c5ea0b0865c5c7d99	no: effect XML built on original game data
+base/gfx/effects/Effect_RealmFx_Slam_Hit.xml	18167	3808d235787b3ac5996da2b3046edbba	no: effect XML built on original game data
+base/gfx/effects/Effect_RealmFx_Slam_Impact.xml	25594	205d6eabc919384c2417535aadffaf34	no: effect XML built on original game data
+base/gfx/effects/Effect_RealmFx_Slam_Start.xml	45598	5c7930771374424f0f30b772cded207b	no: effect XML built on original game data
+base/gfx/effects/Effect_RealmFx_Sun_Beam.xml	27150	c70cead613730506733b4e1f145aa24a	no: effect XML built on original game data
+base/gfx/effects/Effect_RealmFx_Sun_Cast.xml	42230	dc8c4fb7da85e46fef3044a76f90cde4	no: effect XML built on original game data
+base/gfx/effects/Effect_RealmFx_Sun_Hit.xml	15844	d79979f3c1b69b3ec6ff69960889a141	no: effect XML built on original game data
+base/gfx/effects/Effect_RealmFx_Sun_Release.xml	14068	3bf20308d3af7ceb68451af331c33147	no: effect XML built on original game data
 base/gfx/effects/Effect_RealmGunship_Coil.xml	28545	78648f8981d4fbfb1585d8491d9fd9e2	no: 97% original game data
 base/gfx/effects/Effect_RealmGunship_Death.xml	29710	7b453a833ce210abba3cd14e1e2ca248	no: 100% original game data
 base/gfx/effects/Effect_RealmMagma_Boulder.xml	29740	abe89dbe9b31f926511059e49b3da366	no: 98% original game data
@@ -584,6 +606,20 @@ base/gfx/effects/ME_PactFx_SoulThread.drs	3872	28dac0393cb65f80ecf5b38e8a5d0f48	
 base/gfx/effects/ME_PactFx_VoidBolt.drs	20072	b474eaef11137342e6247fe15b38615b	yes
 base/gfx/effects/ME_PactFx_VoidThread.drs	3872	66e37312786117832fe85e0b47a0febf	yes
 base/gfx/effects/ME_RealmCrystal_Arrow.drs	6448	94c0ab8991e2f610e63c9b8f58c37fba	yes
+base/gfx/effects/ME_RealmFx_ArcA.drs	57658	44d4b858ae4c5953192e508e18a2b729	yes
+base/gfx/effects/ME_RealmFx_ArcB.drs	57658	23529f9895d2354eb57c89e94d4e593b	yes
+base/gfx/effects/ME_RealmFx_ArcC.drs	57658	6acb374eda091f5f027059d4ee05ab52	yes
+base/gfx/effects/ME_RealmFx_Beam.drs	5818	0f9dc4efae5095ffb2ee54472b3e6a11	yes
+base/gfx/effects/ME_RealmFx_Bot.drs	16186	8720388c42300f1ef2c5d5399d8c122b	yes
+base/gfx/effects/ME_RealmFx_CageA.drs	48262	bf45a9698bbef8c3d6307af87418134d	yes
+base/gfx/effects/ME_RealmFx_CageB.drs	48262	5a2d68e724f56576beeda20549c3297b	yes
+base/gfx/effects/ME_RealmFx_Helix.drs	156154	842524c33d0d52f763e99db91b766329	yes
+base/gfx/effects/ME_RealmFx_Holo.drs	70618	a07ab85d1ca5c9d38a37e7204299bddb	yes
+base/gfx/effects/ME_RealmFx_Orbit.drs	57658	6def9ef3a4c68b97b527886eff12c8b2	yes
+base/gfx/effects/ME_RealmFx_Slabs.drs	32710	4b3c4185d2fd7f9eb5302e11690c90d7	yes
+base/gfx/effects/ME_RealmFx_Swarm.drs	109498	add45f586e7404a87d7ee6617439ef47	yes
+base/gfx/effects/ME_RealmFx_WaveHot.drs	31738	aab0bfd8ba6f51fc486988b91c0aa78c	yes
+base/gfx/effects/ME_RealmFx_WaveSun.drs	31738	f459f7f193141a1013133f7098c8f897	yes
 base/gfx/effects/ME_RealmHowitzer_Shell.drs	11662	d6c7b0e71a77e06f389e4d49108785ce	yes
 base/gfx/effects/ME_RealmMagma_Boulder.drs	2832	582fbf92d9717e15c22307b73bc550eb	yes
 base/gfx/effects/ME_RealmMech_Bolt.drs	5832	979d3834fd7ca0ca10a7bfe591eb472a	yes
@@ -596,6 +632,8 @@ base/gfx/effects/TX_PactFx_col.dds	11088	58018aa5927cd8e3c0953f16e1f2279c	yes
 base/gfx/effects/TX_PactFx_spec.dds	11088	ccc955a2c8c130739540797eadd8357f	yes
 base/gfx/effects/TX_RealmCrystal_Arrow_col.dds	21992	906b57d351a2e87726c64ce2554bbff3	yes
 base/gfx/effects/TX_RealmCrystal_Arrow_spec.dds	43856	0b60871ea1546fe31217449c0e21c5cc	yes
+base/gfx/effects/TX_RealmFx_col.dds	11088	af003068c9aa4ec029941deb3a1db9db	yes
+base/gfx/effects/TX_RealmFx_spec.dds	11088	503106356aeecd36de943b18cdcb0a65	yes
 base/gfx/effects/TX_RealmHowitzer_Shell_col.dds	22000	c91e208c0ac2d09644ac2dc5ec7c23f7	yes
 base/gfx/effects/TX_RealmHowitzer_Shell_spec.dds	22000	5d9dc222d02a8d35dbeae1fd91a3f7c4	yes
 base/gfx/effects/TX_RealmMagma_Boulder_col.dds	87528	8f08b34730344bf75e5c77932c51e7ed	yes

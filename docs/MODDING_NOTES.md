@@ -607,3 +607,14 @@ The player found the crystal elves "just a bunch of crystals" and the dwarves to
 - `light()` in `build_fx12.py` does not apply its radiance values (returns the text before the change), so the Pact building lamps have the torch's 0.2 to 0.3. Harmless; `lum()` in `build_fx15.py` does it right.
 - Pictures: `preview_herald.py out.jpg`, `cmp_herald.py` (old and new). Copies and undo: `_modding_work/void_herald2/{before,final}`.
 - To check in game: brightness of light and fog when several units stand near, flames on hands, speed with several Titans.
+
+## 40. Realm magic: own spell effects for Field Tech, Arc Gunship, Breacher and Living Star (installed 2026-12-23, ONLY SEEN IN RENDERS)
+
+- GameData.cff table 9002, only the effect paths of four abilities changed, all numbers are the same: 264 Field Tech heal (slots 1, 2, 3), 263 Arc Gunship shock (1, 2, 3), 259 Breacher thunder strike (6, 3, 5), 152 Living Star divine bolt (1, 2, 3, 5). In skirmish each id belongs to that unit only; a few campaign characters use the same ids. The original effect files were shared with other spells, so they are untouched: we point to new files `Effect_RealmFx_*.xml`.
+- 38 new files in `base/gfx/effects` (`Effect_`, `ME_`, `BB_`, `DE_`, `TX_RealmFx_*`), all in list.txt. 12 to 82 particles per effect.
+- Scripts in `toolkit/units`: `fxkit.py` (general builder), `build_fx16.py` (designs), `preview_fx16.py out.jpg [tech|gunship|breacher|star]` or `preview_fx16.py film out.mp4`, `install16.py <current GameData.cff> <out folder>`. The original effects they start from are in `extracted/realmfx`.
+- Undo: copy `_modding_work/realm_magic/before/GameData.cff` and `list.txt` back if nothing newer was installed, otherwise run the path change backwards. The new effect files do no harm when unused.
+- **Billboards, read from the original files:** the Scale track is HALF the size in metres. `AlignY` 0 = stays upright and turns only around the vertical axis (rays, candles, lightning), 1 = always faces the camera (flashes, shine).
+- **Therefore check the Pact effects (section 38, `build_fx14.py`, copied from the skull billboard):** their rings and flashes are probably twice as big as planned and stand upright. Not seen in game yet, not changed.
+- Emitters with `span="1"`: Force x z of Force Direction = share of the distance (original 5 x 0.2 = 1), particles fly from caster to target. `Link span="1"` stretches local z 0..1 between caster and target, x and y stay metres. Key time = index x track length.
+- To check in game: brightness, size of the flashes, beam start at the staff / gun, rock slabs on slopes, several Breachers at once.

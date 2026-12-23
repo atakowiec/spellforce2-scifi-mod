@@ -22,6 +22,7 @@ A fan-made makeover for *SpellForce 2 Gold Edition*. Models, textures and sounds
 
 ![Elves](images/elves.jpg)
 ![Dwarves](images/dwarves.jpg)
+![Realm magic](images/realm_magic.jpg)
 
 ## The Pact: a void cult
 
